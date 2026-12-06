@@ -20,7 +20,7 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 
 ## Konteks performance
 
-**Tanggal dan setting:** 22 Oktober 2026, 16.30, ruang kontrol Lab Komputer setelah sesi Praktikum 3 Pemodelan Basis Data selesai.
+**Tanggal dan setting:** 1 Oktober 2026, 16.30, ruang kontrol Lab Komputer setelah sesi Praktikum 3 Pemodelan Basis Data selesai.
 
 **Persons dan relationship:** Agas (Mahasiswa praktikan STI semester 3), Naufal (Asisten Lab / Koordinator Teknis Praktikum Basis Data), dan Randy (Rekan praktikan sekelas). Hubungan Agas dengan Naufal bersifat kolegial akademik yang kooperatif.
 
@@ -34,10 +34,10 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 |---|---|---|---|
 | Randy (Praktikan Kelompok 3) | Mengalami langsung data tabel praktikumnya tertimpa saat transaksi konkuren | Tidak memiliki akses server untuk memperbaiki konfigurasi | *Problem aware* (merasa dirugikan) |
 | Naufal (Asisten Lab Basis Data) | Menangani keluhan teknis lab dan memegang akses administrator PostgreSQL | Berwenang mengecek query log `pg_stat_activity` dan konfigurasi sesi server | *Problem aware with reservation* (menganggap isu remeh) |
-| Dosen Pengampu Basis Data | Bertanggung jawab atas regulasi kurikulum dan penilaian praktikum | Memiliki wewenang mutlak kebijakan praktikum lab | *Unaware* (belum mengetahui kendala teknis harian) |
+| Jose (Koordinator Divisi Akademik) | Menerima laporan keluhan nilai praktikum dan meneruskannya ke forum kelas | Tidak memiliki akses server; hanya dapat mengeskalasi ke forum kelas | *Unaware* (belum mengetahui pola kegagalan) |
 
 **Alasan memilih target:**  
-Saya sengaja memilih **Naufal (Asisten Lab)** sebagai target utama, bukan langsung mengadu ke Dosen Pengampu. Membawa isu yang belum tervalidasi datanya kepada dosen berisiko menciptakan persepsi bahwa praktikan hanya mengeluh tanpa dasar. Naufal adalah pihak yang memiliki relevansi operasional harian dan memegang otoritas langsung untuk membuka log server tanpa memicu birokrasi berlebih.
+Saya sengaja memilih **Naufal (Asisten Lab)** sebagai target utama, bukan langsung mengadu ke Jose (Koordinator Divisi Akademik). Membawa isu yang belum tervalidasi datanya kepada koordinator berisiko menciptakan persepsi bahwa praktikan hanya mengeluh tanpa dasar. Naufal adalah pihak yang memiliki relevansi operasional harian dan memegang otoritas langsung untuk membuka log server tanpa memicu birokrasi berlebih.
 
 ### Evidence awal yang dihimpun sebelum pitch
 
@@ -45,7 +45,7 @@ Saya sengaja memilih **Naufal (Asisten Lab)** sebagai target utama, bukan langsu
 2. Tangkapan layar terminal error psql milik Randy yang menampilkan pesan: `ERROR: deadlock detected`.
 3. Keterbatasan bukti awal: data ini baru berasal dari satu kelompok praktikan, sehingga berpotensi disangkal sebagai kasuistis belaka.
 
-### Attention pitch (22 Oktober 2026, 16.35)
+### Attention pitch (1 Oktober 2026, 16.35)
 
 ::: {.evidence-block}
 **Draf Pitch Lisan (41 kata):**
@@ -84,7 +84,7 @@ GROUP BY relation, mode;
 
 > **Naufal (setelah melihat hasil output):** "Lho, kok ada 14 sesi yang status granted-nya FALSE di tabel yang sama pas praktikum sesi 2 kemarin? Ini bukan cuma kelompoknya Randy doang ternyata."  
 > **Agas:** "Terima kasih banyak Fal sudah bantu cek. Berarti dugaanku sebelumnya bahwa ini cuma masalah isolated ternyata keliru: polanya sistemik karena shared credentials. Batasan data ini: kita baru tahu frekuensinya, belum tahu dampaknya ke nilai akhir mahasiswa. Kalau kamu sepakat, aku bantu buatkan ringkasan 1 halaman berisi angka agregat ini agar kamu bisa evaluasi bareng tim asisten sebelum sesi minggu depan."  
-> **Naufal:** "Setuju banget Gas. Buatkan ya, nanti kita bahas di rapat internal asisten hari Jumat."
+> **Naufal:** "Setuju banget Gas. Buatkan ya, nanti kita bahas di rapat internal asisten besok Jumat."
 
 *Perubahan state akhir:* Naufal bergerak dari *skeptis/meremehkan* menjadi **Attention penuh disertai kesediaan bertindak (*action-oriented interest*)**.
 

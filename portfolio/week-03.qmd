@@ -20,18 +20,18 @@ Melakukan personal conversation dengan listening, clarity, boundary, dan relatio
 
 ## Konteks performance
 
-**Tanggal dan setting:** 23 September 2026, Percakapan tatap muka di koridor Labtek usai kelas Jaringan Komunikasi dan berlanjut di pesan instan.
+**Tanggal dan setting:** 10 September 2026, percakapan tatap muka di koridor Labtek usai kelas Jaringan Komputer dan berlanjut di pesan instan.
 
 **Persons dan relationship:** Agas dan Owen (Teman seangkatan STI). Relasi pertemanan akrab, namun Owen sering kali meminta jalan pintas dengan menyalin jawaban tugas praktikum tanpa membaca modul terlebih dahulu.
 
-**Objective dan initial state:** Menetapkan batasan (*boundary*) yang tegas dan etis agar Owen belajar mandiri dalam menyelesaikan tugas pendahuluan Jaringan Komunikasi (pengenalan perintah dasar CLI: `ping`, `ipconfig`, `traceroute`), tanpa merusak hubungan pertemanan (*repair & boundary*). Initial state: Agas merasa tidak nyaman dan terbebani, sementara Owen mengasumsikan Agas bersedia memberikan salinan tugasnya begitu saja.
+**Objective dan initial state:** Menetapkan batasan (*boundary*) yang tegas dan etis agar Owen belajar mandiri dalam menyelesaikan tugas pendahuluan Jaringan Komputer (pengenalan perintah dasar CLI: `ping`, `ipconfig`, `traceroute`), tanpa merusak hubungan pertemanan (*repair & boundary*). Initial state: Agas merasa tidak nyaman dan terbebani, sementara Owen mengasumsikan Agas bersedia memberikan salinan tugasnya begitu saja.
 
 ## Evidence
 
 ::: {.evidence-block}
 **Transcript percakapan awal:**
 
-Owen: "Gas, minta contekan tugas pendahuluan Jaringan Komunikasi dong, punyaku belum dikerjain sama sekali nih."
+Owen: "Gas, minta contekan tugas pendahuluan Jaringan Komputer dong, punyaku belum dikerjain sama sekali nih."
 
 Agas: "Wen, kamu belum mulainya di bagian yang mana?"
 
@@ -50,7 +50,7 @@ Skenario replay ini menguji kemampuan mendeteksi sinyal lemah resistensi berupa 
 
 **Arsip artefak:** Rekaman pesan suara WhatsApp durasi 3 menit 40 detik (arsip internal `replay-w03-owen-voice.mp4`) dan transkrip observasi (`replay-w03-transkrip.md`).
 
-**Tanggal dan setting:** 26 September 2026, 20.30, pesan suara WhatsApp, H-2 sebelum batas pengumpulan tugas pendahuluan.
+**Tanggal dan setting:** 12 September 2026, 20.30, pesan suara WhatsApp, H-2 sebelum batas pengumpulan tugas pendahuluan.
 
 ::: {.evidence-block}
 **R1 — Transkrip simulasi resistensi alasan waktu:**
@@ -98,7 +98,7 @@ Owen: "Oke... fair kalau gitu. Sorry tadi sempat agak kebawa emosi, Gas. Yuk cob
 | Objective & state | Objective tercapai penuh: batas akademik ditegakkan tanpa memutus komunikasi. Perubahan state teramati: Owen semula menuntut jawaban instan (State 1), lalu beralih enggan tetapi setuju mencoba (State 2 pada R1), hingga akhirnya terbuka dan aktif mencoba menjalankan perintah CLI secara mandiri (State 3 pada R2). |
 | Repertoire & language | Menggabungkan *I-statement* ("aku ngerasa kurang nyaman..."), validasi emosi ("kelelahanmu valid banget", "kamu benar, aku nggak ada di posisimu"), dan teknik *Broken Record* (mengulang esensi kalimat penolakan: *"aku tetap nggak bisa memberikan contekan jawabanku"*) dengan intonasi tenang, bersahabat, dan tanpa penghakiman. |
 | Response & adaptation | Adaptasi berbasis observasi langsung terhadap sinyal lemah: (1) Saat Owen mengeluh waktu, saya tidak berdebat melainkan memadatkan sesi menjadi 15 menit; (2) Saat Owen merasa inferior dan menyerang, saya tidak membela diri melainkan memvalidasi rasa frustrasinya dan menyerahkan kemudi praktik langsung ke tangannya. |
-| Agreement/action | Kesepakatan konkret terlaksana: panggilan daring 15 menit pada 26 September pukul 20.45. Owen berhasil mengeksekusi perintah `ping` dan `traceroute` ke gateway lokal dan mencatat perbedaan mekanismenya dengan tangannya sendiri. |
+| Agreement/action | Kesepakatan konkret terlaksana: panggilan daring 15 menit pada 12 September pukul 20.45. Owen berhasil mengeksekusi perintah `ping` dan `traceroute` ke gateway lokal dan mencatat perbedaan mekanismenya dengan tangannya sendiri. |
 | Relationship outcome | Hubungan pertemanan justru menguat. Relasi bergeser dari pola transaksi ketergantungan yang tidak sehat menjadi kemitraan belajar yang saling menghormati batas dan integritas masing-masing. |
 
 ## Penggunaan AI

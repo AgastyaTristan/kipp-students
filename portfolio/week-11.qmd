@@ -1,8 +1,8 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -18,8 +18,132 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 - Position–interest analysis, common ground, dan options.
 - Negotiation evidence, agreement/dissent, dan relationship review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 5 November 2026, 13.00–14.00, Lab OOP, pertemuan penentuan scope tugas besar Pemrograman Berorientasi Objek.
+
+**Persons dan relationship:** Agas (fasilitator dan integrator), Ariya (pemegang class diagram), Owen (pemegang modul file I/O), Randy (pemegang test case dan demo), serta Naufal (asisten lab OOP yang menjelaskan batas rubrik). Hubungan setara dalam kelompok, dengan Naufal sebagai pemegang otoritas klarifikasi rubrik dan lab.
+
+**Objective dan initial state:** Mencapai kesepakatan scope yang dapat diselesaikan dan dinilai, tanpa menghapus bagian belajar setiap anggota. Initial state: Ariya khawatir core OOP belum selesai; Owen ingin file I/O agar demo terlihat kuat; Randy ingin peran yang terlihat, bukan hanya menjadi penguji; Naufal baru akan menjelaskan batas rubrik.
+
+## Evidence
+
+### Stakeholder dan multi-state map
+
+| Person | Position awal | Interest/constraint | Authority | State |
+|---|---|---|---|---|
+| Ariya | "Core OOP saja, jangan tambah file I/O" | Ingin selesai tepat waktu dan memahami kode | Class diagram dan implementasi core | *Desire* |
+| Owen | "Harus ada file I/O supaya presentasi tidak membosankan" | Ingin hasil terlihat dan nilainya kuat | Modul file I/O jika disetujui | *Interest* |
+| Randy | "Aku mau bagian login atau menu, jangan cuma test" | Ingin peran yang bermakna dan bukti kontribusi | Test case dan demo | *Attention* |
+| Naufal | "Rubrik menilai empat pilar OOP" | Ingin bukti penilaian yang jelas dan lab yang siap | Klarifikasi rubrik dan akses lab | *Desire* |
+
+### Position–interest analysis
+
+| Person | Position | Interest di balik position | Constraint |
+|---|---|---|---|
+| Ariya | Core OOP saja | Rasa aman karena core selesai dan ia paham setiap baris | Waktu empat hari dan beban tugas Basdat |
+| Owen | Tambah file I/O | Demo yang terlihat berbeda dan nilai tambah | Belum pernah memakai file I/O di C++ |
+| Randy | Tambah login | Peran yang terlihat oleh penilai | Belum menguasai pointer dan struktur class |
+| Naufal | Core wajib, bonus terbatas | Rubrik dapat diverifikasi dan lab tidak dipakai di luar aturan | Waktu review terbatas |
+
+**Common ground:** semua pihak ingin satu program OOP yang dapat dijalankan, setiap anggota memiliki bukti kontribusi, dan scope tidak melebar melewati batas waktu.
+
+### Negotiation evidence
+
+::: {.evidence-block}
+Naufal: "Rubrik meminta inheritance, polymorphism, encapsulation, dan satu program yang bisa didemokan. File I/O dan login bukan syarat utama."
+
+Owen: "Tapi kalau cuma core, presentasinya membosankan. Penilai kan melihat hasilnya juga."
+
+Ariya: "Kalau kita tambah file I/O, aku takut core-nya belum selesai. Kemarin class diagram saja masih ada method yang belum diimplementasikan."
+
+Randy: "Aku nggak mau cuma jadi tester. Aku mau bagian yang kelihatan."
+
+Agas: "Saya dengar tiga kepentingan: Owen ingin hasil terlihat, Ariya ingin core selesai, Randy ingin peran yang bermakna. Naufal, batas rubriknya di mana?"
+
+Naufal: "Core wajib. File I/O bonus, tidak dinilai utama. Login tidak diminta dan justru menambah risiko karena belum ada materi autentikasi."
+
+Agas: "Usulan saya: core harus lulus test hari Rabu. File I/O hanya dikerjakan Kamis jika core lulus. Randy memegang test case dan demo, bukan login. Owen memegang branch file I/O. Ariya memegang class diagram. Saya integrasi dan dokumentasi."
+
+Owen: "Aku masih tidak setuju kalau file I/O dicoret. Tapi aku bisa terima kalau itu hanya ditunda sampai core lulus."
+
+Agas: "Saya catat sebagai specific disagreement: Owen ingin file I/O masuk scope utama; keputusan sementara menunda sampai core lulus. Kita review Kamis pukul 12.00."
+
+Naufal: "Setuju. Saya bisa cek lab Kamis pukul 13.00."
+
+Ariya: "Setuju."
+
+Randy: "Setuju. Aku siap membuat test case dan skenario demo."
+
+*Kontribusi saya:* Merangkum kepentingan sebelum menawarkan opsi, memisahkan posisi dari interest, dan mencatat dissent Owen tanpa menghapusnya demi consensus.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+### Options dan trade-off
+
+| Opsi | Scope | Kelebihan | Kekurangan | Risiko |
+|---|---|---|---|---|
+| A | Core + file I/O + login | Demo paling kaya | Waktu tidak cukup; login di luar rubrik | Core tidak selesai |
+| B | Core + file I/O setelah core lulus | Bukti belajar seimbang | Perlu dua tahap review | File I/O batal jika core terlambat |
+| C | Core saja | Risiko rendah | Demo kurang menonjol; Owen kehilangan minat | Konflik relasi |
+| D | Core + login | Tampilan terlihat lengkap | Login tidak diminta dan rawan bug | Waktu habis pada fitur non-rubrik |
+
+Kelompok memilih **opsi B**. Opsi ini memberi Owen jalur untuk tetap mengerjakan file I/O, tetapi tidak mengorbankan core yang menjadi syarat penilaian.
+
+### Agreement dan dissent
+
+| Elemen | Isi |
+|---|---|
+| Scope | Core OOP wajib; file I/O hanya jika core lulus test Rabu; login tidak dikerjakan |
+| Owner | Ariya: class diagram dan core; Owen: branch file I/O; Randy: test case dan demo; Agas: integrasi, dokumentasi, dan jadwal review |
+| Deadline | Core lulus test 11 November pukul 22.00; keputusan file I/O 12 November pukul 12.00; demo 13 November |
+| Evidence | Riwayat commit, hasil test, catatan review Naufal, skenario demo Randy |
+| Stop rule | File I/O dihentikan jika core belum lulus pada 11 November pukul 22.00 |
+| Review | 12 November 2026 pukul 12.00 |
+
+**Specific disagreement:** Owen tetap berpendapat file I/O seharusnya menjadi scope utama, bukan bonus. Dissent dicatat dan tidak dihapus. Randy sempat mengusulkan login, tetapi menarik usulan setelah Naufal menjelaskan bahwa fitur itu tidak diminta rubrik.
+
+### Relationship review
+
+Pada akhir pertemuan, setiap person diminta menyatakan apakah keputusan tercatat akurat:
+
+- Ariya: "Scope core terlindungi, dan aku tidak merasa dipaksa menerima file I/O."
+- Owen: "Aku masih tidak setuju, tapi aku tahu kapan dan bagaimana file I/O bisa dikerjakan. Aku tidak merasa diabaikan."
+- Randy: "Peranku jelas: test case dan demo. Bukan bagian pinggiran lagi."
+- Naufal: "Keputusan sesuai batas rubrik dan bisa diverifikasi."
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Setiap person dibedakan berdasarkan interest dan constraint, bukan label "yang ambisius" atau "yang pasif". Owen dibaca sebagai orang yang butuh hasil terlihat, bukan sekadar ingin menang. |
+| Objective & state | Objective kelompok berubah dari "memilih fitur terbanyak" menjadi "menyusun scope yang dapat diverifikasi". State Owen tetap *Interest* dengan dissent, Ariya bergerak ke *Desire* setelah core dilindungi, Randy bergerak dari *Attention* ke *Desire* setelah perannya jelas. |
+| Repertoire & language | Menggunakan summary, reframing, pertanyaan otoritas ("batas rubriknya di mana?"), dan pemisahan position–interest. Saya tidak memaksa consensus dan tidak menutupi dissent. |
+| Response & adaptation | Saat Owen menolak, saya tidak membujuk dengan janji kosong; saya memberi jalur bersyarat dan stop rule. Saat Randy meminta login, saya mengarahkan ke peran demo yang tetap terlihat tanpa menambah fitur di luar rubrik. |
+| Agreement/action | Agreement memuat scope, owner, deadline, evidence, stop rule, review, dan specific disagreement. |
+| Relationship outcome | Semua pihak dapat menyatakan posisinya tercatat. Owen tidak memperoleh posisi awalnya, tetapi tidak merasa dihapus dari proses. |
+
+## Penggunaan AI
+
+Tidak menggunakan AI dalam pertemuan maupun penyusunan agreement. Opsi disusun dari constraint yang dinyatakan Ariya, Owen, Randy, dan Naufal.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+1. Naufal: "Kamu berhenti menawarkan fitur saat Ariya menyebut core belum selesai. Itu menjaga diskusi tetap pada batas rubrik."
+2. Owen: "Aku tetap tidak setuju soal file I/O, tapi aku menghargai dissent-ku dicatat, bukan dihaluskan."
+
+**Adaptation/replay:** Saya mempertahankan kebiasaan menutup negosiasi dengan meminta setiap person menyatakan apakah keputusan tercatat akurat.
+
+**Next practice:** Menyiapkan opsi bersyarat sebelum pertemuan agar dissent tidak berubah menjadi perdebatan berkepanjangan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Empat person dengan interest, constraint, dan authority berbeda dipetakan |
+| Objective & State | 4 | Multi-state dan perubahan posisi tercatat sepanjang negosiasi |
+| Repertoire, Language & AI | 3 | Summary, reframing, dan options dipakai; masih perlu menjaga keseimbangan waktu bicara |
+| Response & Adaptation | 4 | Dissent Owen dan usulan Randy direspons dengan opsi bersyarat, bukan consensus semu |
+| Agreement, Action & Relationship | 4 | Scope, owner, deadline, stop rule, dissent, dan relationship review lengkap |
+
+**Total:** 19 / 20

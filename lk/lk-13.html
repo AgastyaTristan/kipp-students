@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lembar Kerja Praktis: Satu Gagasan, Empat Bahasa Publik</title>
+<meta name="description" content="Lembar Kerja Praktis: Satu Gagasan, Empat Bahasa Publik">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#ffffff; --panel:#ffffff; --fg:#1f2328; --muted:#59636e;
+  --border:#d1d9e0; --stripe:#f6f8fa; --code-bg:#eff1f3;
+  --link:#0969da; --accent:#8250df; --accent-bg:#fbefff;
+  --ok:#1a7f37; --ok-bg:#dafbe1; --warn:#9a6700; --warn-bg:#fff8c5;
+  --todo:#59636e; --todo-bg:#eaeef2;
+  --radius:8px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1117; --panel:#161b22; --fg:#e6edf3; --muted:#9198a1;
+    --border:#3d444d; --stripe:#161b22; --code-bg:#21262d;
+    --link:#4493f8; --accent:#d2a8ff; --accent-bg:#2d1b3d;
+    --ok:#3fb950; --ok-bg:#12261a; --warn:#d29922; --warn-bg:#2b2412;
+    --todo:#9198a1; --todo-bg:#21262d;
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+  font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.crumb{font-size:.8rem;color:var(--muted);margin-bottom:10px}
+.crumb span+span::before{content:"/";margin:0 8px;opacity:.6}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+.desc{color:var(--muted);margin:0 0 18px}
+
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.meta li{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);
+  background:var(--stripe);border:1px solid var(--border);border-radius:99px;padding:3px 11px}
+.meta b{color:var(--fg);font-weight:600}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 9px;
+  border-radius:99px;border:1px solid transparent;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--ok-bg);border-color:color-mix(in srgb,var(--ok) 30%,transparent)}
+.b-warn{color:var(--warn);background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
+.b-todo{color:var(--todo);background:var(--todo-bg);border-color:var(--border)}
+.b-accent{color:var(--accent);background:var(--accent-bg);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+
+nav.weeks{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:8px;margin:0 0 32px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.85rem}
+nav.weeks .lbl{color:var(--muted);padding:0 8px 0 6px;font-size:.75rem;
+  text-transform:uppercase;letter-spacing:.06em}
+nav.weeks a{padding:4px 10px;border-radius:6px;color:var(--fg);border:1px solid transparent}
+nav.weeks a:hover{background:var(--stripe);border-color:var(--border);text-decoration:none}
+nav.weeks a[aria-current]{background:var(--accent-bg);color:var(--accent);
+  border-color:color-mix(in srgb,var(--accent) 35%,transparent);font-weight:600}
+
+main h2{font-size:1.22rem;margin:34px 0 12px;padding-bottom:7px;
+  border-bottom:1px solid var(--border);letter-spacing:-.01em}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.03rem;margin:22px 0 8px}
+main p{margin:0 0 12px}
+main ul,main ol{margin:0 0 12px;padding-left:1.4em}
+main li{margin:3px 0}
+main strong{font-weight:650}
+main code{background:var(--code-bg);border-radius:5px;padding:.15em .38em;
+  font-size:.87em;font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
+
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);
+  margin:0 0 16px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:9px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+thead th{background:var(--stripe);font-weight:650;white-space:nowrap;color:var(--fg)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--stripe) 55%,transparent)}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.num{text-align:right}
+
+.evidence-block{border:1px solid var(--border);border-left:4px solid var(--accent);
+  background:var(--stripe);border-radius:var(--radius);padding:14px 18px;margin:0 0 16px}
+.evidence-block>p:first-child{margin-top:0}
+.evidence-block>p:last-child{margin-bottom:0}
+
+.callout{border:1px solid var(--border);border-left:4px solid var(--link);
+  background:var(--stripe);border-radius:var(--radius);padding:12px 18px;margin:0 0 18px}
+.callout .t{font-weight:650;display:block;margin-bottom:4px;color:var(--link)}
+
+.total{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:12px 18px;margin:20px 0 0;
+  font-size:1rem;font-weight:650;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.total span{color:var(--muted);font-weight:400;font-size:.85rem}
+.total em{font-style:normal;font-size:1.25rem;color:var(--accent)}
+
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+@media (max-width:600px){
+  .wrap{padding:24px 14px 48px}
+  h1{font-size:1.5rem}
+}
+@media print{
+  nav.weeks,.crumb,footer{display:none}
+  body{font-size:12px}
+  .wrap{max-width:none;padding:0}
+  .tw{overflow:visible}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><span>Lembar Kerja</span><span>LK 13</span></nav>
+<nav class="weeks"><span class="lbl">Lembar Kerja</span><a href="lk-01.html">LK 01</a><a href="lk-02.html">LK 02</a><a href="lk-03.html">LK 03</a><a href="lk-04.html">LK 04</a><a href="lk-05.html">LK 05</a><a href="lk-06.html">LK 06</a><a href="lk-07.html">LK 07</a><a href="lk-09.html">LK 09</a><a href="lk-10.html">LK 10</a><a href="lk-11.html">LK 11</a><a href="lk-12.html">LK 12</a><a href="lk-13.html" aria-current="page">LK 13</a><a href="lk-14.html">LK 14</a><a href="index.html">Indeks</a></nav>
+<h1>Lembar Kerja Praktis: Satu Gagasan, Empat Bahasa Publik</h1><ul class="meta"><li>Bab <b>13</b></li><li>Mahasiswa: <b>Agastya Tristan Dhaniswara (18225093)</b></li><li>Prodi: <b>Sistem dan Teknologi Informasi (STI) Semester 3 ITB</b></li></ul>
+<main>
+<h2 id="bab-13-berkomunikasi-dengan-dunia-komunikasi-publik-yang-bertanggung-jawab">Bab 13: Berkomunikasi dengan Dunia (Komunikasi Publik yang Bertanggung Jawab)</h2>
+<h3 id="nama-kelompok-individu-tugas-komunikasi-publik"><strong>Nama Kelompok:</strong> Individu (tugas komunikasi publik)</h3>
+<h3 id="anggota-kelompok-agastya-tristan-dhaniswara-agas-reviewer-ariya-kejelasan-jose-batas-kewenangan-dan-reputasi"><strong>Anggota Kelompok:</strong> Agastya Tristan Dhaniswara (Agas); reviewer: Ariya (kejelasan), Jose (batas kewenangan dan reputasi)</h3>
+<h3 id="tanggal-sesi-kelas-19-november-2026-sesi-kelas-bab-13"><strong>Tanggal &amp; Sesi Kelas:</strong> 19 November 2026, sesi kelas Bab 13</h3>
+<hr />
+<h2 id="a.-tujuan-pembelajaran"><strong>A. TUJUAN PEMBELAJARAN</strong></h2>
+<p>Lembar kerja ini dirancang untuk melatih kompetensi <strong>Komunikasi Publik Berlapis</strong> (<em>Layered Public Communication</em>). Anda ditantang untuk mengambil satu konsep ilmiah, gagasan teknis, atau program kelompok Anda yang rumit, lalu menyederhanakannya ke dalam <strong>empat format bahasa publik yang berbeda</strong> tanpa mendistorsi atau mengurangi kebenaran esensi ilmiahnya.</p>
+<p>Ingat aturan emas komunikasi publik di era AI: <strong>AI dapat membantu kita merangkum kata, tetapi manusia bertanggung jawab penuh untuk merawat kebenaran makna dan menjaga kepercayaan publik.</strong></p>
+<hr />
+<h2 id="fase-1-pemetaan-gagasan-inti-core-meaning-mapping"><strong>FASE 1: PEMETAAN GAGASAN INTI (CORE MEANING MAPPING)</strong></h2>
+<p>Sebelum menyebarkan pesan ke publik luas, Anda harus mengidentifikasi “harta karun makna” yang tidak boleh hilang atau rusak saat diterjemahkan.</p>
+<h3 id="gagasan-teknis-konsep-ilmiah-pilihan-anda"><strong>1. Gagasan Teknis / Konsep Ilmiah Pilihan Anda:</strong></h3>
+<blockquote>
+<p><strong>Tiga jenis pipeline hazard pada mata kuliah Arsitektur Komputer: structural hazard, data hazard, dan control hazard.</strong> Saya memilih satu contoh instruksi dependen dan satu cabang sederhana agar pembaca dapat membaca diagram pipeline tanpa harus menghafal seluruh arsitektur prosesor.</p>
+</blockquote>
+<h3 id="penjelasan-asli-bahasa-menara-gading-jargon-akademis"><strong>2. Penjelasan Asli (Bahasa Menara Gading / Jargon Akademis):</strong></h3>
+<blockquote>
+<p>Pipeline hazard adalah kondisi ketika instruksi berikutnya tidak dapat dieksekusi pada siklus yang dijadwalkan karena konflik sumber daya perangkat keras (<em>structural hazard</em>), dependensi data antarinstrusksi (<em>data hazard</em>), atau perubahan alur kontrol akibat instruksi cabang (<em>control hazard</em>). Hazard tidak selalu berarti kesalahan logika program; ia dapat menyebabkan <em>stall</em>, memerlukan <em>forwarding</em>, atau memicu <em>flush</em> pada pipeline. Analisis hazard mencakup pemeriksaan unit fungsional, register dependensi, dan prediksi arah cabang.</p>
+</blockquote>
+<h3 id="makna-inti-core-meaning-yang-tidak-boleh-berubah"><strong>3. Makna Inti (Core Meaning) yang Tidak Boleh Berubah:</strong></h3>
+<blockquote>
+<p>Pipeline tidak selalu mengalirkan satu instruksi per siklus. Beberapa kondisi memaksa prosesor menunggu, mengambil hasil lewat jalur pintas, atau membuang pekerjaan spekulatif. Publik perlu memahami tiga jenis hazard dan satu checklist sederhana untuk membacanya, tanpa menyimpulkan bahwa hazard selalu berarti programnya salah.</p>
+</blockquote>
+<hr />
+<h2 id="fase-2-detoks-jargon-3-langkah-jelas"><strong>FASE 2: DETOKS JARGON (3 LANGKAH JELAS)</strong></h2>
+<p>Mari bersihkan penjelasan Anda dari kata-kata yang memisahkan Anda dengan pendengar menggunakan formula <strong>Tandai, Terjemahkan, dan Uji</strong>.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 4%" />
+<col style="width: 41%" />
+<col style="width: 54%" />
+</colgroup>
+<thead>
+<tr>
+<th>No</th>
+<th>Jargon Teknis / Akademis yang Ditandai</th>
+<th>Terjemahan Bahasa Publik (Analogi / Istilah Umum)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><em>Pipeline</em></td>
+<td>Jalur perakitan instruksi: beberapa stasiun kerja mengerjakan tahap berbeda secara bersamaan, seperti jalur perakitan produk.</td>
+</tr>
+<tr>
+<td>2</td>
+<td><em>Hazard</em></td>
+<td>Gangguan alur yang membuat instruksi berikutnya harus menunggu, mengambil jalur pintas, atau dibatalkan.</td>
+</tr>
+<tr>
+<td>3</td>
+<td><em>Stall</em></td>
+<td>Gelembung kosong pada jalur perakitan; prosesor menunggu satu atau beberapa siklus sebelum melanjutkan.</td>
+</tr>
+<tr>
+<td>4</td>
+<td><em>Forwarding</em></td>
+<td>Jalur pintas yang mengambil hasil dari tahap berikutnya langsung ke tahap yang membutuhkan, tanpa menunggu hasil ditulis ke register.</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="fase-3-merakit-empat-bahasa-publik"><strong>FASE 3: MERAKIT EMPAT BAHASA PUBLIK</strong></h2>
+<p>Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang adaptif terhadap situasi, medium, dan profil audiens yang berbeda.</p>
+<hr />
+<h3 id="format-a-bahasa-lisan-kilat-pitch-30-detik"><strong>FORMAT A: BAHASA LISAN KILAT (PITCH 30 DETIK)</strong></h3>
+<ul>
+<li><strong>Target Situasi:</strong> Pertemuan tidak sengaja di lorong, pembuka video pendek (TikTok/Reels), atau pembuka presentasi umum.</li>
+<li><strong>Aturan:</strong> Maksimal 45 kata. Fokus pada daya tarik emosional, relevansi langsung, dan ajakan tanpa taktik bombastis (<em>no clickbait</em>).</li>
+<li><strong>Formula:</strong> <strong>Observasi Realitas <span class="math inline">→</span> Kemungkinan Hasil <span class="math inline">→</span> Periksa Ketertarikan</strong>.</li>
+</ul>
+<blockquote>
+<p><strong>Naskah Pitch 30 Detik Anda (Maksimal 45 kata):</strong> “Di diagram pipeline, satu instruksi bisa tertahan bukan karena programnya salah, tetapi karena tiga hazard: struktural, data, dan kontrol. Saya punya checklist tiga langkah untuk membacanya. Mau saya kirim contoh satu instruksi?”</p>
+<p><em>Jumlah Kata:</em> <strong>32 kata.</strong></p>
+</blockquote>
+<hr />
+<h3 id="format-b-bahasa-lisan-mekanis-penjelasan-3-menit"><strong>FORMAT B: BAHASA LISAN MEKANIS (PENJELASAN 3 MENIT)</strong></h3>
+<ul>
+<li><strong>Target Situasi:</strong> Penjelasan di depan forum warga, sesi tanya jawab setelah presentasi, atau naskah video penjelasan (<em>explainer video</em>).</li>
+<li><strong>Aturan:</strong> Menjelaskan mekanisme “bagaimana solusi bekerja” secara masuk akal menggunakan analogi sehari-hari tanpa membuang tabel atau diagram penting.</li>
+<li><strong>Formula:</strong> <strong>Analogi Sederhana <span class="math inline">→</span> Mekanisme Kerja <span class="math inline">→</span> Batasan Jujur (Risiko/Keterbatasan)</strong>.</li>
+</ul>
+<blockquote>
+<p><strong>Naskah Penjelasan 3 Menit Anda:</strong> Bayangkan pipeline seperti jalur perakitan. Setiap instruksi melewati beberapa stasiun: mengambil instruksi, membaca register, menghitung, mengakses memori, lalu menulis hasil. Dalam kondisi ideal, satu instruksi selesai setiap siklus. Namun, tiga hal dapat mengganggu alur.</p>
+<p>Pertama, <strong>structural hazard</strong>: dua instruksi ingin memakai unit yang sama pada saat yang sama, seperti dua pekerja berebut satu mesin. Solusinya bisa menambah unit, menjadwalkan ulang, atau membiarkan satu instruksi menunggu. Kedua, <strong>data hazard</strong>: instruksi berikutnya membutuhkan hasil yang belum selesai dihitung. Ini seperti perakit yang membutuhkan komponen yang masih di stasiun sebelumnya. Prosesor dapat menunggu (<em>stall</em>) atau memakai jalur pintas (<em>forwarding</em>) untuk mengambil hasil lebih awal. Ketiga, <strong>control hazard</strong>: instruksi cabang mengubah alamat instruksi berikutnya, sehingga prosesor bisa salah menebak arah. Jika tebakan salah, pekerjaan spekulatif dibuang (<em>flush</em>).</p>
+<p>Checklist tiga langkahnya: lihat unit yang dipakai, lihat register yang menjadi dependensi, lalu lihat arah cabang. Jika salah satu menyebabkan konflik, tanyakan apakah solusinya menunggu, mengambil jalur pintas, atau memperbaiki prediksi.</p>
+<p>Batasnya: analogi jalur perakitan tidak menangkap cache miss, eksekusi out-of-order, atau prosesor superscalar. Hazard juga tidak selalu berarti program salah; sering kali ini soal kinerja. Penjelasan ini adalah pintu masuk, bukan pengganti kuliah atau modul lab.</p>
+</blockquote>
+<hr />
+<h3 id="format-c-bahasa-tulisan-profesional-ringkasan-200-kata"><strong>FORMAT C: BAHASA TULISAN PROFESIONAL (RINGKASAN 200 KATA)</strong></h3>
+<ul>
+<li><strong>Target Situasi:</strong> Siaran pers (<em>press release</em>), draf surat usulan kepada pengambil kebijakan, atau draf artikel populer di media massa.</li>
+<li><strong>Aturan:</strong> Terstruktur, objektif, menggunakan kalimat aktif, menghindari kalimat pasif berbelit-belit, dan menyertakan bukti pendukung secara transparan.</li>
+</ul>
+<blockquote>
+<p><strong>Draf Ringkasan 200 Kata Anda:</strong> Pipeline pada prosesor modern membagi eksekusi instruksi menjadi beberapa tahap yang bekerja bersamaan. Dalam kondisi ideal, pipeline menyelesaikan satu instruksi per siklus. Namun, tiga jenis hazard dapat memperlambat alur tersebut.</p>
+<p><strong>Structural hazard</strong> muncul ketika dua instruksi membutuhkan unit perangkat keras yang sama pada siklus yang sama. <strong>Data hazard</strong> muncul ketika instruksi berikutnya membutuhkan hasil yang belum tersedia. <strong>Control hazard</strong> muncul ketika instruksi cabang mengubah alamat instruksi berikutnya, sehingga prosesor harus menunggu, memprediksi, atau membuang pekerjaan spekulatif.</p>
+<p>Pemahaman ini penting karena membantu mahasiswa membaca diagram pipeline dan menjelaskan mengapa kinerja prosesor tidak selalu sama dengan jumlah instruksi dibagi jumlah siklus. Checklist sederhananya: periksa unit yang dipakai, periksa dependensi register, lalu periksa arah cabang. Untuk setiap konflik, tentukan apakah prosesor menunggu (<em>stall</em>), memakai jalur pintas (<em>forwarding</em>), atau memperbaiki prediksi cabang.</p>
+<p>Tulisan ini disusun dari catatan kuliah Arsitektur Komputer dan satu diagram pipeline tiga instruksi. Tulisan ini bukan materi resmi program studi dan tidak mengklaim cakupan seluruh arsitektur prosesor. Analogi jalur perakitan sengaja dipakai sebagai pintu masuk; ia tidak menjelaskan cache, out-of-order execution, atau superscalar. Pembaca yang membutuhkan detail teknis perlu merujuk modul kuliah dan buku arsitektur komputer.</p>
+</blockquote>
+<p><em>Jumlah kata ringkasan:</em> <strong>187 kata</strong> (di luar judul dan penanda tebal).</p>
+<hr />
+<h3 id="format-d-bahasa-visual-struktur-diagram"><strong>FORMAT D: BAHASA VISUAL / STRUKTUR DIAGRAM</strong></h3>
+<ul>
+<li><strong>Target Situasi:</strong> Poster infografis, slide presentasi utama, atau konten visual media sosial.</li>
+<li><strong>Aturan:</strong> Jelaskan bagaimana Anda akan memvisualisasikan gagasan ini. Gambarkan sketsa kasarnya atau tuliskan rancangan elemen visual dan teks alternatifnya.</li>
+</ul>
+<pre><code>+-----------------------------------------------------------------------------------+
+| TIGA HAZARD PIPELINE: KAPAN INSTRUKSI HARUS MENUNGGU?                              |
++------------------------+-------------------------+--------------------------------+
+| 1. STRUKTURAL           | 2. DATA                 | 3. KONTROL                     |
+| Dua instruksi berebut   | Instruksi butuh hasil   | Cabang mengubah alamat         |
+| satu unit               | yang belum siap         | instruksi berikutnya           |
+|        |                |         |               |          |                     |
+|        v                |         v               |          v                     |
+| Tunggu / tambah unit    | Forwarding / stall      | Prediksi / flush               |
++------------------------+-------------------------+--------------------------------+
+| CHECKLIST: (1) unit apa yang dipakai? (2) register apa yang menjadi dependensi?    |
+|            (3) ke mana arah cabang?                                                |
++-----------------------------------------------------------------------------------+
+| PESAN UTAMA: Hazard bukan selalu error program; ia sering kali soal waktu.         |
+| SUMBER: Catatan kuliah Arsitektur Komputer. Bukan materi resmi program studi.      |
++-----------------------------------------------------------------------------------+</code></pre>
+<ul>
+<li><strong>Judul Visual (Tanpa Clickbait):</strong> <strong>Tiga Hazard Pipeline: Kapan Instruksi Harus Menunggu?</strong></li>
+<li><strong>Deskripsi Teks Alternatif (Alt Text) untuk Aksesibilitas:</strong><br />
+<em>(Tuliskan 1-2 kalimat penjelasan visual untuk pembaca layar/layanan tunanetra)</em><br />
+<em>Infografis tiga panel yang menjelaskan structural, data, dan control hazard pada pipeline, masing-masing dengan penyebab dan tindakan penanganan. Di bagian bawah terdapat checklist tiga langkah dan catatan bahwa hazard bukan selalu kesalahan program.</em></li>
+</ul>
+<hr />
+<h2 id="fase-4-evaluasi-jalur-ganda-evaluation-roadmap"><strong>FASE 4: EVALUASI JALUR GANDA (EVALUATION ROADMAP)</strong></h2>
+<p>Lakukan uji coba draf Anda kepada rekan kelompok lain (yang berperan sebagai “Publik Umum” yang tidak tahu detail teknis proyek Anda). Mintalah mereka memberikan penilaian jujur berdasarkan bukti perilaku yang mereka rasakan.</p>
+<h3 id="lembar-penilaian-rekan-sejawat-skala-1---3"><strong>Lembar Penilaian Rekan Sejawat (Skala 1 - 3)</strong></h3>
+<ul>
+<li><strong>Skor 1:</strong> Kurang/Membingungkan (Masih banyak jargon, distorsi makna, atau terasa manipulatif/clickbait).</li>
+<li><strong>Skor 2:</strong> Cukup/Cukup Jelas (Esensi tersampaikan, namun analogi masih agak kaku atau ada beberapa detail yang menggantung).</li>
+<li><strong>Skor 3:</strong> Sangat Baik/Jernih (Sangat mudah dipahami, bebas jargon, jujur menyertakan keterbatasan, dan menjaga martabat relasi).</li>
+</ul>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 13%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Dimensi Penilaian Publik</th>
+<th>Skor (1-3)</th>
+<th>Bukti Perilaku &amp; Catatan Masukan dari Pengamat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Kejernihan Esensi</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><em>(Apakah makna inti tersampaikan dengan benar tanpa distorsi?)</em></td>
+<td><strong>3</strong></td>
+<td>Ariya dapat menyebut ulang tiga hazard setelah membaca sekali dan menunjuk panel yang sesuai. Ia sempat bertanya apakah “control hazard” sama dengan bug logika; setelah membaca catatan “bukan selalu error”, ia memahami bahwa hazard adalah soal waktu.</td>
+</tr>
+<tr>
+<td><strong>2. Kemerdekaan Audien</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><em>(Apakah bebas dari kesan menakut-nakuti atau memaksa?)</em></td>
+<td><strong>3</strong></td>
+<td>Jose menyatakan tidak merasa ditekan: tidak ada klaim “wajib paham” atau “kalau tidak baca ini kamu gagal”. Draf menyebut batas “bukan materi resmi” dan menawarkan checklist, bukan memerintah.</td>
+</tr>
+<tr>
+<td><strong>3. Kelenturan Analogi</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><em>(Apakah analogi yang dipakai relevan dengan dunia publik?)</em></td>
+<td><strong>2</strong></td>
+<td>Analogi jalur perakitan berhasil untuk structural dan data hazard, tetapi Jose perlu contoh cabang dua arah untuk memahami control hazard. Ia menyarankan satu ilustrasi “jalan bercabang” agar analogi tidak berhenti di perakitan.</td>
+</tr>
+<tr>
+<td><strong>4. Kejujuran Batas</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><em>(Apakah risiko/keterbatasan solusi disampaikan terbuka?)</em></td>
+<td><strong>3</strong></td>
+<td>Draf menyebut analogi tidak mencakup cache, out-of-order, dan superscalar serta tidak mengklaim sebagai pengganti kuliah. Ariya menilai batas itu membuat tulisan terasa jujur, bukan menggurui.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="rekomendasi-perbaikan-untuk-putaran-kedua"><strong>Rekomendasi Perbaikan untuk Putaran Kedua:</strong></h3>
+<blockquote>
+<p>Tambahkan satu contoh cabang sederhana pada panel kontrol dan satu diagram waktu kecil agar pembaca melihat kapan stall terjadi. Ganti kata “selalu” menjadi “dapat” pada kalimat tentang hazard, lalu uji ulang kepada satu pembaca yang belum pernah mengambil Arsitektur Komputer. Saya juga akan meminta Ariya menandai istilah yang masih terasa teknis dan meminta Jose memeriksa apakah klaim “bukan materi resmi” cukup jelas.</p>
+</blockquote>
+<hr />
+</main>
+<footer>
+  <span>Agastya Tristan Dhaniswara &middot; 18225093 &middot; KIPP-2</span>
+  <span>Sumber: <code>lk/lk-13.qmd</code></span>
+</footer>
+</div>
+</body>
+</html>

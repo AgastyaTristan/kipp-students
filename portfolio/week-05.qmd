@@ -21,7 +21,7 @@ Mendengar sebelum proposing dan membangun shared problem statement bersama partn
 
 ## Konteks performance
 
-**Tanggal dan setting:** 18 September 2026, Diskusi santai di selasar Labtek untuk menggali studi kasus tugas Jurnal Praktikum 2 Object Oriented Programming (OOP).
+**Tanggal dan setting:** 24 September 2026, diskusi santai di selasar Labtek untuk menggali studi kasus tugas Jurnal Praktikum 2 Object Oriented Programming (OOP).
 
 **Persons dan relationship:** Agas (Mahasiswa perancang sistem) dan Ariya (Teman seangkatan STI yang menjabat sebagai Bendahara Kelas). Hubungan pertemanan setara dan kolaboratif.
 

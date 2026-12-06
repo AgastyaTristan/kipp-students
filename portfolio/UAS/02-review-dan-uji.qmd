@@ -1,0 +1,28 @@
+---
+title: "Review, Uji Pengguna, dan Revisi"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
+
+
+**ID artefak, PR, dan hasil validasi:** S-L01, [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46) (terbuka); bukti uji dari C-L01, [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61) (*draft*). Validasi isi: jawaban acuan (19/68, 60/106, 45/83) dan seluruh angka transkrip dihitung ulang, dan DOI sumber dicocokkan ke Crossref pada 6 Desember 2026.
+
+| Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
+|---|---|---|---|
+| Review lintas tim (Tim 02, reviewer akun `MOorrRRrr`, 6 Des 2026) — komentar 1 | Tabel troubleshooting belum memuat masalah yang muncul saat uji coba; sebaiknya juga dibuka isu untuk P-L01 agar tutor menahan langkah penyelesaian. | Ditambah baris "AI membocorkan angka antara" dan "AI terus memberi soal lanjutan". Saya membalas "sudah diperbaiki". Saran membuka isu P-L01 belum dilakukan karena repositori menonaktifkan Issue; kendala ini dicatat di artefak. | Reviewer: `MOorrRRrr`; revisi: Agastya. [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46) |
+| Review Tim 02 — komentar 2 | Bukti kompetensi nomor 4 (menemukan kesalahan AI) belum punya langkah eksplisit. | Langkah 5 kini meminta pengguna menulis satu hal dari jawaban AI yang dicek beserta hasilnya (benar atau salah). | Sama seperti di atas. |
+| Review Tim 02 — komentar 3 | Belum ada batas "berhasil" secara keseluruhan. | Ditambah batas skor minimal 3 dari 4 pada latihan mandiri, dikerjakan tanpa AI. Saya membalas "sudah diperbaiki". | Sama seperti di atas. |
+| Uji pengguna di luar tim (sesi uji C-L01, 6 Des 2026) | 4 peserta di luar Tim 01–02, belum belajar probstat; memakai versi ringkas prosedur dengan P-L01 v0.4 pada Gemini versi web. Skor rata-rata naik dari 3 ke 7,5 dari 10 (rata-rata *normalized gain* 0,64). Soal S4 (mengenali kesalahan jawaban chatbot) tetap rendah; 2 dari 4 peserta memenuhi semua kriteria. | Bukti uji ditambahkan ke S-L01 (7 Des 2026). Temuan untuk revisi berikutnya: langkah 5 perlu latihan tambahan. | Data per peserta ada di [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61) (diajukan `rosianna-maria`). |
+| Uji coba penyusun (transkrip, 6 Des 2026) | Dari 14 giliran: tutor membocorkan dua isian tabel pada giliran 1, salah mengutip hitungan pada giliran 3, dan terus memberi soal lanjutan setelah soal utama selesai. | Langkah 3 direvisi (boleh berhenti setelah jawaban akhir dibenarkan tutor); masalahnya masuk tabel troubleshooting. | Agastya. [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46) |
+
+**Bukti tangkapan layar review Tim 02** (komentar pada `topics/01-ai-learning/02-skills/01-02-01-s-l01.qmd`; percakapan di GitHub masih berstatus terbuka dan belum di-*resolve*):
+
+- [Komentar 1: troubleshooting](bukti/review-tim02-troubleshooting.png)
+- [Komentar 2: langkah eksplisit memeriksa jawaban AI](bukti/review-tim02-langkah-5.webp)
+- [Komentar 3: batas berhasil](bukti/review-tim02-batas-berhasil.png)
+- [Daftar anggota Tim 01 dan artefaknya](bukti/roster-tim01.png)
+
+
+**Batas uji.** Sesi uji hanya 4 peserta dan satu konsep, sehingga hasilnya belum bisa digeneralisasi. Pilot soal 4 sudah menunjukkan masalah serupa tetapi belum ditindaklanjuti sebelum sesi uji, menurut catatan PR #61.
+
+**Sumber yang diperiksa dan deklarasi AI.** Sumber utama: Gigerenzer & Hoffrage (1995), *Psychological Review* 102(4), 684–704, DOI 10.1037/0033-295X.102.4.684, dicocokkan dengan metadata Crossref. Soal latihan fiktif; tidak ada data pribadi. Deklarasi AI lengkap ada di [refleksi individual](04-refleksi-individual.qmd).

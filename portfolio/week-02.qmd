@@ -20,7 +20,7 @@ Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 
 ## Konteks performance
 
-**Tanggal dan setting:** 4 Oktober 2026, di kamar kos, sedang mengerjakan tugas *tracing* kode Assembly/MIPS mata kuliah Arsitektur Komputer.
+**Tanggal dan setting:** 3 September 2026, di kamar kos, sedang mengerjakan tugas *tracing* kode Assembly/MIPS mata kuliah Arsitektur Komputer.
 
 **Persons dan relationship:** Diri sendiri (Agas). 
 

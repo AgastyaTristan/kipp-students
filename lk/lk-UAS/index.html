@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAS — KIPP Triune Academic Commons: Panduan</title>
+<meta name="description" content="UAS — KIPP Triune Academic Commons: Panduan">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#ffffff; --panel:#ffffff; --fg:#1f2328; --muted:#59636e;
+  --border:#d1d9e0; --stripe:#f6f8fa; --code-bg:#eff1f3;
+  --link:#0969da; --accent:#8250df; --accent-bg:#fbefff;
+  --ok:#1a7f37; --ok-bg:#dafbe1; --warn:#9a6700; --warn-bg:#fff8c5;
+  --todo:#59636e; --todo-bg:#eaeef2;
+  --radius:8px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1117; --panel:#161b22; --fg:#e6edf3; --muted:#9198a1;
+    --border:#3d444d; --stripe:#161b22; --code-bg:#21262d;
+    --link:#4493f8; --accent:#d2a8ff; --accent-bg:#2d1b3d;
+    --ok:#3fb950; --ok-bg:#12261a; --warn:#d29922; --warn-bg:#2b2412;
+    --todo:#9198a1; --todo-bg:#21262d;
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+  font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.crumb{font-size:.8rem;color:var(--muted);margin-bottom:10px}
+.crumb span+span::before{content:"/";margin:0 8px;opacity:.6}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+.desc{color:var(--muted);margin:0 0 18px}
+
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.meta li{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);
+  background:var(--stripe);border:1px solid var(--border);border-radius:99px;padding:3px 11px}
+.meta b{color:var(--fg);font-weight:600}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 9px;
+  border-radius:99px;border:1px solid transparent;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--ok-bg);border-color:color-mix(in srgb,var(--ok) 30%,transparent)}
+.b-warn{color:var(--warn);background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
+.b-todo{color:var(--todo);background:var(--todo-bg);border-color:var(--border)}
+.b-accent{color:var(--accent);background:var(--accent-bg);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+
+nav.weeks{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:8px;margin:0 0 32px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.85rem}
+nav.weeks .lbl{color:var(--muted);padding:0 8px 0 6px;font-size:.75rem;
+  text-transform:uppercase;letter-spacing:.06em}
+nav.weeks a{padding:4px 10px;border-radius:6px;color:var(--fg);border:1px solid transparent}
+nav.weeks a:hover{background:var(--stripe);border-color:var(--border);text-decoration:none}
+nav.weeks a[aria-current]{background:var(--accent-bg);color:var(--accent);
+  border-color:color-mix(in srgb,var(--accent) 35%,transparent);font-weight:600}
+
+main h2{font-size:1.22rem;margin:34px 0 12px;padding-bottom:7px;
+  border-bottom:1px solid var(--border);letter-spacing:-.01em}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.03rem;margin:22px 0 8px}
+main p{margin:0 0 12px}
+main ul,main ol{margin:0 0 12px;padding-left:1.4em}
+main li{margin:3px 0}
+main strong{font-weight:650}
+main code{background:var(--code-bg);border-radius:5px;padding:.15em .38em;
+  font-size:.87em;font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
+
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);
+  margin:0 0 16px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:9px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+thead th{background:var(--stripe);font-weight:650;white-space:nowrap;color:var(--fg)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--stripe) 55%,transparent)}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.num{text-align:right}
+
+.evidence-block{border:1px solid var(--border);border-left:4px solid var(--accent);
+  background:var(--stripe);border-radius:var(--radius);padding:14px 18px;margin:0 0 16px}
+.evidence-block>p:first-child{margin-top:0}
+.evidence-block>p:last-child{margin-bottom:0}
+
+.callout{border:1px solid var(--border);border-left:4px solid var(--link);
+  background:var(--stripe);border-radius:var(--radius);padding:12px 18px;margin:0 0 18px}
+.callout .t{font-weight:650;display:block;margin-bottom:4px;color:var(--link)}
+
+.total{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:12px 18px;margin:20px 0 0;
+  font-size:1rem;font-weight:650;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.total span{color:var(--muted);font-weight:400;font-size:.85rem}
+.total em{font-style:normal;font-size:1.25rem;color:var(--accent)}
+
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+@media (max-width:600px){
+  .wrap{padding:24px 14px 48px}
+  h1{font-size:1.5rem}
+}
+@media print{
+  nav.weeks,.crumb,footer{display:none}
+  body{font-size:12px}
+  .wrap{max-width:none;padding:0}
+  .tw{overflow:visible}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><span>Lembar Kerja</span><span>Panduan UAS</span></nav>
+<nav class="weeks"><span class="lbl">Lembar Kerja</span><a href="../index.html">Indeks LK</a><a href="../UAS/index.html">UAS</a></nav>
+<h1>UAS — KIPP Triune Academic Commons: Panduan</h1>
+<main>
+<p><strong>AI for Academic Work</strong> adalah proyek kelas untuk membangun sumber belajar akademik yang dapat digunakan kembali. Kecerdasan individu (II) terlihat dari kontribusi dan pertimbangan setiap mahasiswa, kecerdasan kolektif (CI) dari kerja tim dan review silang, serta kecerdasan artifisial (AI) dari bantuan yang diuji dan diperiksa manusia.</p>
+<p>Proyek ini menggantikan tugas UAS sebelumnya. Gunakan repositori resmi Triune yang diumumkan dosen atau koordinator. Konten dan PR dikerjakan di repositori tersebut; portfolio KIPP ini merangkum bukti dan refleksi, tanpa menyalin karya ke repositori kedua.</p>
+<h2 id="lingkup-dan-pembagian-kerja">Lingkup dan pembagian kerja</h2>
+<p>Rancangan pilot: <strong>21 hari, 12 tim berisi 5–6 mahasiswa</strong>. Pembagian final mengikuti roster koordinator. Target <strong>seluruh kelas</strong> adalah 42 artefak: 12 modul pengetahuan, 12 tutorial keterampilan, 12 prompt AI teruji, dan 6 kasus integratif. Kelas juga menyiapkan enam alur belajar, satu portal Quarto, dan forum GitHub Discussions. Ini target kelas, bukan kuota setiap tim.</p>
+<p>Enam tema: AI untuk belajar, literatur dan riset, penulisan akademik, coding dan data, visualisasi dan presentasi, serta pemecahan masalah akademik. Temukan berkas yang ditugaskan melalui <code>ARTIFACT_REGISTER.csv</code> dan <code>governance/team-roster.csv</code>. Edit artefak yang sudah tersedia dan gunakan template sesuai jenisnya. Jaga ID dan metadata; jangan membuat duplikat.</p>
+<h2 id="dari-pembentukan-tim-hingga-siap-dinilai">Dari pembentukan tim hingga siap dinilai</h2>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Waktu</th>
+<th>Kegiatan</th>
+<th>Bukti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hari 1–7</td>
+<td>Bentuk tim, tetapkan peran/ID, dengarkan minimal tiga calon pengguna per tim, buat Issue dan draf modul konsep (P0)</td>
+<td>Roster, ringkasan kebutuhan, Issue, draf dan rencana alur belajar</td>
+</tr>
+<tr>
+<td>Hari 8–14</td>
+<td>Kembangkan tutorial dan prompt (P1), uji contoh, ajukan pull request (PR), minta review tim lain, dan revisi</td>
+<td>PR, rujukan, contoh input-output, komentar dan tanggapan</td>
+</tr>
+<tr>
+<td>Hari 15–19</td>
+<td>Selesaikan kasus integratif (P2) dan alur belajar sesuai penugasan, uji paket dengan minimal dua pengguna di luar tim, perbaiki dan minta review ulang</td>
+<td>Catatan uji, hasil validasi, revisi dan status PR</td>
+</tr>
+<tr>
+<td>Hari 20–21</td>
+<td>Showcase, komunikasi TAIDA, dan refleksi individual</td>
+<td>Ringkasan demo, feedback reviewer, tautan kontribusi tiap anggota dan refleksi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Buat branch dari repositori resmi, edit file yang ditugaskan, commit, push, lalu buka PR. Gunakan <code>python scripts/check_artifacts.py</code> dan <code>python scripts/check_portal.py</code> bila bekerja lokal, atau periksa hasil validasi PR. Jangan bekerja langsung di <code>main</code>; koordinator menangani merge dan publikasi setelah pemeriksaan lulus.</p>
+<h2 id="pemeriksaan-mutu">Pemeriksaan mutu</h2>
+<ul>
+<li>Nyatakan pengguna dan tujuan, beri petunjuk penggunaan serta latihan atau asesmen.</li>
+<li>Pastikan klaim penting memiliki rujukan yang dapat diperiksa, contoh benar-benar diuji, dan hasil uji tidak direkayasa.</li>
+<li>Catat bantuan AI, bagian yang dipakai atau ditolak, verifikasi manusia, dan batasannya.</li>
+<li>Tindak lanjuti minimal satu masukan substantif dari reviewer tim lain dan catat uji pengguna yang bukan pembuat artefak.</li>
+<li>Lindungi data pribadi, materi tanpa izin dan kredensial. Sertakan ringkasan bukti yang aman dan akses terbatas bila diperlukan.</li>
+<li>Koordinasikan perubahan status <code>reviewed</code> dengan pengelola register setelah review dan uji tercatat. PR yang masih menunggu merge ditulis apa adanya.</li>
+</ul>
+<h2 id="showcase-dan-penilaian">Showcase dan penilaian</h2>
+<p>Tunjukkan kebutuhan pengguna → artefak → contoh penggunaan → hasil uji → revisi → dampak dan keterbatasan. Gunakan TAIDA (Target, Attention, Interest, Desire, Action) dalam penyajian dan jelaskan peran II, CI, dan AI. Tim lain menyampaikan satu pertanyaan substantif dan satu saran.</p>
+<p>Paket siap dinilai saat indeks memuat tautan karya dan PR, uji pengguna, review dan revisi, bukti showcase, serta refleksi setiap anggota. Ubah status menjadi <strong>Siap dinilai</strong> dan kirim indeks melalui kanal yang ditetapkan dosen. <strong>Tanggal dan format penyerahan mengikuti pengumuman dosen</strong>; capstone Minggu 15 tetap dicatat terpisah.</p>
+<p><a href="../../portfolio/UAS/index.html">Buka template portfolio</a> · <a href="../../examples/UAS/index.html">Lihat contoh</a> · <a href="../../assessment/uas.html">Baca rubrik</a></p>
+<p>Di repositori Triune, rujuk <code>PROJECT_CHARTER.md</code>, <code>docs/student-workflow.md</code>, <code>QUALITY_GATE.md</code>, <code>assessments/rubric.md</code>, dan <code>assessments/showcase-guide.md</code>.</p>
+</main>
+<footer>
+  <span>Agastya Tristan Dhaniswara &middot; 18225093 &middot; KIPP-2</span>
+  <span>Sumber: <code>lk/lk-UAS/index.qmd</code></span>
+</footer>
+</div>
+</body>
+</html>

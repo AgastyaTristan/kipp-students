@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soal UTS KIPP 2026</title>
+<meta name="description" content="Soal UTS KIPP 2026">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#ffffff; --panel:#ffffff; --fg:#1f2328; --muted:#59636e;
+  --border:#d1d9e0; --stripe:#f6f8fa; --code-bg:#eff1f3;
+  --link:#0969da; --accent:#8250df; --accent-bg:#fbefff;
+  --ok:#1a7f37; --ok-bg:#dafbe1; --warn:#9a6700; --warn-bg:#fff8c5;
+  --todo:#59636e; --todo-bg:#eaeef2;
+  --radius:8px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1117; --panel:#161b22; --fg:#e6edf3; --muted:#9198a1;
+    --border:#3d444d; --stripe:#161b22; --code-bg:#21262d;
+    --link:#4493f8; --accent:#d2a8ff; --accent-bg:#2d1b3d;
+    --ok:#3fb950; --ok-bg:#12261a; --warn:#d29922; --warn-bg:#2b2412;
+    --todo:#9198a1; --todo-bg:#21262d;
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+  font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.crumb{font-size:.8rem;color:var(--muted);margin-bottom:10px}
+.crumb span+span::before{content:"/";margin:0 8px;opacity:.6}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+.desc{color:var(--muted);margin:0 0 18px}
+
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.meta li{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);
+  background:var(--stripe);border:1px solid var(--border);border-radius:99px;padding:3px 11px}
+.meta b{color:var(--fg);font-weight:600}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 9px;
+  border-radius:99px;border:1px solid transparent;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--ok-bg);border-color:color-mix(in srgb,var(--ok) 30%,transparent)}
+.b-warn{color:var(--warn);background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
+.b-todo{color:var(--todo);background:var(--todo-bg);border-color:var(--border)}
+.b-accent{color:var(--accent);background:var(--accent-bg);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+
+nav.weeks{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:8px;margin:0 0 32px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.85rem}
+nav.weeks .lbl{color:var(--muted);padding:0 8px 0 6px;font-size:.75rem;
+  text-transform:uppercase;letter-spacing:.06em}
+nav.weeks a{padding:4px 10px;border-radius:6px;color:var(--fg);border:1px solid transparent}
+nav.weeks a:hover{background:var(--stripe);border-color:var(--border);text-decoration:none}
+nav.weeks a[aria-current]{background:var(--accent-bg);color:var(--accent);
+  border-color:color-mix(in srgb,var(--accent) 35%,transparent);font-weight:600}
+
+main h2{font-size:1.22rem;margin:34px 0 12px;padding-bottom:7px;
+  border-bottom:1px solid var(--border);letter-spacing:-.01em}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.03rem;margin:22px 0 8px}
+main p{margin:0 0 12px}
+main ul,main ol{margin:0 0 12px;padding-left:1.4em}
+main li{margin:3px 0}
+main strong{font-weight:650}
+main code{background:var(--code-bg);border-radius:5px;padding:.15em .38em;
+  font-size:.87em;font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
+
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);
+  margin:0 0 16px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:9px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+thead th{background:var(--stripe);font-weight:650;white-space:nowrap;color:var(--fg)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--stripe) 55%,transparent)}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.num{text-align:right}
+
+.evidence-block{border:1px solid var(--border);border-left:4px solid var(--accent);
+  background:var(--stripe);border-radius:var(--radius);padding:14px 18px;margin:0 0 16px}
+.evidence-block>p:first-child{margin-top:0}
+.evidence-block>p:last-child{margin-bottom:0}
+
+.callout{border:1px solid var(--border);border-left:4px solid var(--link);
+  background:var(--stripe);border-radius:var(--radius);padding:12px 18px;margin:0 0 18px}
+.callout .t{font-weight:650;display:block;margin-bottom:4px;color:var(--link)}
+
+.total{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:12px 18px;margin:20px 0 0;
+  font-size:1rem;font-weight:650;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.total span{color:var(--muted);font-weight:400;font-size:.85rem}
+.total em{font-style:normal;font-size:1.25rem;color:var(--accent)}
+
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+@media (max-width:600px){
+  .wrap{padding:24px 14px 48px}
+  h1{font-size:1.5rem}
+}
+@media print{
+  nav.weeks,.crumb,footer{display:none}
+  body{font-size:12px}
+  .wrap{max-width:none;padding:0}
+  .tw{overflow:visible}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><span>Lembar Kerja</span><span>Soal UTS</span></nav>
+<nav class="weeks"><span class="lbl">Lembar Kerja</span><a href="../index.html">Indeks LK</a><a href="index.html">UTS</a></nav>
+<h1>Soal UTS KIPP 2026</h1>
+<main>
+<p>Cari nama atau NIM Anda pada tabel berikut, lalu unduh kelima file ZIP soal. Ambil paket sesuai NIM Anda.</p>
+<p>Paket aktif versi 2.0 tidak menggunakan password.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>NIM</th>
+<th>Nama mahasiswa</th>
+<th>Soal 1</th>
+<th>Soal 2.a</th>
+<th>Soal 2.b</th>
+<th>Soal 3.a</th>
+<th>Soal 3.b</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07381119</td>
+<td>Ali Baba</td>
+<td><a href="peserta/07381119/kasus_1_07381119.zip">Unduh 1</a></td>
+<td><a href="peserta/07381119/kasus_2a_07381119.zip">Unduh 2.a</a></td>
+<td><a href="peserta/07381119/kasus_2b_07381119.zip">Unduh 2.b</a></td>
+<td><a href="peserta/07381119/kasus_3a_07381119.zip">Unduh 3.a</a></td>
+<td><a href="peserta/07381119/kasus_3b_07381119.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18222009</td>
+<td>Daffa Ramadhan Elengi</td>
+<td><a href="peserta/18222009/kasus_1_18222009.zip">Unduh 1</a></td>
+<td><a href="peserta/18222009/kasus_2a_18222009.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18222009/kasus_2b_18222009.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18222009/kasus_3a_18222009.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18222009/kasus_3b_18222009.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18222041</td>
+<td>Kezia Caren Cahyadi</td>
+<td><a href="peserta/18222041/kasus_1_18222041.zip">Unduh 1</a></td>
+<td><a href="peserta/18222041/kasus_2a_18222041.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18222041/kasus_2b_18222041.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18222041/kasus_3a_18222041.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18222041/kasus_3b_18222041.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18223103</td>
+<td>Muhammad Dhafin Faidhulhaq</td>
+<td><a href="peserta/18223103/kasus_1_18223103.zip">Unduh 1</a></td>
+<td><a href="peserta/18223103/kasus_2a_18223103.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18223103/kasus_2b_18223103.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18223103/kasus_3a_18223103.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18223103/kasus_3b_18223103.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225001</td>
+<td>Kezia Josephine Manik</td>
+<td><a href="peserta/18225001/kasus_1_18225001.zip">Unduh 1</a></td>
+<td><a href="peserta/18225001/kasus_2a_18225001.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225001/kasus_2b_18225001.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225001/kasus_3a_18225001.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225001/kasus_3b_18225001.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225003</td>
+<td>Erin Cherryl Angela</td>
+<td><a href="peserta/18225003/kasus_1_18225003.zip">Unduh 1</a></td>
+<td><a href="peserta/18225003/kasus_2a_18225003.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225003/kasus_2b_18225003.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225003/kasus_3a_18225003.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225003/kasus_3b_18225003.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225005</td>
+<td>Virdhi Yastana Buma</td>
+<td><a href="peserta/18225005/kasus_1_18225005.zip">Unduh 1</a></td>
+<td><a href="peserta/18225005/kasus_2a_18225005.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225005/kasus_2b_18225005.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225005/kasus_3a_18225005.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225005/kasus_3b_18225005.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225007</td>
+<td>Ammar Zharif Fakhrudin</td>
+<td><a href="peserta/18225007/kasus_1_18225007.zip">Unduh 1</a></td>
+<td><a href="peserta/18225007/kasus_2a_18225007.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225007/kasus_2b_18225007.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225007/kasus_3a_18225007.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225007/kasus_3b_18225007.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225011</td>
+<td>Azka Atha’Us Salam</td>
+<td><a href="peserta/18225011/kasus_1_18225011.zip">Unduh 1</a></td>
+<td><a href="peserta/18225011/kasus_2a_18225011.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225011/kasus_2b_18225011.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225011/kasus_3a_18225011.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225011/kasus_3b_18225011.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225013</td>
+<td>Ahmad Ibrahim Alhakim</td>
+<td><a href="peserta/18225013/kasus_1_18225013.zip">Unduh 1</a></td>
+<td><a href="peserta/18225013/kasus_2a_18225013.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225013/kasus_2b_18225013.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225013/kasus_3a_18225013.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225013/kasus_3b_18225013.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225015</td>
+<td>Nathanael Louis Cahyono</td>
+<td><a href="peserta/18225015/kasus_1_18225015.zip">Unduh 1</a></td>
+<td><a href="peserta/18225015/kasus_2a_18225015.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225015/kasus_2b_18225015.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225015/kasus_3a_18225015.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225015/kasus_3b_18225015.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225017</td>
+<td>Muhammad Aquilla Arizqy</td>
+<td><a href="peserta/18225017/kasus_1_18225017.zip">Unduh 1</a></td>
+<td><a href="peserta/18225017/kasus_2a_18225017.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225017/kasus_2b_18225017.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225017/kasus_3a_18225017.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225017/kasus_3b_18225017.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225019</td>
+<td>Fathir Mulya Gibran</td>
+<td><a href="peserta/18225019/kasus_1_18225019.zip">Unduh 1</a></td>
+<td><a href="peserta/18225019/kasus_2a_18225019.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225019/kasus_2b_18225019.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225019/kasus_3a_18225019.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225019/kasus_3b_18225019.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225021</td>
+<td>Ihsan Fadhlih Akbar</td>
+<td><a href="peserta/18225021/kasus_1_18225021.zip">Unduh 1</a></td>
+<td><a href="peserta/18225021/kasus_2a_18225021.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225021/kasus_2b_18225021.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225021/kasus_3a_18225021.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225021/kasus_3b_18225021.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225023</td>
+<td>Maximillian Jose Andreas A</td>
+<td><a href="peserta/18225023/kasus_1_18225023.zip">Unduh 1</a></td>
+<td><a href="peserta/18225023/kasus_2a_18225023.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225023/kasus_2b_18225023.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225023/kasus_3a_18225023.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225023/kasus_3b_18225023.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225025</td>
+<td>Rulyansyah Fajar Ramadhan</td>
+<td><a href="peserta/18225025/kasus_1_18225025.zip">Unduh 1</a></td>
+<td><a href="peserta/18225025/kasus_2a_18225025.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225025/kasus_2b_18225025.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225025/kasus_3a_18225025.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225025/kasus_3b_18225025.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225027</td>
+<td>Pelangi Putri Sanyoto</td>
+<td><a href="peserta/18225027/kasus_1_18225027.zip">Unduh 1</a></td>
+<td><a href="peserta/18225027/kasus_2a_18225027.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225027/kasus_2b_18225027.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225027/kasus_3a_18225027.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225027/kasus_3b_18225027.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225029</td>
+<td>Fakhri Athallah Dwi Andeo</td>
+<td><a href="peserta/18225029/kasus_1_18225029.zip">Unduh 1</a></td>
+<td><a href="peserta/18225029/kasus_2a_18225029.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225029/kasus_2b_18225029.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225029/kasus_3a_18225029.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225029/kasus_3b_18225029.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225033</td>
+<td>Faiq Fadhlul Bahri</td>
+<td><a href="peserta/18225033/kasus_1_18225033.zip">Unduh 1</a></td>
+<td><a href="peserta/18225033/kasus_2a_18225033.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225033/kasus_2b_18225033.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225033/kasus_3a_18225033.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225033/kasus_3b_18225033.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225035</td>
+<td>Akmal Nararya Hasan</td>
+<td><a href="peserta/18225035/kasus_1_18225035.zip">Unduh 1</a></td>
+<td><a href="peserta/18225035/kasus_2a_18225035.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225035/kasus_2b_18225035.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225035/kasus_3a_18225035.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225035/kasus_3b_18225035.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225037</td>
+<td>Ragawa Bhramastya Aquila S</td>
+<td><a href="peserta/18225037/kasus_1_18225037.zip">Unduh 1</a></td>
+<td><a href="peserta/18225037/kasus_2a_18225037.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225037/kasus_2b_18225037.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225037/kasus_3a_18225037.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225037/kasus_3b_18225037.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225039</td>
+<td>Obert Chandra</td>
+<td><a href="peserta/18225039/kasus_1_18225039.zip">Unduh 1</a></td>
+<td><a href="peserta/18225039/kasus_2a_18225039.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225039/kasus_2b_18225039.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225039/kasus_3a_18225039.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225039/kasus_3b_18225039.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225041</td>
+<td>Azka Fathiyya Haryadi</td>
+<td><a href="peserta/18225041/kasus_1_18225041.zip">Unduh 1</a></td>
+<td><a href="peserta/18225041/kasus_2a_18225041.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225041/kasus_2b_18225041.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225041/kasus_3a_18225041.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225041/kasus_3b_18225041.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225043</td>
+<td>Muhammad Daffa Aprilianto</td>
+<td><a href="peserta/18225043/kasus_1_18225043.zip">Unduh 1</a></td>
+<td><a href="peserta/18225043/kasus_2a_18225043.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225043/kasus_2b_18225043.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225043/kasus_3a_18225043.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225043/kasus_3b_18225043.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225045</td>
+<td>Tristan Anthony Wijaya</td>
+<td><a href="peserta/18225045/kasus_1_18225045.zip">Unduh 1</a></td>
+<td><a href="peserta/18225045/kasus_2a_18225045.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225045/kasus_2b_18225045.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225045/kasus_3a_18225045.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225045/kasus_3b_18225045.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225047</td>
+<td>Rijal Kholis Al-Ausath</td>
+<td><a href="peserta/18225047/kasus_1_18225047.zip">Unduh 1</a></td>
+<td><a href="peserta/18225047/kasus_2a_18225047.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225047/kasus_2b_18225047.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225047/kasus_3a_18225047.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225047/kasus_3b_18225047.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225049</td>
+<td>Cecilia Maura Ciptami P</td>
+<td><a href="peserta/18225049/kasus_1_18225049.zip">Unduh 1</a></td>
+<td><a href="peserta/18225049/kasus_2a_18225049.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225049/kasus_2b_18225049.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225049/kasus_3a_18225049.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225049/kasus_3b_18225049.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225051</td>
+<td>Jevon Cleverivello Aritonang</td>
+<td><a href="peserta/18225051/kasus_1_18225051.zip">Unduh 1</a></td>
+<td><a href="peserta/18225051/kasus_2a_18225051.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225051/kasus_2b_18225051.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225051/kasus_3a_18225051.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225051/kasus_3b_18225051.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225053</td>
+<td>Muhammad Razka Adhitya</td>
+<td><a href="peserta/18225053/kasus_1_18225053.zip">Unduh 1</a></td>
+<td><a href="peserta/18225053/kasus_2a_18225053.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225053/kasus_2b_18225053.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225053/kasus_3a_18225053.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225053/kasus_3b_18225053.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225055</td>
+<td>Dimas Nurizki Falah</td>
+<td><a href="peserta/18225055/kasus_1_18225055.zip">Unduh 1</a></td>
+<td><a href="peserta/18225055/kasus_2a_18225055.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225055/kasus_2b_18225055.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225055/kasus_3a_18225055.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225055/kasus_3b_18225055.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225057</td>
+<td>Tio Christian Doly Silitonga</td>
+<td><a href="peserta/18225057/kasus_1_18225057.zip">Unduh 1</a></td>
+<td><a href="peserta/18225057/kasus_2a_18225057.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225057/kasus_2b_18225057.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225057/kasus_3a_18225057.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225057/kasus_3b_18225057.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225059</td>
+<td>Keisha Nazla Ananta Putri</td>
+<td><a href="peserta/18225059/kasus_1_18225059.zip">Unduh 1</a></td>
+<td><a href="peserta/18225059/kasus_2a_18225059.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225059/kasus_2b_18225059.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225059/kasus_3a_18225059.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225059/kasus_3b_18225059.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225061</td>
+<td>Olsen Danilson Sitohang</td>
+<td><a href="peserta/18225061/kasus_1_18225061.zip">Unduh 1</a></td>
+<td><a href="peserta/18225061/kasus_2a_18225061.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225061/kasus_2b_18225061.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225061/kasus_3a_18225061.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225061/kasus_3b_18225061.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225063</td>
+<td>Eka Suci Ramadhani</td>
+<td><a href="peserta/18225063/kasus_1_18225063.zip">Unduh 1</a></td>
+<td><a href="peserta/18225063/kasus_2a_18225063.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225063/kasus_2b_18225063.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225063/kasus_3a_18225063.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225063/kasus_3b_18225063.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225065</td>
+<td>Sarah Christine R. Tambunan</td>
+<td><a href="peserta/18225065/kasus_1_18225065.zip">Unduh 1</a></td>
+<td><a href="peserta/18225065/kasus_2a_18225065.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225065/kasus_2b_18225065.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225065/kasus_3a_18225065.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225065/kasus_3b_18225065.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225067</td>
+<td>Davin Manuel Halim</td>
+<td><a href="peserta/18225067/kasus_1_18225067.zip">Unduh 1</a></td>
+<td><a href="peserta/18225067/kasus_2a_18225067.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225067/kasus_2b_18225067.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225067/kasus_3a_18225067.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225067/kasus_3b_18225067.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225069</td>
+<td>Winda Naila Nur Aisyah</td>
+<td><a href="peserta/18225069/kasus_1_18225069.zip">Unduh 1</a></td>
+<td><a href="peserta/18225069/kasus_2a_18225069.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225069/kasus_2b_18225069.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225069/kasus_3a_18225069.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225069/kasus_3b_18225069.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225071</td>
+<td>Michelle Nataneilla</td>
+<td><a href="peserta/18225071/kasus_1_18225071.zip">Unduh 1</a></td>
+<td><a href="peserta/18225071/kasus_2a_18225071.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225071/kasus_2b_18225071.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225071/kasus_3a_18225071.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225071/kasus_3b_18225071.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225073</td>
+<td>Sabrina Aurelyn Sibarani</td>
+<td><a href="peserta/18225073/kasus_1_18225073.zip">Unduh 1</a></td>
+<td><a href="peserta/18225073/kasus_2a_18225073.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225073/kasus_2b_18225073.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225073/kasus_3a_18225073.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225073/kasus_3b_18225073.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225075</td>
+<td>Davindra Rasya Nugroho</td>
+<td><a href="peserta/18225075/kasus_1_18225075.zip">Unduh 1</a></td>
+<td><a href="peserta/18225075/kasus_2a_18225075.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225075/kasus_2b_18225075.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225075/kasus_3a_18225075.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225075/kasus_3b_18225075.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225077</td>
+<td>Aqila Zahra Athaya</td>
+<td><a href="peserta/18225077/kasus_1_18225077.zip">Unduh 1</a></td>
+<td><a href="peserta/18225077/kasus_2a_18225077.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225077/kasus_2b_18225077.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225077/kasus_3a_18225077.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225077/kasus_3b_18225077.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225079</td>
+<td>Grasella</td>
+<td><a href="peserta/18225079/kasus_1_18225079.zip">Unduh 1</a></td>
+<td><a href="peserta/18225079/kasus_2a_18225079.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225079/kasus_2b_18225079.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225079/kasus_3a_18225079.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225079/kasus_3b_18225079.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225081</td>
+<td>Owen Reyhan Martua Pasaribu</td>
+<td><a href="peserta/18225081/kasus_1_18225081.zip">Unduh 1</a></td>
+<td><a href="peserta/18225081/kasus_2a_18225081.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225081/kasus_2b_18225081.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225081/kasus_3a_18225081.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225081/kasus_3b_18225081.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225083</td>
+<td>Rosianna Maria Aviv Silalahi</td>
+<td><a href="peserta/18225083/kasus_1_18225083.zip">Unduh 1</a></td>
+<td><a href="peserta/18225083/kasus_2a_18225083.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225083/kasus_2b_18225083.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225083/kasus_3a_18225083.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225083/kasus_3b_18225083.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225085</td>
+<td>Muhammad Faisal Ramadhan</td>
+<td><a href="peserta/18225085/kasus_1_18225085.zip">Unduh 1</a></td>
+<td><a href="peserta/18225085/kasus_2a_18225085.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225085/kasus_2b_18225085.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225085/kasus_3a_18225085.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225085/kasus_3b_18225085.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225087</td>
+<td>Muhammad Nabil Aizar Ramadhan</td>
+<td><a href="peserta/18225087/kasus_1_18225087.zip">Unduh 1</a></td>
+<td><a href="peserta/18225087/kasus_2a_18225087.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225087/kasus_2b_18225087.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225087/kasus_3a_18225087.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225087/kasus_3b_18225087.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225089</td>
+<td>Ariya Nanda Harimawan</td>
+<td><a href="peserta/18225089/kasus_1_18225089.zip">Unduh 1</a></td>
+<td><a href="peserta/18225089/kasus_2a_18225089.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225089/kasus_2b_18225089.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225089/kasus_3a_18225089.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225089/kasus_3b_18225089.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225091</td>
+<td>Muhammad Orkhan</td>
+<td><a href="peserta/18225091/kasus_1_18225091.zip">Unduh 1</a></td>
+<td><a href="peserta/18225091/kasus_2a_18225091.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225091/kasus_2b_18225091.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225091/kasus_3a_18225091.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225091/kasus_3b_18225091.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225093</td>
+<td>Agastya Tristan Dhaniswara</td>
+<td><a href="peserta/18225093/kasus_1_18225093.zip">Unduh 1</a></td>
+<td><a href="peserta/18225093/kasus_2a_18225093.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225093/kasus_2b_18225093.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225093/kasus_3a_18225093.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225093/kasus_3b_18225093.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225095</td>
+<td>Tirta Wening Putri Harsono</td>
+<td><a href="peserta/18225095/kasus_1_18225095.zip">Unduh 1</a></td>
+<td><a href="peserta/18225095/kasus_2a_18225095.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225095/kasus_2b_18225095.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225095/kasus_3a_18225095.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225095/kasus_3b_18225095.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225097</td>
+<td>Fayza Kamilia</td>
+<td><a href="peserta/18225097/kasus_1_18225097.zip">Unduh 1</a></td>
+<td><a href="peserta/18225097/kasus_2a_18225097.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225097/kasus_2b_18225097.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225097/kasus_3a_18225097.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225097/kasus_3b_18225097.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225099</td>
+<td>Lana Dzakira Cahyadi</td>
+<td><a href="peserta/18225099/kasus_1_18225099.zip">Unduh 1</a></td>
+<td><a href="peserta/18225099/kasus_2a_18225099.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225099/kasus_2b_18225099.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225099/kasus_3a_18225099.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225099/kasus_3b_18225099.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225101</td>
+<td>Natasha Aurellia</td>
+<td><a href="peserta/18225101/kasus_1_18225101.zip">Unduh 1</a></td>
+<td><a href="peserta/18225101/kasus_2a_18225101.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225101/kasus_2b_18225101.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225101/kasus_3a_18225101.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225101/kasus_3b_18225101.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225103</td>
+<td>Muhammad Rizqi Azhar</td>
+<td><a href="peserta/18225103/kasus_1_18225103.zip">Unduh 1</a></td>
+<td><a href="peserta/18225103/kasus_2a_18225103.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225103/kasus_2b_18225103.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225103/kasus_3a_18225103.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225103/kasus_3b_18225103.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225105</td>
+<td>Athaillah Akmalu Ramadhan</td>
+<td><a href="peserta/18225105/kasus_1_18225105.zip">Unduh 1</a></td>
+<td><a href="peserta/18225105/kasus_2a_18225105.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225105/kasus_2b_18225105.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225105/kasus_3a_18225105.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225105/kasus_3b_18225105.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225107</td>
+<td>Muhammad Kafka Ghaisan Yusuf</td>
+<td><a href="peserta/18225107/kasus_1_18225107.zip">Unduh 1</a></td>
+<td><a href="peserta/18225107/kasus_2a_18225107.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225107/kasus_2b_18225107.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225107/kasus_3a_18225107.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225107/kasus_3b_18225107.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225109</td>
+<td>Banu Agil Triyanto</td>
+<td><a href="peserta/18225109/kasus_1_18225109.zip">Unduh 1</a></td>
+<td><a href="peserta/18225109/kasus_2a_18225109.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225109/kasus_2b_18225109.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225109/kasus_3a_18225109.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225109/kasus_3b_18225109.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225111</td>
+<td>Putu Nasya Adfarizka Winarta</td>
+<td><a href="peserta/18225111/kasus_1_18225111.zip">Unduh 1</a></td>
+<td><a href="peserta/18225111/kasus_2a_18225111.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225111/kasus_2b_18225111.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225111/kasus_3a_18225111.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225111/kasus_3b_18225111.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225113</td>
+<td>Naufal Rasya</td>
+<td><a href="peserta/18225113/kasus_1_18225113.zip">Unduh 1</a></td>
+<td><a href="peserta/18225113/kasus_2a_18225113.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225113/kasus_2b_18225113.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225113/kasus_3a_18225113.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225113/kasus_3b_18225113.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225115</td>
+<td>Muhammad Rafi Fadillah</td>
+<td><a href="peserta/18225115/kasus_1_18225115.zip">Unduh 1</a></td>
+<td><a href="peserta/18225115/kasus_2a_18225115.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225115/kasus_2b_18225115.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225115/kasus_3a_18225115.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225115/kasus_3b_18225115.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225117</td>
+<td>Omerio Orlando Manalu</td>
+<td><a href="peserta/18225117/kasus_1_18225117.zip">Unduh 1</a></td>
+<td><a href="peserta/18225117/kasus_2a_18225117.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225117/kasus_2b_18225117.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225117/kasus_3a_18225117.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225117/kasus_3b_18225117.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225119</td>
+<td>Mouristio R. A. K. L. Praing</td>
+<td><a href="peserta/18225119/kasus_1_18225119.zip">Unduh 1</a></td>
+<td><a href="peserta/18225119/kasus_2a_18225119.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225119/kasus_2b_18225119.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225119/kasus_3a_18225119.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225119/kasus_3b_18225119.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225121</td>
+<td>Farrel Garuda Haryono</td>
+<td><a href="peserta/18225121/kasus_1_18225121.zip">Unduh 1</a></td>
+<td><a href="peserta/18225121/kasus_2a_18225121.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225121/kasus_2b_18225121.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225121/kasus_3a_18225121.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225121/kasus_3b_18225121.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>18225123</td>
+<td>Leroy Keane Muhammad Del Oro A</td>
+<td><a href="peserta/18225123/kasus_1_18225123.zip">Unduh 1</a></td>
+<td><a href="peserta/18225123/kasus_2a_18225123.zip">Unduh 2.a</a></td>
+<td><a href="peserta/18225123/kasus_2b_18225123.zip">Unduh 2.b</a></td>
+<td><a href="peserta/18225123/kasus_3a_18225123.zip">Unduh 3.a</a></td>
+<td><a href="peserta/18225123/kasus_3b_18225123.zip">Unduh 3.b</a></td>
+</tr>
+<tr>
+<td>73811190</td>
+<td>Armein Z. R. Langi</td>
+<td><a href="peserta/73811190/kasus_1_73811190.zip">Unduh 1</a></td>
+<td><a href="peserta/73811190/kasus_2a_73811190.zip">Unduh 2.a</a></td>
+<td><a href="peserta/73811190/kasus_2b_73811190.zip">Unduh 2.b</a></td>
+<td><a href="peserta/73811190/kasus_3a_73811190.zip">Unduh 3.a</a></td>
+<td><a href="peserta/73811190/kasus_3b_73811190.zip">Unduh 3.b</a></td>
+</tr>
+</tbody>
+</table></div>
+</main>
+<footer>
+  <span>Agastya Tristan Dhaniswara &middot; 18225093 &middot; KIPP-2</span>
+  <span>Sumber: <code>lk/lk-UTS/soal-uts.qmd</code></span>
+</footer>
+</div>
+</body>
+</html>

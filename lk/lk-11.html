@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lembar Kerja Praktis: Peta Pemangku Kepentingan &amp; Deliberasi Banyak Pihak</title>
+<meta name="description" content="Lembar Kerja Praktis: Peta Pemangku Kepentingan &amp; Deliberasi Banyak Pihak">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#ffffff; --panel:#ffffff; --fg:#1f2328; --muted:#59636e;
+  --border:#d1d9e0; --stripe:#f6f8fa; --code-bg:#eff1f3;
+  --link:#0969da; --accent:#8250df; --accent-bg:#fbefff;
+  --ok:#1a7f37; --ok-bg:#dafbe1; --warn:#9a6700; --warn-bg:#fff8c5;
+  --todo:#59636e; --todo-bg:#eaeef2;
+  --radius:8px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1117; --panel:#161b22; --fg:#e6edf3; --muted:#9198a1;
+    --border:#3d444d; --stripe:#161b22; --code-bg:#21262d;
+    --link:#4493f8; --accent:#d2a8ff; --accent-bg:#2d1b3d;
+    --ok:#3fb950; --ok-bg:#12261a; --warn:#d29922; --warn-bg:#2b2412;
+    --todo:#9198a1; --todo-bg:#21262d;
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+  font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.crumb{font-size:.8rem;color:var(--muted);margin-bottom:10px}
+.crumb span+span::before{content:"/";margin:0 8px;opacity:.6}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+.desc{color:var(--muted);margin:0 0 18px}
+
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.meta li{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);
+  background:var(--stripe);border:1px solid var(--border);border-radius:99px;padding:3px 11px}
+.meta b{color:var(--fg);font-weight:600}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 9px;
+  border-radius:99px;border:1px solid transparent;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--ok-bg);border-color:color-mix(in srgb,var(--ok) 30%,transparent)}
+.b-warn{color:var(--warn);background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
+.b-todo{color:var(--todo);background:var(--todo-bg);border-color:var(--border)}
+.b-accent{color:var(--accent);background:var(--accent-bg);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+
+nav.weeks{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:8px;margin:0 0 32px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.85rem}
+nav.weeks .lbl{color:var(--muted);padding:0 8px 0 6px;font-size:.75rem;
+  text-transform:uppercase;letter-spacing:.06em}
+nav.weeks a{padding:4px 10px;border-radius:6px;color:var(--fg);border:1px solid transparent}
+nav.weeks a:hover{background:var(--stripe);border-color:var(--border);text-decoration:none}
+nav.weeks a[aria-current]{background:var(--accent-bg);color:var(--accent);
+  border-color:color-mix(in srgb,var(--accent) 35%,transparent);font-weight:600}
+
+main h2{font-size:1.22rem;margin:34px 0 12px;padding-bottom:7px;
+  border-bottom:1px solid var(--border);letter-spacing:-.01em}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.03rem;margin:22px 0 8px}
+main p{margin:0 0 12px}
+main ul,main ol{margin:0 0 12px;padding-left:1.4em}
+main li{margin:3px 0}
+main strong{font-weight:650}
+main code{background:var(--code-bg);border-radius:5px;padding:.15em .38em;
+  font-size:.87em;font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
+
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);
+  margin:0 0 16px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:9px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+thead th{background:var(--stripe);font-weight:650;white-space:nowrap;color:var(--fg)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--stripe) 55%,transparent)}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.num{text-align:right}
+
+.evidence-block{border:1px solid var(--border);border-left:4px solid var(--accent);
+  background:var(--stripe);border-radius:var(--radius);padding:14px 18px;margin:0 0 16px}
+.evidence-block>p:first-child{margin-top:0}
+.evidence-block>p:last-child{margin-bottom:0}
+
+.callout{border:1px solid var(--border);border-left:4px solid var(--link);
+  background:var(--stripe);border-radius:var(--radius);padding:12px 18px;margin:0 0 18px}
+.callout .t{font-weight:650;display:block;margin-bottom:4px;color:var(--link)}
+
+.total{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:12px 18px;margin:20px 0 0;
+  font-size:1rem;font-weight:650;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.total span{color:var(--muted);font-weight:400;font-size:.85rem}
+.total em{font-style:normal;font-size:1.25rem;color:var(--accent)}
+
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+@media (max-width:600px){
+  .wrap{padding:24px 14px 48px}
+  h1{font-size:1.5rem}
+}
+@media print{
+  nav.weeks,.crumb,footer{display:none}
+  body{font-size:12px}
+  .wrap{max-width:none;padding:0}
+  .tw{overflow:visible}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><span>Lembar Kerja</span><span>LK 11</span></nav>
+<nav class="weeks"><span class="lbl">Lembar Kerja</span><a href="lk-01.html">LK 01</a><a href="lk-02.html">LK 02</a><a href="lk-03.html">LK 03</a><a href="lk-04.html">LK 04</a><a href="lk-05.html">LK 05</a><a href="lk-06.html">LK 06</a><a href="lk-07.html">LK 07</a><a href="lk-09.html">LK 09</a><a href="lk-10.html">LK 10</a><a href="lk-11.html" aria-current="page">LK 11</a><a href="lk-12.html">LK 12</a><a href="lk-13.html">LK 13</a><a href="lk-14.html">LK 14</a><a href="index.html">Indeks</a></nav>
+<h1>Lembar Kerja Praktis: Peta Pemangku Kepentingan &amp; Deliberasi Banyak Pihak</h1><ul class="meta"><li>Bab <b>11</b></li><li>Mahasiswa: <b>Agastya Tristan Dhaniswara (18225093)</b></li><li>Prodi: <b>Sistem dan Teknologi Informasi (STI) Semester 3 ITB</b></li></ul>
+<main>
+<p><em>Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI</em> <em>Topik: Bab 11 — Negosiasi Banyak Pihak: Mencari Kesepakatan yang Dapat Diterima (Kuliah 11)</em></p>
+<hr />
+<h2 id="identitas-simulasi-kelompok">👥 Identitas Simulasi &amp; Kelompok</h2>
+<ul>
+<li><strong>Nama Projek/Skenario Kasus:</strong> Penentuan scope tugas besar OOP: core, file I/O, dan peran demo</li>
+<li><strong>Nama Kelompok / Kelas:</strong> Kelompok OOP Semester 3 / KIPP-2</li>
+<li><strong>Tanggal Simulasi:</strong> 5 November 2026, 13.00–14.00, Lab OOP</li>
+<li><strong>Anggota Kelompok &amp; Peran yang Dimainkan:</strong>
+<ol type="1">
+<li>Agas (Peran: Fasilitator / Moderator Meja Bundar)</li>
+<li>Ariya (Peran: Pemangku Kepentingan A — pemegang class diagram dan core OOP)</li>
+<li>Owen (Peran: Pemangku Kepentingan B — pemegang modul file I/O)</li>
+<li>Randy (Peran: Pemangku Kepentingan C — pemegang test case dan demo)</li>
+<li>Naufal (Peran: Pemangku Kepentingan D — asisten lab OOP dan pemegang batas rubrik)</li>
+<li>Jose (Peran: Pemangku Kepentingan E — koordinator akademik yang menjaga tenggat; diperankan dalam simulasi)</li>
+</ol></li>
+</ul>
+<hr />
+<h2 id="esensi-pembelajaran-bab-11">🎯 Esensi Pembelajaran Bab 11</h2>
+<p>Di dunia kerja nyata, keputusan besar tidak pernah terjadi dalam ruang hampa satu-lawan-satu. Anda akan berhadapan dengan <strong>jaring pemangku kepentingan (stakeholders)</strong> yang memiliki posisi, batasan wewenang, kendala, dan nilai batin yang saling bertabrakan.</p>
+<p>Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin <strong>Deliberasi</strong>—sebuah proses komunikasi kolaboratif untuk mencari tindakan bersama secara jujur, bertanggung jawab, dan bermartabat, alih-alih melakukan debat kusir demi mencari siapa yang menang atau kalah.</p>
+<hr />
+<h2 id="bagian-1-memetakan-jaring-pemangku-kepentingan-stakeholder-mapping">📌 BAGIAN 1: Memetakan Jaring Pemangku Kepentingan (Stakeholder Mapping)</h2>
+<p><em>Petunjuk: Sebelum memulai simulasi negosiasi lisan, setiap anggota kelompok yang memegang peran wajib mengisi kolom barisnya secara mandiri berdasarkan skenario peran masing-masing. Fasilitator bertugas memandu pengisian agar data awal terpetakan secara objektif.</em></p>
+<h3 id="matriks-peta-pemangku-kepentingan"><strong>Matriks Peta Pemangku Kepentingan</strong></h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Pemangku Kepentingan</th>
+<th style="text-align: left;">🛑 POSISI (Tuntutan Kaku/Solusi Sepihak yang Disuarakan)</th>
+<th style="text-align: left;">🔑 KEPENTINGAN (Kebutuhan Batin, Rasa Aman, atau Harapan Nyata)</th>
+<th style="text-align: left;">⚠️ KENDALA &amp; BATASAN (Wewenang, Anggaran, Waktu, Aturan)</th>
+<th style="text-align: left;">💎 NILAI (Mengapa masa depan ini berharga bagi perannya?)</th>
+<th style="text-align: left;">📈 Keadaan TAIDA Awal (T / A / I / D / A)*</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>A: Ariya</strong> <em>(pemegang core OOP)</em></td>
+<td style="text-align: left;">“Core OOP saja, jangan tambah file I/O. Kita tidak punya waktu untuk fitur tambahan.”</td>
+<td style="text-align: left;">Ingin core selesai dan ia benar-benar memahami setiap baris kode; takut ditinggal sendirian menyelesaikan bagian yang belum jadi.</td>
+<td style="text-align: left;">Waktu empat hari, beban tugas Basdat, dan class diagram yang masih memiliki method belum diimplementasikan.</td>
+<td style="text-align: left;">Rasa aman karena kompetensi inti dikuasai dan hasil karyanya dapat dipertanggungjawabkan.</td>
+<td style="text-align: left;"><strong>Desire (D)</strong> <em>(ingin selesai, tetapi perlu jaminan core tidak melebar)</em></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>B: Owen</strong> <em>(pemegang file I/O)</em></td>
+<td style="text-align: left;">“Harus ada file I/O supaya presentasi tidak membosankan dan nilainya kuat.”</td>
+<td style="text-align: left;">Ingin hasil yang terlihat berbeda dan peran yang diakui; khawatir presentasi core saja terasa datar.</td>
+<td style="text-align: left;">Belum pernah memakai file I/O di C++ dan waktu belajar terbatas.</td>
+<td style="text-align: left;">Pengakuan atas kontribusi dan kesempatan belajar yang terlihat oleh penilai.</td>
+<td style="text-align: left;"><strong>Interest (I)</strong> <em>(tertarik pada gagasan, belum melihat jalur belajar yang aman)</em></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>C: Randy</strong> <em>(pemegang test case dan demo)</em></td>
+<td style="text-align: left;">“Aku mau bagian login atau menu, jangan cuma jadi tester.”</td>
+<td style="text-align: left;">Ingin peran yang bermakna dan bukti kontribusi yang terlihat, bukan pekerjaan pinggiran.</td>
+<td style="text-align: left;">Belum menguasai pointer dan struktur class; waktu terbatas karena tugas Jarkom.</td>
+<td style="text-align: left;">Rasa dihargai sebagai anggota kelompok dan bukti bahwa perannya penting.</td>
+<td style="text-align: left;"><strong>Attention (A)</strong> <em>(sadar ingin berkontribusi, tetapi belum melihat peran yang cocok)</em></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>D: Naufal</strong> <em>(asisten lab/rubrik)</em></td>
+<td style="text-align: left;">“Core wajib; file I/O bonus terbatas. Login tidak diminta rubrik.”</td>
+<td style="text-align: left;">Ingin penilaian yang dapat diverifikasi, lab yang siap, dan mahasiswa tidak mengejar fitur di luar rubrik.</td>
+<td style="text-align: left;">Waktu review terbatas dan aturan penggunaan lab.</td>
+<td style="text-align: left;">Keadilan penilaian dan standar akademik yang dapat dipertanggungjawabkan.</td>
+<td style="text-align: left;"><strong>Desire (D)</strong> <em>(ingin scope jelas dan dapat diperiksa)</em></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>E: Jose</strong> <em>(koordinator akademik)</em></td>
+<td style="text-align: left;">“Tenggat tetap. Jangan ada perubahan scope yang membuat pengumpulan mundur.”</td>
+<td style="text-align: left;">Ingin jadwal yang dapat diprediksi dan tidak ada permintaan perpanjangan mendadak.</td>
+<td style="text-align: left;">Kalender akademik resmi dan komunikasi ke kelas.</td>
+<td style="text-align: left;">Akuntabilitas dan kepercayaan bahwa tenggat dihargai.</td>
+<td style="text-align: left;"><strong>Attention (A)</strong> <em>(sadar scope perlu dibatasi, tetapi belum melihat mekanisme keputusannya)</em></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>*Keterangan Keadaan TAIDA Awal:</em> * <strong>Target (T):</strong> Belum tahu atau menolak berkomunikasi. * <strong>Attention (A):</strong> Sadar ada masalah tetapi belum tentu tertarik dengan solusi Anda. * <strong>Interest (I):</strong> Tertarik dengan gagasan solusi, tetapi belum melihat hubungan nyata dengan bebannya. * <strong>Desire (D):</strong> Sangat menginginkan masa depan yang ditawarkan, tetapi masih khawatir akan risiko/biaya. * <strong>Action (A):</strong> Sudah siap berkomitmen mengambil tindakan nyata bersama.</p>
+<hr />
+<h2 id="bagian-2-proses-deliberasi-menggali-kepentingan-tersembunyi-the-hidden-agenda">📌 BAGIAN 2: Proses Deliberasi — Menggali Kepentingan Tersembunyi (The Hidden Agenda)</h2>
+<p><em>Petunjuk: Fasilitator memimpin diskusi meja bundar selama 10 menit pertama. Fasilitator dilarang langsung menawarkan solusi kompromi. Fokus utama adalah menggunakan teknik mendengarkan tiga tingkat (Kata, Makna, Pribadi) untuk membedakan Posisi dari Kepentingan yang sebenarnya.</em></p>
+<h3 id="daftar-pertanyaan-penyelidikan-fasilitator-saran-repertoar"><strong>Daftar Pertanyaan Penyelidikan Fasilitator (Saran Repertoar):</strong></h3>
+<ol type="1">
+<li><em>“Jika posisi atau tuntutan Anda [X] tidak sepenuhnya terpenuhi hari ini, perubahan buruk apa yang paling Anda khawatirkan akan terjadi pada pekerjaan/kehidupan Anda?”</em></li>
+<li><em>“Di balik tuntutan Anda untuk mempertahankan/mengubah sistem ini, apa kebutuhan terdalam yang ingin Anda amankan?”</em></li>
+<li><em>“Adakah kekhawatiran mengenai risiko, biaya, atau usaha ekstra yang belum sempat Anda suarakan kepada kami?”</em></li>
+</ol>
+<h3 id="catatan-temuan-kepentingan-tersembunyi-diisi-oleh-fasilitator"><strong>Catatan Temuan Kepentingan Tersembunyi (Diisi oleh Fasilitator):</strong></h3>
+<ul>
+<li><strong>Temuan pada Ariya:</strong> Tuntutan “core saja” bukan penolakan terhadap file I/O. Ia takut ditinggal sendirian menyelesaikan core yang belum lulus test, lalu file I/O menambah beban tanpa ada yang membantu. Kebutuhannya adalah <strong>kepastian bahwa core dibekukan dan diselesaikan lebih dulu</strong>.</li>
+<li><strong>Temuan pada Owen:</strong> Ia tidak sekadar ingin fitur tambahan. Ia takut perannya tidak terlihat dan presentasi dinilai datar. Kebutuhannya adalah <strong>jalur belajar file I/O yang aman dan peran yang diakui</strong>, bukan memenangkan fitur.</li>
+<li><strong>Temuan pada Randy:</strong> Ia menolak label “tester” karena merasa pekerjaan itu tidak terlihat. Kebutuhannya adalah <strong>deliverable yang memiliki nama dan panggung</strong>, misalnya test case dan segmen demo.</li>
+<li><strong>Temuan pada Naufal:</strong> Kekhawatirannya bukan sekadar aturan, tetapi <strong>bukti penilaian yang tidak bisa diverifikasi</strong>. Ia ingin setiap klaim dipetakan ke rubrik dan lab tidak dipakai di luar kesepakatan.</li>
+<li><strong>Temuan pada Jose:</strong> Ia tidak menentang ide, tetapi takut <strong>perubahan scope mendadak</strong> merusak jadwal kelas. Kebutuhannya adalah tanggal keputusan yang pasti dan komunikasi resmi.</li>
+</ul>
+<hr />
+<h2 id="bagian-3-menciptakan-pilihan-solusi-tanpa-menilai-brainstorming-sandbox">📌 BAGIAN 3: Menciptakan Pilihan Solusi Tanpa Menilai (Brainstorming Sandbox)</h2>
+<p><em>Petunjuk: Di tahap ini, seluruh anggota kelompok dilarang keras mengkritik, memotong, atau menilai kelayakan ide yang masuk. Tuliskan sebanyak mungkin alternatif solusi kreatif yang mampu mempertemukan kepentingan-kepentingan yang tampaknya bertolak belakang di atas.</em></p>
+<h3 id="kotak-pasir-ide-ideation-sandbox"><strong>Kotak Pasir Ide (Ideation Sandbox)</strong></h3>
+<ul>
+<li><strong>Ide Alternatif 1 (Menjembatani Ariya &amp; Owen):</strong> Scope bersyarat: core wajib lulus test pada Rabu pukul 22.00; file I/O hanya dikerjakan pada Kamis jika core sudah lulus. Dengan begitu Ariya mendapat kepastian core, dan Owen tetap punya jalur belajar file I/O tanpa mengorbankan syarat penilaian.</li>
+<li><strong>Ide Alternatif 2 (Menjembatani Randy &amp; Kebutuhan Peran Terlihat):</strong> Randy tidak mengerjakan login, tetapi memegang <strong>test case dan skrip demo</strong>. Ia tampil membawakan segmen demo selama tiga menit, sehingga perannya terlihat tanpa menambah fitur di luar rubrik.</li>
+<li><strong>Ide Alternatif 3 (Menjembatani Naufal &amp; Keterbatasan Review):</strong> Setiap artefak dipetakan ke empat pilar OOP (inheritance, polymorphism, encapsulation, dan program yang dapat didemokan). Naufal hanya me-review peta rubrik selama 15 menit, bukan membaca seluruh kode.</li>
+<li><strong>Ide Alternatif 4 (Menjembatani Jose &amp; Kepastian Tenggat):</strong> Tetapkan satu tanggal keputusan scope (Kamis pukul 12.00) dan satu stop rule: jika core belum lulus pada Rabu pukul 22.00, file I/O dibatalkan tanpa perpanjangan tenggat. Jose mendapat kepastian jadwal, kelompok mendapat batas yang jelas.</li>
+<li><strong>Ide Alternatif 5 (Menjembatani Demo &amp; Risiko Integrasi):</strong> File I/O dikerjakan di branch terpisah dan hanya di-merge jika core lulus. Demo utama tetap berjalan dari branch core, sehingga risiko fitur tambahan tidak menjatuhkan program yang dinilai.</li>
+</ul>
+<hr />
+<h2 id="bagian-4-perumusan-dokumen-kesepakatan-bersama">📌 BAGIAN 4: Perumusan Dokumen Kesepakatan Bersama</h2>
+<p><em>Petunjuk: Setelah mengevaluasi kelayakan ide di Bagian 3, rumuskan kesepakatan tindakan nyata yang disetujui bersama oleh semua pihak. Ingat, kesepakatan tidak menuntut kesamaan pikiran, melainkan kesepakatan tindakan terkoordinasi yang adil dan dapat dipertanggungjawabkan.</em></p>
+<h3 id="matriks-komitmen-tindakan-nyata"><strong>Matriks Komitmen Tindakan Nyata</strong></h3>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">SIAPA (Penanggung Jawab Utama)</th>
+<th style="text-align: left;">MELAKUKAN APA (Tindakan Spesifik &amp; Jelas)</th>
+<th style="text-align: left;">KAPAN (Tenggat Waktu Konkret)</th>
+<th style="text-align: left;">PRASYARAT &amp; SYARAT (Sumber daya/kondisi yang harus ada)</th>
+<th style="text-align: left;">UKURAN SELESAI (Kapan tugas ini dinyatakan 100% tuntas?)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>A: Ariya</strong></td>
+<td style="text-align: left;">Menyelesaikan class diagram dan implementasi core OOP, lalu menjalankan test empat pilar.</td>
+<td style="text-align: left;">Rabu, 11 November 2026, pukul 22.00.</td>
+<td style="text-align: left;">Class diagram final dan branch core yang dapat dikompilasi.</td>
+<td style="text-align: left;">Empat pilar OOP lulus test; log test dan riwayat commit tersedia.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>B: Owen</strong></td>
+<td style="text-align: left;">Mengerjakan branch file I/O hanya jika core lulus; menyiapkan satu alur baca-tulis sederhana untuk demo.</td>
+<td style="text-align: left;">Kamis, 12 November 2026, pukul 12.00 (keputusan lanjut/batal).</td>
+<td style="text-align: left;">Core lulus test Rabu pukul 22.00; branch core sudah stabil.</td>
+<td style="text-align: left;">Branch file I/O dapat dikompilasi dan dijalankan; jika core tidak lulus, branch tidak di-merge dan keputusan dicatat.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>C: Randy</strong></td>
+<td style="text-align: left;">Menyusun lima test case dan skrip demo tiga menit untuk segmen presentasi.</td>
+<td style="text-align: left;">Rabu, 11 November 2026, pukul 22.00.</td>
+<td style="text-align: left;">API/core dari Ariya dan skenario demo dari Agas.</td>
+<td style="text-align: left;">Lima test case berjalan; skrip demo diuji sekali di depan kelompok.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>D: Naufal</strong></td>
+<td style="text-align: left;">Memeriksa peta rubrik dan kesiapan lab untuk demo.</td>
+<td style="text-align: left;">Kamis, 12 November 2026, pukul 13.00.</td>
+<td style="text-align: left;">Artefak Ariya, Owen, dan Randy dikirim sebelum pukul 12.00.</td>
+<td style="text-align: left;">Catatan review tertulis: setiap artefak dipetakan ke empat pilar OOP; lab siap dipakai.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>E: Jose</strong></td>
+<td style="text-align: left;">Mengumumkan tanggal keputusan scope dan menegaskan tidak ada perpanjangan tenggat kecuali force majeure.</td>
+<td style="text-align: left;">Kamis, 12 November 2026, pukul 10.00.</td>
+<td style="text-align: left;">Keputusan scope dari fasilitator dan kesepakatan kelompok.</td>
+<td style="text-align: left;">Pengumuman terkirim ke kelas dan tercatat di grup; tidak ada permintaan perpanjangan setelahnya.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Fasilitator: Agas</strong></td>
+<td style="text-align: left;">Mengintegrasikan branch, menyusun dokumentasi, dan memimpin review keputusan.</td>
+<td style="text-align: left;">Kamis, 12 November 2026, pukul 12.30.</td>
+<td style="text-align: left;">Semua branch dan catatan review tersedia.</td>
+<td style="text-align: left;">Program utama dapat dibangun; dokumentasi memuat pembagian tugas, dissent, dan bukti test.</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="bagian-5-evaluasi-jalur-ganda-dual-track-evaluation">📌 BAGIAN 5: Evaluasi Jalur Ganda (Dual-Track Evaluation)</h2>
+<p><em>Petunjuk: Negosiasi yang bertanggung jawab dan ksatria diukur melalui dua jalur yang seimbang. Setiap anggota kelompok memberikan penilaian mandiri (Skala 1 - 5) setelah simulasi berakhir.</em></p>
+<h3 id="jalur-tugas-apakah-target-tindakan-tercapai-secara-efektif"><strong>1. JALUR TUGAS (Apakah target tindakan tercapai secara efektif?)</strong></h3>
+<ul>
+<li><strong>Skor Kelompok (1 s.d. 5):</strong> <strong>4</strong> / 5</li>
+<li><em>Bukti Nyata:</em> Kesepakatan di Bagian 4 operasional: setiap pihak memiliki owner, tenggat, prasyarat, dan ukuran selesai. Core dilindungi sebagai syarat penilaian, file I/O memiliki jalur bersyarat, dan Randy memperoleh peran demo yang terlihat. Skor belum 5 karena hasil file I/O masih bergantung pada test core dan demo belum dijalankan saat simulasi berakhir; keberhasilan tindakan baru dapat dinilai setelah bukti test dan demo tersedia.</li>
+</ul>
+<h3 id="jalur-relasi-apakah-rasa-hormat-martabat-batin-dan-kerja-sama-terpelihara"><strong>2. JALUR RELASI (Apakah rasa hormat, martabat batin, dan kerja sama terpelihara?)</strong></h3>
+<ul>
+<li><strong>Skor Kelompok (1 s.d. 5):</strong> <strong>5</strong> / 5</li>
+<li><em>Bukti Nyata:</em> Tidak ada pihak yang merasa terancam, terpaksa, atau dibungkam. Ariya tidak dipaksa menerima file I/O; Owen tetap menyatakan dissent dan mendapat jalur bersyarat; Randy memperoleh peran yang bermakna; Naufal memegang otoritas rubrik; Jose mendapat kepastian tenggat. Fasilitator memastikan pihak paling sunyi, Randy, berbicara lebih awal pada babak kedua dengan pertanyaan langsung tentang peran yang ia inginkan. Setiap peserta diminta menyatakan apakah keputusan tercatat akurat, dan semua menyatakan posisinya terwakili.</li>
+</ul>
+<hr />
+<h2 id="lembar-refleksi-akhir-fasilitator-300-kata">🖋️ Lembar Refleksi Akhir Fasilitator (300 kata)</h2>
+<p><em>(Diisi secara mandiri oleh Fasilitator Kelompok setelah simulasi selesai)</em></p>
+<blockquote>
+<p><em>“Komunikasi profesional yang bertanggung jawab adalah komunikasi lingkar tertutup yang menghargai kebebasan memilih orang lain tanpa manipulasi. Refleksikan bagaimana Anda membaca kejutan di lapangan, menangkap makna nonverbal dari pihak-pihak yang defensif, serta bagaimana Anda mengelola ego kelompok agar tidak terjebak dalam perangkap debat kusir.”</em></p>
+<p><strong>Tuliskan refleksi Anda di bawah ini:</strong></p>
+</blockquote>
+<p>Simulasi ini mengajarkan saya bahwa fasilitator bukan penengah yang mencari kompromi tercepat, melainkan penjaga proses agar setiap kepentingan terlihat. Di awal diskusi, Ariya mendominasi dengan bicara cepat sambil menunjuk class diagram; Owen bersandar dan beberapa kali membetulkan posisi duduk; Randy menunduk dan hanya berbicara ketika ditanya; Jose melihat jam dan menyebut tenggat. Saya hampir langsung menawarkan solusi “core dulu, file I/O belakangan”, tetapi saya menahan diri dan lebih dulu bertanya apa yang masing-masing khawatirkan kehilangan.</p>
+<p>Kejutan terbesar adalah Owen, yang tampak defensif, ternyata bukan ingin menang soal fitur. Ia takut perannya tidak terlihat. Randy, yang paling diam, ternyata menyimpan kemarahan karena merasa selalu ditempatkan sebagai penguji. Ariya, yang paling vokal, sebenarnya takut ditinggal menyelesaikan core. Setelah saya memparafrasa ketiga kekhawatiran itu, nada ruangan berubah: Owen berhenti membela file I/O sebagai tuntutan dan mulai membicarakannya sebagai jalur belajar; Randy mengusulkan test case dan demo; Ariya bersedia membekukan core lebih dulu.</p>
+<p>Saya juga harus mengelola ego saya. Sebagai orang yang paling memahami teknis, saya tergoda menjelaskan solusi dan mengambil alih integrasi. Saya menahannya dengan menulis pertanyaan di kertas dan menyerahkan keputusan teknis kepada Ariya serta keputusan rubrik kepada Naufal. Ketika Jose menekan tenggat, saya tidak menjadikannya alasan untuk memotong diskusi; saya memakai tenggat itu sebagai batas keputusan yang justru mempercepat kesepakatan.</p>
+<p>Kekurangan saya: saya belum cukup menggali kekhawatiran Jose tentang risiko akademik, dan saya masih berbicara lebih banyak daripada Randy pada sepuluh menit pertama. Ke depan, saya akan membuka dengan pertanyaan kepada pihak yang paling sunyi, menuliskan posisi dan kepentingan di papan agar tidak ada yang hilang, dan menutup dengan meminta setiap orang menyatakan apakah keputusan tercatat akurat. Saya juga belajar bahwa kesepakatan yang baik harus menyebut apa yang tidak disepakati, bukan hanya apa yang disetujui. Deliberasi yang baik tidak menghasilkan semua orang setuju; ia menghasilkan keputusan yang dapat diperiksa dan hubungan yang tetap utuh.</p>
+<hr />
+</main>
+<footer>
+  <span>Agastya Tristan Dhaniswara &middot; 18225093 &middot; KIPP-2</span>
+  <span>Sumber: <code>lk/lk-11.qmd</code></span>
+</footer>
+</div>
+</body>
+</html>

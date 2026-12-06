@@ -16,8 +16,17 @@ listing:
   page-size: 20
 ---
 
-Perbarui metadata di bagian atas setiap file `week-XX.qmd`. Nilai `status` yang disarankan: `Belum dimulai`, `Draft`, `Siap dinilai`, `Perlu revisi`, atau `Tercapai`.
+Seluruh halaman Minggu 1–15 berstatus **Siap dinilai**. Setiap halaman memuat konteks, evidence, analisis komunikasi, dan self-assessment. Status dapat diubah menjadi `Perlu revisi` atau `Tercapai` setelah assessor memberikan umpan balik.
 
 ::: {.callout-tip title="Butuh contoh?"}
 Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.
 :::
+
+## Template UTS
+
+[Buka portfolio Minggu 8](week-08.qmd) untuk makalah pra-UTS dan lima laporan sesi 1, 2a, 2b, 3a, 3b. Laporan lengkap tersedia di `portfolio/UTS` dan sudah siap dinilai.
+
+## Template UAS
+
+[Buka portfolio UAS Triune](UAS/index.qmd) untuk menautkan kontribusi, review, uji pengguna, showcase, dan refleksi individual. [Lihat contoh UAS](../examples/UAS/index.qmd). UAS dicatat terpisah dari capstone Minggu 15.
+

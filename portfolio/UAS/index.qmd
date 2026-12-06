@@ -1,0 +1,23 @@
+---
+title: "Portfolio UAS — KIPP Triune Academic Commons"
+status: "Draf — menunggu bukti showcase"
+---
+
+Indeks ini menghubungkan bukti kontribusi di repositori Triune. Pengelompokan di bawah merangkum bukti yang sudah ada; tidak ada karya tambahan di luar repositori.
+
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 01 (tema AI for Learning). Anggota: Farrel Garuda Haryono (18225121), Agastya Tristan Dhaniswara (18225093), Banu Agil Triyanto (18225109), Rosianna Maria Aviv Silalahi (18225083), Tirta Wening Putri Harsono (18225095), dan Athaillah Akmalu Ramadhan (18225105). Portfolio ini ditulis oleh Agastya Tristan Dhaniswara. Repositori resmi: [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons). Periode kerja yang tercatat pada bagian saya: 6–7 Desember 2026. Status PR #46: terbuka (*open*); PR #61 (C-L01): *draft*.
+
+- [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
+- [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
+- [Showcase dan Hasil](03-showcase.qmd)
+- [Refleksi Individual](04-refleksi-individual.qmd)
+
+## Pemeriksaan submisi
+
+- [x] ID penugasan, Issue, PR dan kontribusi saya dapat ditelusuri (S-L01, PR #46, tujuh commit pada branch `tim-01/S-L01-belajar-konsep-sulit`). Repositori menonaktifkan Issue, sehingga koordinasi berjalan lewat PR.
+- [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR ditulis apa adanya.
+- [ ] Bukti showcase dan refleksi seluruh anggota: bagian saya tersedia; bagian anggota lain dan catatan showcase belum ada di portfolio ini. Nama dan NIM seluruh anggota sudah tercatat.
+- [x] Tautan mengarah ke repositori publik; tidak ada data pribadi (soal latihan fiktif).
+- [ ] Status "Siap dinilai" menunggu bukti showcase dilengkapi.
+
+[Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

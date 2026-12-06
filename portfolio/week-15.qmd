@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -18,8 +18,129 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 3 Desember 2026, 16.00–16.45, Lab Komputer. Sesi klinik teknis semester 3 yang saya fasilitasi untuk empat rekan, dengan Naufal sebagai observer dan timekeeper.
+
+**Persons dan relationship:** Agas (fasilitator), Ariya (OOP), Randy (Jaringan Komputer), Jose (Arsitektur Komputer), Owen (Pemodelan Basis Data), dan Naufal (asisten lab/observer). Hubungan setara sebagai rekan seangkatan, dengan Naufal memegang otoritas aturan lab dan penilaian.
+
+**Objective dan initial state:** Setiap orang pulang dengan satu langkah berikutnya yang terverifikasi, bukan menyelesaikan seluruh materi. Initial state: Ariya frustrasi karena method child tidak terpanggil; Randy terburu-buru karena VLSM sering salah; Jose terlalu percaya diri dan menganggap pipeline hazard hanya teori; Owen diam dan khawatir terlihat bodoh; Naufal mengamati waktu dan aturan lab.
+
+## Evidence
+
+### Person, character, dan performance plan
+
+| Person | Course | Initial state | Character yang dibutuhkan | Evidence yang ingin dihasilkan |
+|---|---|---|---|---|
+| Ariya | OOP | Frustrasi; method child tidak terpanggil melalui base pointer | Rekan yang mau menguji hipotesis | Satu hipotesis `virtual` yang diuji |
+| Randy | Jaringan Komputer | Terburu-buru; VLSM sering kelebihan host | Rekan yang memecah soal | Tiga soal VLSM yang diperiksa ulang |
+| Jose | Arsitektur Komputer | Terlalu percaya diri; hazard dianggap teori | Rekan yang mau menguji klaim | Satu pasangan instruksi dependen |
+| Owen | Pemodelan Basis Data | Diam; takut terlihat bodoh | Rekan yang memberi ruang | Satu tabel FD untuk 3NF |
+| Naufal | Lintas lab | Mengamati waktu dan aturan | Observer | Catatan waktu dan kualitas facilitasi |
+
+**Performance plan:** check-in dua menit, round-robin maksimal enam menit per orang, opsi pertanyaan tertulis, penutupan dengan owner dan deadline, lalu review 24 jam.
+
+### Transcript dan decisive adaptation
+
+::: {.evidence-block}
+Agas: "Tujuan kita 45 menit: satu langkah terverifikasi per orang, bukan menyelesaikan semua materi. Saya akan menjaga waktu. Naufal, tolong catat keputusan dan waktu."
+
+Ariya: "OOP-ku: method child tidak terpanggil saat lewat base pointer."
+
+Agas: "Apakah kamu sudah cek `virtual` di base class dan destruktor virtual?"
+
+Ariya: "Belum yang destruktor."
+
+Agas: "Oke, itu satu hipotesis. Kita uji lima menit, lalu lanjut."
+
+Randy: "Jarkom-ku VLSM. Aku selalu kelebihan host di subnet terakhir."
+
+Agas: "Kita tidak hitung semua sekarang. Kamu tulis ulang tiga soal VLSM, lalu cocokkan dengan Naufal besok."
+
+Jose: "Arkom-ku pipeline hazard. Menurutku hazard cuma teori, nggak muncul di kode biasa."
+
+Agas: "Bisa jadi. Tapi kamu bilang 'cuma teori' tanpa menguji. Kita cek satu pasangan instruksi dependen, lalu kamu putuskan sendiri."
+
+Owen: *(diam)*
+
+Agas: "Owen, kamu belum bicara. Kita punya dua cara: lisan sekarang atau tulis pertanyaan di kertas lalu saya bacakan tanpa nama. Mana yang lebih nyaman?"
+
+Owen: "Tulis saja."
+
+Agas: "Baik. Saya bacakan: 'Untuk 3NF, apakah tabel nilai perlu dipecah lagi?' Naufal, ini di luar keputusan saya; kamu yang punya otoritas rubrik."
+
+Naufal: "Perlu dicek functional dependency-nya. Owen, kamu tulis FD-nya dulu, lalu kita review."
+
+Owen: "Oke. Aku tulis di kertas."
+
+*Kontribusi saya:* Mengubah format dari lisan ke pertanyaan tertulis saat Owen diam, tanpa mempermalukannya, lalu menyerahkan keputusan isi kepada Naufal. Adaptasi ini menjaga waktu dan martabat Owen.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+**Perubahan state:** Owen bergerak dari menarik diri menjadi bersedia menulis dan berbicara; Ariya dari frustrasi menjadi pemilik hipotesis; Randy dari tergesa-gesa menjadi menerima latihan bertahap; Jose dari klaim "cuma teori" menjadi mau menguji; Naufal dari pengamat pasif menjadi penjaga otoritas yang aktif.
+
+### Agreement dan specific disagreement
+
+| Person | Action | Deadline | Bukti |
+|---|---|---|---|
+| Ariya | Menambahkan `virtual` dan virtual destructor, lalu menguji lewat base pointer | 4 Desember 2026 | Hasil test dan catatan error |
+| Randy | Mengerjakan tiga soal VLSM, mencocokkan dengan Naufal | 4 Desember 2026 | Tabel VLSM dan catatan review |
+| Jose | Menggambar timeline lima tahap untuk pasangan instruksi dependen | 4 Desember 2026 | Diagram pipeline |
+| Owen | Menulis tabel functional dependency untuk 3NF, review dengan Naufal | 4 Desember 2026 | Tabel FD dan catatan review |
+| Agas | Mengirim ringkasan keputusan dan checklist | 3 Desember 2026 pukul 20.00 | Pesan kelompok |
+| Naufal | Memverifikasi akses lab dan batas rubrik | 4 Desember 2026 | Catatan observer |
+
+**Specific disagreement:** Jose berpendapat klinik seharusnya membahas seluruh bab Arsitektur Komputer, bukan hanya pipeline hazard. Saya menolak memperluas scope karena waktu 45 menit dan tujuan sesi adalah satu langkah terverifikasi. Dissent dicatat; Jose menerima keputusan tanpa menyatakan setuju.
+
+### Observer feedback
+
+Naufal mencatat tiga hal:
+
+1. Ringkasan dan timebox berjalan; sesi selesai dalam 42 menit.
+2. Randy hampir mengambil seluruh waktu dengan VLSM; intervensi "kita tidak hitung semua sekarang" berhasil.
+3. Perpindahan ke pertanyaan tertulis membuat Owen ikut berkontribusi; ini adaptation paling menentukan.
+
+Kritik Naufal: "Kamu sempat memberi dua pertanyaan sekaligus ke Ariya. Untuk replay, ajukan satu pertanyaan lalu tunggu."
+
+### AI critique dan reflection
+
+AI saya gunakan sebelum sesi untuk mensimulasikan tiga keberatan dan menyusun daftar pertanyaan. Output AI menyarankan menjawab pertanyaan Owen dengan penjelasan lengkap tentang 3NF. Saya menolak saran itu karena akan memotong partisipasi Owen dan mengambil alih otoritas Naufal. Saya hanya memakai daftar pertanyaan sebagai persiapan; isi jawaban dan keputusan tetap berasal dari modul, data, dan Naufal.
+
+**Reflection:** Perubahan terpenting semester ini bukan kemampuan berbicara lebih lancar, melainkan kemampuan mengubah format komunikasi ketika person menunjukkan sinyal lemah. Pada sesi ini, diamnya Owen bukan penolakan, melainkan tanda bahwa format lisan tidak aman baginya. Saya juga belajar mengakhiri sesi dengan satu action per orang, bukan dengan kesimpulan umum.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Enam person dengan peran, state, dan otoritas berbeda dipetakan. Saya berperan sebagai fasilitator, bukan pengajar yang mengambil alih. |
+| Objective & state | Objective dibatasi pada satu langkah terverifikasi per orang. State semua peserta berubah dan diuji melalui action yang dapat diperiksa. |
+| Repertoire & language | Menggunakan timebox, pertanyaan tunggal, parafrasa, opsi format, dan penyerahan authority. Saya menghindari nasihat panjang dan diagnosis sepihak. |
+| Response & adaptation | Diamnya Owen direspons dengan format tertulis; klaim Jose direspons dengan pengujian; waktu Randy direspons dengan pemecahan tugas. Adaptasi mengubah proses, bukan hanya kata. |
+| Agreement/action | Enam action dengan owner, deadline, dan bukti; specific disagreement Jose dicatat; review 24 jam dijadwalkan. |
+| Relationship outcome | Owen merasa tidak dipermalukan; Ariya merasa tidak digurui; Randy merasa waktu dan kesulitannya dipahami; Jose merasa dissent-nya tercatat; Naufal menilai keputusan akurat. |
+
+## Penggunaan AI
+
+AI dipakai sebelum sesi untuk simulasi keberatan, bukan saat sesi. Prompt meminta daftar pertanyaan, bukan jawaban final. Output yang dipakai: urutan pertanyaan dan pengingat timebox. Output yang ditolak: jawaban lengkap untuk Owen dan perluasan scope Arsitektur Komputer. Tidak ada data pribadi yang dimasukkan. Keputusan sesi tetap milik Agas, peserta, dan Naufal.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+1. Owen: "Aku tidak merasa dipermalukan karena boleh menulis dulu. Kalau dipaksa bicara, aku mungkin diam saja sampai selesai."
+2. Ariya: "Kamu tidak langsung menjelaskan jawabannya, jadi aku tetap yang menguji kodeku."
+3. Jose: "Aku masih tidak setuju cakupannya, tapi keputusan dan alasannya jelas."
+
+**Adaptation/replay:** Saya mempertahankan opsi pertanyaan tertulis dan penutupan dengan satu action per person. Pada replay berikutnya, saya akan mengajukan satu pertanyaan tunggal sebelum menunggu, sesuai kritik Naufal.
+
+**Next practice:** Berlatih jeda tiga detik setelah pertanyaan agar peserta punya ruang berpikir dan saya tidak menumpuk pertanyaan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Enam person dengan role, power, dan state berbeda dikelola |
+| Objective & State | 4 | Satu action terverifikasi per orang; perubahan state teramati |
+| Repertoire, Language & AI | 4 | Timebox, pertanyaan tertulis, dan batas AI dipilih dengan alasan |
+| Response & Adaptation | 4 | Diamnya Owen dan klaim Jose mengubah proses sesi |
+| Agreement, Action & Relationship | 4 | Owner, deadline, bukti, dissent, dan relationship outcome lengkap |
+
+**Total:** 20 / 20

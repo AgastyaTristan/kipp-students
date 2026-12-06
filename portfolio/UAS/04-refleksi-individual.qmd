@@ -1,0 +1,13 @@
+---
+title: "Refleksi Individual"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
+
+
+## Agastya Tristan Dhaniswara — 18225093
+
+- **Kontribusi:** Saya penulis utama S-L01 di Tim 01: prosedur enam langkah, jawaban acuan, transkrip uji coba 14 giliran, catatan atas transkrip, tabel troubleshooting, latihan mandiri dan rubrik. Bukti: [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46) dan tujuh commit pada branch `tim-01/S-L01-belajar-konsep-sulit`. Pada 7 Des saya menambahkan bukti uji C-L01 ([PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)).
+- **Komunikasi dan kolaborasi:** Tiga komentar review Tim 02 mengubah draf saya. Yang paling berpengaruh: bukti kompetensi "menemukan kesalahan AI" belum punya langkah eksplisit, sehingga langkah 5 saya ubah agar pengguna menulis satu hal dari jawaban AI yang dicek beserta hasilnya. Hasil sesi uji C-L01 menguatkan hal ini, karena soal S4 tetap rendah.
+- **Integritas AI:** Claude (Anthropic) membantu menyusun draf kerangka, prosedur dan soal latihan; Claude Sonnet 5.5 dipakai sebagai tutor pada uji coba langkah 3 dengan prompt P-L01 (6 Des 2026). Claude Code dipakai untuk menghitung ulang angka dengan skrip dan mencocokkan DOI dengan Crossref. Yang saya putuskan dan periksa sendiri: mengganti angka soal contoh, menambah aturan kapan boleh berhenti di langkah 3, menulis catatan atas transkrip (termasuk kesalahan tutor), dan menghitung ulang tiga angka acuan dengan kalkulator (19/68 ≈ 0,279; 60/106 ≈ 0,566; 45/83 ≈ 0,542). Transkrip disalin tanpa diubah. Keterbatasan: uji coba tutor hanya satu sesi, dan tutor terbukti membocorkan langkah serta salah mengutip hitungan.
+- **Pembelajaran:** Dari transkrip saya melihat bahwa petunjuk tutor yang paling membantu sekaligus memberi sebagian jawaban, jadi kualitas tutor tidak cukup diukur dari seberapa membantu ia terasa. Langkah perbaikan yang dapat diperiksa: revisi langkah 3 dan 5 serta tabel troubleshooting di PR #46. Langkah berikutnya: menambah latihan pemeriksaan jawaban AI dan mengujinya lagi pada 1–2 peserta baru.

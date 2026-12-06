@@ -1,0 +1,20 @@
+---
+title: "Showcase dan Hasil"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
+
+
+**Tautan artefak/katalog dan bahan atau bukti showcase:** artefak [S-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/46) (berkas `topics/01-ai-learning/02-skills/01-02-01-s-l01.qmd`), kasus [C-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/61), dan [Learning Path 01](https://github.com/azral1962/kipp-triune-academic-commons/pull/63) (*draft*).
+
+**Kebutuhan pengguna.** Mahasiswa yang belum belajar probabilitas cenderung menukar "peluang positif jika sakit" dengan "peluang sakit jika positif", dan sering memakai AI hanya untuk mendapat jawaban akhir.
+
+**Yang diperagakan.** S-L01 mengajarkan enam langkah: coba sendiri dulu, ubah persen menjadi tabel 1.000 orang, minta bantuan tutor AI hanya saat macet, kerjakan ulang tanpa catatan dan tanpa AI, periksa jawaban termasuk jawaban AI, lalu jelaskan dengan kata sendiri. Contoh soal: penyakit 2%, tes mendeteksi 95%, positif palsu 5%; jawabannya 19/68 ≈ 27,9%, bukan 95%.
+
+**Hasil uji.** Pada sesi uji C-L01, skor rata-rata naik dari 3 ke 7,5 dari 10 (*normalized gain* 0,64). Kemampuan mengenali kesalahan chatbot (S4) tetap rendah.
+
+**Perubahan, dampak, dan keterbatasan.** Setelah review Tim 02, ditambahkan baris troubleshooting, langkah eksplisit memeriksa jawaban AI, dan batas berhasil 3 dari 4. Keterbatasan: satu konsep, 4 peserta uji, PR belum digabung, artefak masih *draft*.
+
+**TAIDA dan peran II, CI, AI.** II: saya menghitung ulang angka dengan kalkulator dan memutuskan isi revisi. CI: review Tim 02 dan sesi uji bersama Tim 01+02. AI: tutor dengan prompt P-L01 pada langkah 3, dengan pemeriksaan manusia.
+
+**Pertanyaan dan saran tim lain, serta tindak lanjut:** [Isi: catatan sesi showcase kelas, tanggal, penanya, jawaban. Belum ada bukti showcase di repositori sehingga bagian ini sengaja tidak diisi.]

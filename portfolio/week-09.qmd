@@ -1,8 +1,8 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -18,8 +18,97 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 - Feature–benefit–value–outcome chain.
 - Risk, evidence threshold, response, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 22 Oktober 2026, 16.00–17.00, ruang kontrol Lab Komputer setelah sesi Praktikum Pemodelan Basis Data.
+
+**Persons dan relationship:** Agas (praktikan Basdat), Naufal (asisten lab Basdat), dan Randy (rekan kelompok uji coba). Hubungan kolaboratif dengan pembagian otoritas yang jelas: Naufal memegang konfigurasi server, Randy memegang data praktikum kelompoknya.
+
+**Objective dan initial state:** Menyepakati desired state yang dimiliki Naufal dan Randy untuk adopsi `pg-session-guard`, bukan hanya mengejar penurunan angka deadlock. Initial state: Naufal menilai pilot berhasil secara teknis, tetapi masih menganggap pembersihan schema sebagai beban tambahan; Randy hanya ingin datanya tidak tertimpa.
+
+## Evidence
+
+### Current dan desired state
+
+| Person | Current state | Desired state | Value | Acceptable risk |
+|---|---|---|---|---|
+| Naufal (asisten lab) | Deadlock turun dari 14 menjadi 2 *lock contention*, tetapi 3 schema yatim masih dibersihkan manual | Tidak ada schema yatim dan tidak ada tiket reset tambahan; asisten hanya menangani exception | Waktu asisten untuk pengecekan dan kepercayaan pada otomatisasi | Pilot dua sesi; auto-drop hanya untuk schema idle lebih dari 10 menit; pilot dihentikan jika data yang belum di-submit hilang |
+| Randy (rekan praktikan) | Data tabel kelompoknya tertimpa pada sesi 3 dan harus mengulang submit | Submit selesai sekali jalan dan nilai praktikum tidak hilang | Kepastian hasil praktikum | Satu reset manual masih dapat diterima asalkan data tidak hilang |
+
+### Feature–benefit–value–outcome chain
+
+`auto-create schema per NIM` → `sesi praktikan terisolasi` → `tidak ada lock wait antarkelompok` → `submit tidak tertimpa` → `nilai praktikum valid dan keluhan ke asisten berkurang`.
+
+Setiap panah adalah hipotesis yang perlu diuji, bukan hasil yang sudah terbukti. Data pilot baru menunjukkan penurunan *lock contention*; belum ada bukti bahwa nilai praktikum otomatis membaik.
+
+### Percakapan desired state
+
+::: {.evidence-block}
+Agas: "Fal, kalau pilot ini dianggap berhasil, keadaan seperti apa yang sebenarnya ingin Anda lihat?"
+
+Naufal: "Bukan sekadar deadlock hilang. Saya ingin tidak ada schema yatim yang harus saya bersihkan, dan tidak ada tiket reset tambahan. Kalau deadlock turun tetapi pembersihan schema masih manual, bagi saya itu belum berhasil."
+
+Agas: "Berarti ukuran keberhasilan Anda adalah beban pemeliharaan, bukan hanya angka error ya. Saya catat."
+
+Randy: "Kalau dari saya, berhasil itu kalau data kelompok saya tidak tertimpa dan kami tidak mengulang submit. Kemarin kami kehilangan waktu satu jam hanya untuk memasukkan ulang data."
+
+Agas: "Dua desired state ini berbeda. Naufal mengukur beban pemeliharaan, Randy mengukur keutuhan data. Kita uji keduanya, bukan menggabungkannya menjadi satu klaim."
+
+*Kontribusi saya:* Memisahkan dua desired state yang berbeda dan tidak menyamakan penurunan error dengan keberhasilan bagi kedua person.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+### Risk, evidence threshold, dan adaptasi
+
+Naufal mengangkat risiko yang belum terlihat di demo: "Kalau koneksi putus saat mahasiswa masih menulis query, siapa yang menjamin schema-nya tidak dihapus sebelum datanya di-submit?"
+
+Saya mengubah mekanisme solusi, bukan hanya menjelaskannya ulang:
+
+- **Auto-drop dibatasi:** hanya schema yang idle lebih dari 10 menit dan tidak memiliki transaksi aktif.
+- **Log pemilik schema:** setiap schema mencatat NIM, waktu dibuat, dan waktu terakhir aktif sehingga Naufal dapat menelusuri exception.
+- **Kontrol manual tetap ada:** Naufal dapat menonaktifkan auto-drop selama sesi ujian atau asistensi.
+- **Stop rule:** pilot dihentikan jika ada satu kejadian data yang belum di-submit hilang, bukan hanya jika deadlock muncul kembali.
+
+| Evidence threshold | Cara diukur | Review |
+|---|---|---|
+| Tidak ada data kelompok yang tertimpa | Log submit dan laporan Randy | Setiap akhir sesi |
+| Maksimal satu reset manual per sesi | Catatan Naufal | Setelah dua sesi |
+| Tidak ada schema yatim lebih dari 24 jam | Query daftar schema | 29 Oktober 2026 |
+
+**Perubahan state:** Naufal bergerak dari "pilot sudah cukup" menjadi bersedia menguji dengan stop rule dan batas auto-drop yang ia kontrol. Randy bergerak dari pasrah menerima risiko menjadi ikut menetapkan kriteria data yang tidak boleh hilang.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Naufal dibaca sebagai operator yang menilai keberhasilan dari beban kerja, bukan hanya angka teknis. Randy dibaca sebagai pengguna yang menilai keberhasilan dari keutuhan hasil praktikum. Saya berperan sebagai fasilitator yang menjaga kedua kepentingan tetap terlihat. |
+| Objective & state | Objective awal saya "menunjukkan pilot berhasil" berubah menjadi "mendefinisikan keberhasilan menurut Naufal dan Randy". State Naufal dan Randy berubah dari penerima solusi menjadi pemilik kriteria. |
+| Repertoire & language | Menggunakan pertanyaan kontrafaktual ("kalau deadlock turun tetapi pembersihan masih manual, apakah itu berhasil?"), parafrasa, dan bahasa hipotesis. Saya tidak memakai klaim "pasti aman" karena data pilot belum cukup. |
+| Response & adaptation | Risiko auto-drop direspons dengan membatasi cakupan, menambah log, dan menyerahkan kontrol manual kepada Naufal. Adaptasi ini mengubah mekanisme, bukan hanya kalimat persuasif. |
+| Agreement/action | Kesepakatan konkret: pilot dua sesi, auto-drop hanya untuk schema idle, log pemilik schema, stop rule kehilangan data, dan review 29 Oktober 2026. |
+| Relationship outcome | Naufal merasa otoritas dan beban kerjanya dihitung; Randy merasa kebutuhan datanya tidak ditenggelamkan oleh metrik teknis. Kepercayaan pada proses pilot meningkat. |
+
+## Penggunaan AI
+
+Tidak menggunakan AI dalam percakapan maupun penyusunan desired state. Pengecekan terakhir terhadap rantai manfaat dilakukan dengan membaca ulang log pilot dan catatan Naufal.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+1. Naufal (asisten lab): "Pertanyaanmu soal schema yatim itu yang membuat saya sadar desired state saya bukan cuma deadlock hilang."
+2. Randy (rekan praktikan): "Saya merasa kebutuhan kelompok saya ikut dicatat, bukan cuma dianggap keluhan."
+
+**Adaptation/replay:** Saya mempertahankan kebiasaan bertanya "kalau fitur ini berhasil, apa yang masih membuatmu repot?" sebelum menawarkan solusi tambahan.
+
+**Next practice:** Menetapkan satu metrik yang dimiliki target, bukan hanya metrik teknis yang mudah saya ukur.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Dua person dengan nilai keberhasilan berbeda dipetakan tanpa disamakan |
+| Objective & State | 4 | Current dan desired state dinyatakan oleh Naufal dan Randy sendiri |
+| Repertoire, Language & AI | 3 | Pertanyaan kontrafaktual dan parafrasa dipakai, tetapi rantai manfaat masih perlu diuji lebih ketat |
+| Response & Adaptation | 4 | Risiko auto-drop mengubah mekanisme dan menambahkan stop rule |
+| Agreement, Action & Relationship | 3 | Kesepakatan dan review jelas; bukti action baru akan tersedia setelah dua sesi |
+
+**Total:** 18 / 20

@@ -1,0 +1,25 @@
+---
+title: "Penugasan dan Kontribusi"
+---
+
+[Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
+
+
+**Tim, tema, periode dan tautan repo resmi:** Tim 01, tema AI for Learning, 6–7 Desember 2026, [repositori resmi](https://github.com/azral1962/kipp-triune-academic-commons).
+
+| ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
+|---|---|---|---|---|
+| **S-L01** (01.02.01) — Belajar satu konsep sulit dengan bantuan AI | Calon pengguna adalah mahasiswa yang belum belajar probabilitas dan statistika. Tim mewawancarai 3 responden dan mengujicobakan Form A kepada 5 orang (6 Des 2026), lalu menjalankan sesi uji dengan 4 peserta. Konsep contoh: teorema Bayes lewat soal tes penyakit. | Agastya Tristan Dhaniswara (18225093): penulis utama S-L01 (prosedur enam langkah, jawaban acuan, transkrip uji coba, troubleshooting, latihan mandiri). | [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46) | Terbuka; review Tim 02 sudah ditindaklanjuti. Artefak berstatus *draft*. |
+| K-L01 (prasyarat bacaan S-L01) | Prinsip "coba sendiri dulu" dan "AI sebagai tutor". | Farrel Garuda Haryono (18225121), penulis K-L01 (akun `Fargudd`). | [PR #23](https://github.com/azral1962/kipp-triune-academic-commons/pull/23) | Terbuka. |
+| P-L01 (prompt Socratic AI Tutor yang dipakai di S-L01) | Tutor yang bertanya, tidak memberi jawaban akhir. | Banu Agil Triyanto (18225109), penulis P-L01 (akun `justbanu`). | [PR #24](https://github.com/azral1962/kipp-triune-academic-commons/pull/24) | Terbuka. |
+| C-L01 (kasus pengukuran peningkatan pemahaman, memakai S-L01) | Sesi uji 4 peserta di luar Tim 01–02. | Rosianna Maria Aviv Silalahi (18225083; PR diajukan akun `rosianna-maria`), Tirta Wening Putri Harsono (18225095), dan Athaillah Akmalu Ramadhan (18225105), bersama Tim 02. Saya menambahkan bukti uji C-L01 ke S-L01. | [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61) | *Draft*. |
+
+**Bagian yang saya kerjakan (S-L01)**, dari riwayat commit:
+
+1. 6 Des: mengisi tutorial dan transkrip uji coba bersama tutor AI.
+2. 6 Des: mencatat pertanyaan tutor yang paling membantu, menghitung ulang angka dengan tangan, dan menambahkan hasil langkah 4 tanpa AI.
+3. 6 Des: merevisi catatan peran AI dan versi prompt P-L01 (v0.3) sesuai review.
+4. 6 Des: menindaklanjuti tiga komentar review Tim 02 (lihat [halaman review](02-review-dan-uji.qmd)).
+5. 7 Des: menambahkan bukti uji C-L01 pada bagian peer review dan uji pengguna.
+
+Status PR dan review ditulis sesuai kenyataan: belum ada yang digabung (*merge*).

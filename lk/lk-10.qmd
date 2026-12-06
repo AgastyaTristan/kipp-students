@@ -8,12 +8,12 @@ title: "Lembar Kerja Bab 10"
 ---
 
 ## 1. Identitas Proyek & Pihak yang Terlibat
-*   **Nama Proyek/Gagasan:** __________________________________________________
-*   **Tanggal Diskusi:** ________________________
+*   **Nama Proyek/Gagasan:** Pilot integrasi topologi tiga router dan tabel VLSM untuk tugas Jaringan Komputer
+*   **Tanggal Diskusi:** 29 Oktober 2026, 15.00–15.40, Lab Jaringan Komputer
 *   **Pihak-Pihak yang Menyusun Kesepakatan:**
-    1.  **Pihak A (Nama & Peran):** ____________________________________________
-    2.  **Pihak B (Nama & Peran):** ____________________________________________
-    3.  **Pihak Lain/Pengamat (Jika ada):** _______________________________________
+    1.  **Pihak A (Nama & Peran):** Owen, rekan kelompok Jaringan Komputer, pemilik tabel VLSM dan instalasi Packet Tracer
+    2.  **Pihak B (Nama & Peran):** Agas, rekan kelompok Jaringan Komputer, pemilik topologi dan integrator
+    3.  **Pihak Lain/Pengamat (Jika ada):** Naufal, asisten Lab Jaringan Komputer, pemegang otoritas penggunaan lab dan review kesiapan perangkat
 
 ---
 
@@ -34,13 +34,12 @@ Sebelum merumuskan tindakan, sepakati dahulu apa kebutuhan mendasar masing-masin
 | :--- | :--- | :--- |
 | **Contoh: Pemilik Kantin** | *"Aplikasi pemesanan harus sudah online dan dipakai semua pelanggan hari Senin depan tanpa kecuali."* | *Mencegah kerumunan antrean di depan kasir pada jam 12:00-13:00 karena keterbatasan staf kasir.* |
 | **Contoh: Tim Mahasiswa** | *"Kami butuh waktu tambahan 2 minggu lagi untuk merilis fitur pembayaran nontunai secara sempurna."* | *Menjaga keamanan data transaksi serta reputasi tim agar tidak meluncurkan sistem yang rentan error.* |
-| **Pihak A** | | |
-| **Pihak B** | | |
+| **Pihak A: Owen** | *"Kamu kerjakan topologinya, aku bantu tulis laporan saja."* | Menyelesaikan tugas tanpa terlihat tidak kompeten; ia belum memasang Packet Tracer dan tabel VLSM-nya masih kosong. Ia butuh rasa aman dan langkah belajar yang tidak mempermalukan. |
+| **Pihak B: Agas** | *"Kamu harus mengisi tabel VLSM sendiri; aku pegang topologi."* | Tugas selesai dengan bukti belajar Owen, bukan hanya hasil jadi. Saya juga perlu menjaga waktu integrasi agar tidak mengambil alih seluruh pekerjaan. |
+| **Pihak C: Naufal** | *"Lab hanya bisa dipakai sampai pukul 17.00; kirim file sebelum pukul 14.00."* | Lab siap dipakai, review bisa dilakukan, tidak ada overtime, dan penilaian kesiapan alat dapat dipertanggungjawabkan. |
 
 *   **Poin Temu Kepentingan Utama:**
-    *(Tuliskan 1-2 kalimat area kepentingan yang saling mendukung sebagai dasar kolaborasi)*
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
+    Kami semua ingin topologi yang benar-benar berjalan dan dapat dinilai, bukan hanya laporan yang terlihat selesai. Owen membutuhkan pengalaman mengisi VLSM, Agas membutuhkan integrator yang tidak mengerjakan semuanya sendiri, dan Naufal membutuhkan file awal serta batas waktu lab yang jelas. Titik temunya: **Owen mengisi VLSM, Agas menyiapkan topologi, Naufal me-review pada slot lab yang terbatas, lalu kami menguji bersama dengan stop rule.**
 
 ---
 
@@ -53,15 +52,17 @@ Gunakan rumus terstruktur ini untuk mengunci setiap rencana tindakan kelompok. *
 
 | No | SIAPA (Peran & Nama Jelas) | Melakukan APA (Tindakan spesifik, operasional, & terukur) | KAPAN (Tenggat waktu: Hari, Tanggal, Jam) | Sumber Daya/Prasyarat (Alat, data, atau persetujuan yang dibutuhkan) | DEFINISI SELESAI (Kriteria konkret untuk menyatakan tugas tuntas) | Metode Tindak Lanjut (Melalui apa, kapan, dan kepada siapa dilaporkan) |
 | :-- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Ex** | *Budi (Developer Database)* | *Melakukan migrasi data menu kantin dari file Excel ke basis data server utama.* | *Rabu, 16 Sept 2026, Pukul 15:00 WIB.* | *Daftar menu final dalam format .xlsx dari Ibu Siti (Pemilik Kantin).* | *Data menu sukses terbaca di halaman preview aplikasi tanpa karakter aneh/error.* | *Mengirim tangkapan layar (screenshot) sukses ke grup WhatsApp Tim Teknis.* |
-| **1** | | | | | | |
-| **2** | | | | | | |
-| **3** | | | | | | |
+| **Ex** | *Developer Database* | *Melakukan migrasi data menu kantin dari file Excel ke basis data server utama.* | *Rabu, 16 Sept 2026, Pukul 15:00 WIB.* | *Daftar menu final dalam format .xlsx dari Pemilik Kantin.* | *Data menu sukses terbaca di halaman preview aplikasi tanpa karakter aneh/error.* | *Mengirim tangkapan layar (screenshot) sukses ke grup WhatsApp Tim Teknis.* |
+| **1** | Owen (pemilik tabel VLSM) | Memasang Packet Tracer dan mengisi tiga soal VLSM: /28, /29, dan /30, termasuk jumlah host, network, broadcast, dan gateway. | Kamis, 29 Oktober 2026, pukul 21.00. | Laptop pribadi, installer Packet Tracer, modul VLSM, dan tabel kerja dari Agas. | Tiga tabel VLSM terisi; jumlah host dan gateway cocok dengan kunci modul; tangkapan layar tabel dikirim ke grup. | Mengirim tangkapan layar tabel ke grup kelompok dan Naufal pada Jumat, 30 Oktober 2026, pukul 13.40. |
+| **2** | Agas (integrator) | Menyelesaikan file topologi tiga router dan dua switch, memberi label VLAN serta trunk, lalu mengirim file ke Naufal. | Jumat, 30 Oktober 2026, pukul 14.00. | File `.pkt`, daftar alamat dari tabel VLSM Owen, dan catatan modul Jarkom. | File dapat dibuka; tiga router dan dua switch terpasang; label VLAN/trunk lengkap; tidak ada alamat yang bentrok. | Mengunggah file ke grup dan mengirim pesan konfirmasi ke Naufal pada pukul 14.00. |
+| **3** | Naufal (asisten lab) | Memeriksa file topologi dan kesiapan lab sebelum sesi, lalu mendampingi review topologi selama 30 menit. | Jumat, 30 Oktober 2026, pukul 14.00–14.30 untuk review file; lab dibuka pukul 15.00. | File topologi dari Agas, tabel VLSM Owen, dan jadwal lab. | Catatan review tertulis berisi minimal dua temuan teknis; lab siap dipakai pada pukul 15.00. | Menyampaikan temuan secara lisan saat lab dan menuliskannya di catatan review yang dikirim ke grup. |
+| **4** | Agas (integrator) | Menjalankan uji integrasi topologi bersama Owen di lab, mencatat hasil ping, dan menerapkan stop rule bila diperlukan. | Jumat, 30 Oktober 2026, pukul 15.00–16.30. | Lab Jarkom, file topologi final, tabel VLSM Owen, dan catatan Naufal. | Ping antardevice berhasil dan tangkapan layar disimpan; bila ping belum berhasil pukul 16.15, topologi disederhanakan menjadi dua router dan keputusan dicatat. | Mengirim tangkapan layar ping dan catatan kendala ke grup pada pukul 16.30. |
+| **5** | Agas (integrator) | Menyusun laporan final yang memuat tabel VLSM, topologi, bukti ping, temuan Naufal, dan pembagian tugas. | Minggu, 1 November 2026, pukul 19.00. | Semua bukti dari butir 1–4 dan format laporan mata kuliah. | Laporan final terkirim dan memuat bagian kontribusi Owen, Agas, dan Naufal; tidak ada klaim yang tidak didukung bukti. | Mengirim laporan ke grup dan portal pengumpulan pada pukul 19.00, lalu mencatat status pengumpulan. |
 
 ---
 
 ## Bagian 3: Kontrol Lingkar Komitmen (*Commitment Loop Checklist*)
-Komunikasi lingkar tertutup (*closed-loop communication*) menuntut kita memantau janji sejak pertama kali diucapkan hingga benar-benar diserahkan dan diterima secara memuaskan oleh penerima manfaat. 
+Komunikasi lingkar tertutup (*closed-loop communication*) menuntut kita memantau janji sejak pertama kali diucapkan hingga benar-benar diserahkan dan diterima secara memuaskan oleh penerima manfaat.
 
 Isilah matriks ini untuk melacak kesehatan komitmen setiap butir tindakan di atas:
 
@@ -74,46 +75,42 @@ Isilah matriks ini untuk melacak kesehatan komitmen setiap butir tindakan di ata
   [ Fase 4: PENERIMAAN ] ◄──────── [ Fase 3: BUKTI & PEMERIKSAAN ]
 ```
 
-1.  **Butir Tindakan No: ____**
-    *   **Fase 1: Janji Terbentuk (Hari/Tanggal):** ________________________
+1.  **Butir Tindakan No: 1 (Owen — tabel VLSM)**
+    *   **Fase 1: Janji Terbentuk (Hari/Tanggal):** Kamis, 29 Oktober 2026, pukul 15.40, di Lab Jaringan Komputer.
     *   **Fase 2: Checkpoint/Pemeriksaan Awal:**
-        *   *Kapan Checkpoint dilakukan? (Minimal 2 hari sebelum tenggat):* ________________________
-        *   *Apa kemajuan/kendala yang ditemukan saat checkpoint?* ______________________________________________________________________________________
+        *   *Kapan Checkpoint dilakukan? (Minimal 2 hari sebelum tenggat):* Kamis, 29 Oktober 2026, pukul 20.00. Checkpoint ini hanya H-1 karena tenggat lab sudah ditetapkan Jumat; risikonya saya akui dan saya pantau lewat pesan singkat.
+        *   *Apa kemajuan/kendala yang ditemukan saat checkpoint?* Owen sudah memasang Packet Tracer dan mengisi dua dari tiga soal. Soal /29 masih kelebihan host karena ia memakai mask /28. Saya tidak mengambil alih tabel; saya meminta ia menghitung ulang jumlah host dan mengirim hasilnya. Ia memperbaiki sendiri pada pukul 21.15.
     *   **Fase 3: Bukti & Pemeriksaan Mandiri:**
-        *   *Bukti nyata apa yang diserahkan sebagai hasil kerja?* ________________________
-        *   *Apakah hasil tersebut sudah memenuhi "Definisi Selesai" di Bagian 2?* `[ ] Ya`  `[ ] Belum`
+        *   *Bukti nyata apa yang diserahkan sebagai hasil kerja?* Tangkapan layar tiga tabel VLSM dan file `.pkt` yang dikirim ke grup pada 30 Oktober pukul 13.40.
+        *   *Apakah hasil tersebut sudah memenuhi "Definisi Selesai" di Bagian 2?* `[x] Ya`  `[ ] Belum`
     *   **Fase 4: Penerimaan Resmi:**
-        *   *Siapa penerima manfaat yang memeriksa dan menyatakan puas?* ________________________
-        *   *Catatan penerimaan:* ______________________________________________________________________________________
+        *   *Siapa penerima manfaat yang memeriksa dan menyatakan puas?* Naufal, asisten lab Jaringan Komputer.
+        *   *Catatan penerimaan:* Naufal mencatat bahwa tabel Owen sudah benar setelah koreksi /29; ia meminta agar gateway pada VLAN 20 dicocokkan ulang saat lab. Owen memperbaikinya sebelum ping.
 
-2.  **Butir Tindakan No: ____**
-    *   **Fase 1: Janji Terbentuk (Hari/Tanggal):** ________________________
+2.  **Butir Tindakan No: 2 (Agas — file topologi)**
+    *   **Fase 1: Janji Terbentuk (Hari/Tanggal):** Kamis, 29 Oktober 2026, pukul 15.40, di Lab Jaringan Komputer.
     *   **Fase 2: Checkpoint/Pemeriksaan Awal:**
-        *   *Kapan Checkpoint dilakukan?* ________________________
-        *   *Apa kemajuan/kendala yang ditemukan saat checkpoint?* ______________________________________________________________________________________
+        *   *Kapan Checkpoint dilakukan?* Kamis, 29 Oktober 2026, pukul 22.00 (H-1; sama seperti butir 1, karena file harus dikirim Jumat pukul 14.00).
+        *   *Apa kemajuan/kendala yang ditemukan saat checkpoint?* Tiga router dan dua switch sudah terpasang, tetapi label trunk belum lengkap dan gateway VLAN 20 masih kosong. Saya melengkapi label pada Jumat pagi, lalu mengirim file pukul 09.30 agar Naufal punya waktu review.
     *   **Fase 3: Bukti & Pemeriksaan Mandiri:**
-        *   *Bukti nyata apa yang diserahkan sebagai hasil kerja?* ________________________
-        *   *Apakah hasil tersebut sudah memenuhi "Definisi Selesai" di Bagian 2?* `[ ] Ya`  `[ ] Belum`
+        *   *Bukti nyata apa yang diserahkan sebagai hasil kerja?* File `.pkt` final dan tangkapan layar daftar VLAN/trunk yang dikirim ke grup pada 30 Oktober pukul 09.30.
+        *   *Apakah hasil tersebut sudah memenuhi "Definisi Selesai" di Bagian 2?* `[x] Ya`  `[ ] Belum`
     *   **Fase 4: Penerimaan Resmi:**
-        *   *Siapa penerima manfaat yang memeriksa dan menyatakan puas?* ________________________
-        *   *Catatan penerimaan:* ______________________________________________________________________________________
+        *   *Siapa penerima manfaat yang memeriksa dan menyatakan puas?* Naufal, asisten lab Jaringan Komputer.
+        *   *Catatan penerimaan:* Naufal menemukan gateway VLAN 20 masih salah saat review; saya memperbaikinya di lab dan ping berhasil pada pukul 16.08. Temuan itu saya tulis di laporan, bukan saya hapus.
 
 ---
 
-## Bagian 4: Evaluasi Jalur Ganda (Dual-Track Evaluation)
+## Bagian 4: Evaluasi Jalur Ganda (*Dual-Track Evaluation*)
 Dalam komunikasi yang bertanggung jawab, keberhasilan tindakan tidak hanya dinilai dari tercapainya target pekerjaan, tetapi juga dari bagaimana relasi antar-pribadi dirawat di sepanjang proses kerja sama tersebut.
 
 ### 1. Jalur Tugas (*Task Outcome*)
 *   Apakah semua target tindakan yang tertulis dalam dokumen kesepakatan ini berhasil diselesaikan sesuai tenggat waktu dan kriteria selesai? Jelaskan kendala nyata lapangan yang sempat dihadapi!
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
+    Semua target utama selesai. Owen mengirim tabel VLSM pada 30 Oktober pukul 13.40, file topologi dikirim Agas pukul 09.30, Naufal melakukan review, dan sesi lab berjalan 15.05–16.25. Ping berhasil pada pukul 16.08 setelah koreksi gateway VLAN 20; stop rule pukul 16.15 tidak perlu dipakai. Laporan final dikirim 1 November pukul 19.00. Kendala nyata: tabel /29 Owen sempat salah, label trunk belum lengkap saat checkpoint, dan gateway VLAN 20 baru ketahuan saat lab. Semua kendala tercatat dan dikoreksi, bukan disembunyikan.
 
 ### 2. Jalur Relasi (*Relationship Outcome*)
 *   Bagaimana kualitas batin relasi, kepercayaan, dan rasa saling menghargai di antara para pihak setelah melewati proses pengerjaan tugas ini? Apakah ada ketegangan peran yang sempat terjadi, dan bagaimana Anda meredakannya secara asertif?
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
+    Relasi tetap terjaga. Ketegangan utama muncul saat Owen menawarkan diri hanya menulis laporan dan Agas menolak karena itu akan menghapus bukti belajar Owen. Agas tidak menuduh Owen malas; ia memisahkan barrier keterampilan dan alat dari kemampuan, lalu menegaskan kebutuhan ("aku butuh kamu mengisi VLSM sendiri"). Owen sempat terdiam, tetapi setelah diberi langkah kecil dan waktu, ia berkata "fair" dan mengerjakan tabelnya. Naufal merasa batas waktu lab dihargai karena file dikirim lebih awal dan stop rule disiapkan. Tidak ada pihak yang merasa dipaksa; Owen tetap memegang keputusan tentang cara belajarnya, dan Naufal tetap memegang otoritas lab.
 
 ---
 
@@ -126,10 +123,12 @@ Evaluasilah kualitas Dokumen Kesepakatan yang Anda susun menggunakan skala nilai
 
 | No | Aspek Penilaian Kinerja | Skor (1-3) | Bukti Perilaku / Catatan Perbaikan Mandiri |
 | :-- | :--- | :---: | :--- |
-| **1** | **Kejelasan Kepentingan (Bukan Posisi)**:<br>Mampu melampaui ego tuntutan permukaan dan merumuskan titik temu kepentingan yang saling melayani peran masing-masing. | | |
-| **2** | **Presisi Formula Kesepakatan**:<br>Semua rencana tindakan bebas dari istilah kabur, mencantumkan penanggung jawab tunggal (*Who*), tenggat waktu yang pas (*When*), dan definisi selesai yang objektif. | | |
-| **3** | **Tanggung Jawab Pemeliharaan Komitmen**:<br>Memiliki rencana titik pemeriksaan (*checkpoint*) konkret sebagai mitigasi risiko kegagalan, bukan sekadar menunggu hari H tenggat waktu. | | |
-| **4** | **Keseimbangan Jalur Ganda**:<br>Menunjukkan kepedulian yang tulus terhadap kenyamanan relasi, hak berpendapat, serta batas kemampuan etis tim (menyediakan ruang untuk berkata "tidak" tanpa intimidasi). | | |
+| **1** | **Kejelasan Kepentingan (Bukan Posisi)**:<br>Mampu melampaui ego tuntutan permukaan dan merumuskan titik temu kepentingan yang saling melayani peran masing-masing. | 3 | Posisi Owen "hanya bantu laporan" diterjemahkan menjadi kebutuhan rasa aman dan langkah belajar; posisi Naufal tentang jam lab diterjemahkan menjadi kebutuhan review dan validitas penilaian. |
+| **2** | **Presisi Formula Kesepakatan**:<br>Semua rencana tindakan bebas dari istilah kabur, mencantumkan penanggung jawab tunggal (*Who*), tenggat waktu yang pas (*When*), dan definisi selesai yang objektif. | 3 | Setiap butir memiliki owner tunggal, tanggal dan jam, prasyarat, definisi selesai yang dapat diperiksa, serta bukti tindak lanjut. Tidak ada kata "segera" atau "dibantu" tanpa ukuran. |
+| **3** | **Tanggung Jawab Pemeliharaan Komitmen**:<br>Memiliki rencana titik pemeriksaan (*checkpoint*) konkret sebagai mitigasi risiko kegagalan, bukan sekadar menunggu hari H tenggat waktu. | 3 | Checkpoint 29 Oktober pukul 20.00 dan 22.00 menemukan kesalahan /29 serta label trunk yang belum lengkap. Catatan: checkpoint hanya H-1 karena tenggat lab, sehingga ke depan perlu dijadwalkan lebih awal. |
+| **4** | **Keseimbangan Jalur Ganda**:<br>Menunjukkan kepedulian yang tulus terhadap kenyamanan relasi, hak berpendapat, serta batas kemampuan etis tim (menyediakan ruang untuk berkata "tidak" tanpa intimidasi). | 3 | Owen diberi ruang memilih cara belajar dan tetap memegang tabel VLSM; Naufal memegang otoritas lab; tidak ada pemaksaan atau pengambilan alih. |
+
+**Skor total:** 12 / 12
 
 ---
-*“Bahasa mengantarkan kita pada jembatan pemahaman, tetapi kesepakatan yang berpusat pada tanggung jawab bersama adalah kendaraan yang membawa kita melintasi jembatan tersebut menuju kenyataan tindakan.”*
+*"Bahasa mengantarkan kita pada jembatan pemahaman, tetapi kesepakatan yang berpusat pada tanggung jawab bersama adalah kendaraan yang membawa kita melintasi jembatan tersebut menuju kenyataan tindakan."*

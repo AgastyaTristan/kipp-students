@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lembar Kerja Praktis: Demonstrasi Pembangun Keinginan</title>
+<meta name="description" content="Bab 9: TAIDA III — Dari Minat menuju Keinginan">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#ffffff; --panel:#ffffff; --fg:#1f2328; --muted:#59636e;
+  --border:#d1d9e0; --stripe:#f6f8fa; --code-bg:#eff1f3;
+  --link:#0969da; --accent:#8250df; --accent-bg:#fbefff;
+  --ok:#1a7f37; --ok-bg:#dafbe1; --warn:#9a6700; --warn-bg:#fff8c5;
+  --todo:#59636e; --todo-bg:#eaeef2;
+  --radius:8px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1117; --panel:#161b22; --fg:#e6edf3; --muted:#9198a1;
+    --border:#3d444d; --stripe:#161b22; --code-bg:#21262d;
+    --link:#4493f8; --accent:#d2a8ff; --accent-bg:#2d1b3d;
+    --ok:#3fb950; --ok-bg:#12261a; --warn:#d29922; --warn-bg:#2b2412;
+    --todo:#9198a1; --todo-bg:#21262d;
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+  font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.crumb{font-size:.8rem;color:var(--muted);margin-bottom:10px}
+.crumb span+span::before{content:"/";margin:0 8px;opacity:.6}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+.desc{color:var(--muted);margin:0 0 18px}
+
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.meta li{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);
+  background:var(--stripe);border:1px solid var(--border);border-radius:99px;padding:3px 11px}
+.meta b{color:var(--fg);font-weight:600}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 9px;
+  border-radius:99px;border:1px solid transparent;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--ok-bg);border-color:color-mix(in srgb,var(--ok) 30%,transparent)}
+.b-warn{color:var(--warn);background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
+.b-todo{color:var(--todo);background:var(--todo-bg);border-color:var(--border)}
+.b-accent{color:var(--accent);background:var(--accent-bg);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+
+nav.weeks{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:8px;margin:0 0 32px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.85rem}
+nav.weeks .lbl{color:var(--muted);padding:0 8px 0 6px;font-size:.75rem;
+  text-transform:uppercase;letter-spacing:.06em}
+nav.weeks a{padding:4px 10px;border-radius:6px;color:var(--fg);border:1px solid transparent}
+nav.weeks a:hover{background:var(--stripe);border-color:var(--border);text-decoration:none}
+nav.weeks a[aria-current]{background:var(--accent-bg);color:var(--accent);
+  border-color:color-mix(in srgb,var(--accent) 35%,transparent);font-weight:600}
+
+main h2{font-size:1.22rem;margin:34px 0 12px;padding-bottom:7px;
+  border-bottom:1px solid var(--border);letter-spacing:-.01em}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.03rem;margin:22px 0 8px}
+main p{margin:0 0 12px}
+main ul,main ol{margin:0 0 12px;padding-left:1.4em}
+main li{margin:3px 0}
+main strong{font-weight:650}
+main code{background:var(--code-bg);border-radius:5px;padding:.15em .38em;
+  font-size:.87em;font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
+
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);
+  margin:0 0 16px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:9px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+thead th{background:var(--stripe);font-weight:650;white-space:nowrap;color:var(--fg)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--stripe) 55%,transparent)}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.num{text-align:right}
+
+.evidence-block{border:1px solid var(--border);border-left:4px solid var(--accent);
+  background:var(--stripe);border-radius:var(--radius);padding:14px 18px;margin:0 0 16px}
+.evidence-block>p:first-child{margin-top:0}
+.evidence-block>p:last-child{margin-bottom:0}
+
+.callout{border:1px solid var(--border);border-left:4px solid var(--link);
+  background:var(--stripe);border-radius:var(--radius);padding:12px 18px;margin:0 0 18px}
+.callout .t{font-weight:650;display:block;margin-bottom:4px;color:var(--link)}
+
+.total{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:12px 18px;margin:20px 0 0;
+  font-size:1rem;font-weight:650;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.total span{color:var(--muted);font-weight:400;font-size:.85rem}
+.total em{font-style:normal;font-size:1.25rem;color:var(--accent)}
+
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+@media (max-width:600px){
+  .wrap{padding:24px 14px 48px}
+  h1{font-size:1.5rem}
+}
+@media print{
+  nav.weeks,.crumb,footer{display:none}
+  body{font-size:12px}
+  .wrap{max-width:none;padding:0}
+  .tw{overflow:visible}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><span>Lembar Kerja</span><span>LK 09</span></nav>
+<nav class="weeks"><span class="lbl">Lembar Kerja</span><a href="lk-01.html">LK 01</a><a href="lk-02.html">LK 02</a><a href="lk-03.html">LK 03</a><a href="lk-04.html">LK 04</a><a href="lk-05.html">LK 05</a><a href="lk-06.html">LK 06</a><a href="lk-07.html">LK 07</a><a href="lk-09.html" aria-current="page">LK 09</a><a href="lk-10.html">LK 10</a><a href="lk-11.html">LK 11</a><a href="lk-12.html">LK 12</a><a href="lk-13.html">LK 13</a><a href="lk-14.html">LK 14</a><a href="index.html">Indeks</a></nav>
+<h1>Lembar Kerja Praktis: Demonstrasi Pembangun Keinginan</h1><p class="desc">Bab 9: TAIDA III — Dari Minat menuju Keinginan</p><ul class="meta"><li>Bab <b>09</b></li><li>Mahasiswa: <b>Agastya Tristan Dhaniswara (18225093)</b></li><li>Prodi: <b>Sistem dan Teknologi Informasi (STI) Semester 3 ITB</b></li></ul>
+<main>
+<p><strong>Mata Kuliah: Komunikasi Interpersonal dan Publik</strong><br />
+<strong>Bab 9: TAIDA III — Dari Minat menuju Keinginan</strong></p>
+<hr />
+<h3 id="pengantar-menjembatani-menarik-ke-layak-diperjuangkan"><strong>1. Pengantar: Menjembatani “Menarik” ke “Layak Diperjuangkan”</strong></h3>
+<p>Sering kali dalam komunikasi profesional, kita merasa puas ketika mendengar seseorang berkata, <em>“Wah, gagasan/teknologi Anda ini sangat menarik!”</em> Namun, ketahuilah bahwa <strong>tahap Minat (<em>Interest</em>) belumlah cukup</strong>. Minat hanya berarti seseorang bersedia memahami solusi kita. Keberhasilan komunikasi yang sesungguhnya baru terjadi ketika minat tersebut bertransformasi menjadi <strong>Keinginan (<em>Desire</em>)</strong> [9.6, 9.17].</p>
+<ul>
+<li><strong>Minat berkata:</strong> <em>“Ini menarik.”</em> (Fokus pada solusi kita) [9.17]</li>
+<li><strong>Keinginan berkata:</strong> <em>“Hasil itu sangat penting bagi hidup saya, dan saya bersedia menanggung risiko serta pengorbanan untuk memperjuangkannya.”</em> (Fokus pada hasil nyata di hidup audiens) [9.6, 9.17]</li>
+</ul>
+<p>Keinginan yang etis tidak pernah dibangun melalui manipulasi emosi, penciptaan kelangkaan palsu, atau penyembunyian kelemahan sistem [9.12]. Keinginan yang kokoh tumbuh dari <strong>kepercayaan, kejujuran batin, kejelasan bukti, serta kecocokan antara solusi dengan nilai-nilai yang memang telah dimiliki oleh sasaran komunikasi Anda</strong> [9.6, 9.8, 9.12].</p>
+<p>Lembar kerja ini dirancang untuk memandu Anda menyusun dan mempraktikkan <strong>Demonstrasi Pembangun Keinginan (Durasi: 4–5 Menit)</strong> [9.15].</p>
+<hr />
+<h3 id="fase-i-pemetaan-jembatan-batin-persiapan-mandiri"><strong>2. Fase I: Pemetaan Jembatan Batin (Persiapan Mandiri)</strong></h3>
+<p>Sebelum melakukan demonstrasi, Anda harus memetakan secara presisi “jembatan batin” yang menghubungkan kondisi audiens saat ini dengan masa depan yang Anda tawarkan [9.7].</p>
+<ul>
+<li><strong>Nama Mahasiswa / NIM:</strong> Agastya Tristan Dhaniswara (Agas) / 18225093</li>
+<li><strong>Tanggal Simulasi:</strong> 22 Oktober 2026, 16.00–17.00, ruang kontrol Lab Komputer</li>
+<li><strong>Peran Anda (Komunikator):</strong> Praktikan Pemodelan Basis Data dan pengembang prototipe <code>pg-session-guard</code></li>
+<li><strong>Pribadi Sasaran &amp; Perannya:</strong> Naufal, asisten Lab Pemodelan Basis Data yang memegang konfigurasi server dan tiket pemeliharaan</li>
+<li><strong>Gagasan / Solusi Anda:</strong> <code>pg-session-guard</code>, skrip CLI yang membuat schema privat per NIM, mencatat pemilik schema, dan membatasi auto-drop hanya untuk schema yang idle tanpa transaksi aktif.</li>
+</ul>
+<hr />
+<h4 id="tabel-1-matriks-jembatan-batin-9.7"><strong>Tabel 1: Matriks Jembatan Batin [9.7]</strong></h4>
+<p>Isilah kolom-kolom di bawah ini berdasarkan draf proyek kelompok atau solusi yang Anda bawa:</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Unsur Jembatan Batin</th>
+<th style="text-align: left;">Pertanyaan Pemandu</th>
+<th style="text-align: left;">Analisis &amp; Draf Anda</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Keadaan Sekarang</strong> <em>(Beban)</em></td>
+<td style="text-align: left;">Apa beban kerja, kerugian, ketidakpastian, atau frustrasi konkret yang sedang dialami sasaran saat ini? (Sebutkan fakta teramati)</td>
+<td style="text-align: left;">Dalam dua sesi Praktikum Basdat, tercatat 14 transaksi <em>deadlock</em> karena praktikan memakai satu akun login bersama. Setelah pilot <code>pg-session-guard</code> dua sesi, <em>lock contention</em> turun menjadi 2, tetapi masih ada 3 schema yatim yang harus dibersihkan Naufal secara manual. Naufal juga masih menerima tiket reset tambahan ketika koneksi praktikan terputus.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Keadaan Masa Depan</strong> <em>(Hasil)</em></td>
+<td style="text-align: left;">Perbaikan atau keadaan lebih baik apa yang akan terjadi di hidupnya secara konkret jika solusi ini berjalan?</td>
+<td style="text-align: left;">Naufal tidak perlu lagi membersihkan schema yatim atau menangani tiket reset rutin; ia hanya menangani <em>exception</em> yang tercatat. Randy dan kelompoknya dapat menyelesaikan submit sekali jalan karena schema per NIM tidak saling menimpa.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Mekanisme Solusi</strong></td>
+<td style="text-align: left;">Bagaimana cara kerja solusi Anda dalam menghasilkan perubahan tersebut secara logis dan masuk akal?</td>
+<td style="text-align: left;">Saat praktikan masuk melalui <code>psql</code>, wrapper membaca NIM, membuat schema <code>mhs_&lt;nim&gt;</code>, lalu menetapkan <code>search_path</code> ke schema itu. Wrapper mencatat waktu dibuat dan waktu terakhir aktif. Schema hanya di-drop jika idle lebih dari 10 menit dan tidak memiliki transaksi aktif. Naufal dapat mematikan auto-drop selama sesi ujian atau asistensi.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Pengorbanan</strong></td>
+<td style="text-align: left;">Biaya, waktu, tenaga, atau perubahan perilaku apa yang harus dikeluarkan sasaran untuk menebus solusi ini?</td>
+<td style="text-align: left;">Naufal perlu sekitar 15 menit untuk memasang konfigurasi awal dan dua sesi untuk memantau log. Randy perlu membaca satu kartu instruksi selama dua menit dan memakai wrapper saat login. Saya menanggung pemeliharaan skrip, dokumentasi, dan perbaikan bug. Tidak ada biaya lisensi dan tidak ada perubahan akun root server.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Risiko Kegagalan</strong></td>
+<td style="text-align: left;">Apa hal yang bisa gagal atau tidak berjalan sesuai rencana? Bagaimana Anda memitigasinya secara jujur?</td>
+<td style="text-align: left;">Risiko utama: koneksi putus saat praktikan masih menulis query, lalu schema terhapus sebelum data di-submit. Mitigasi: auto-drop hanya untuk schema idle lebih dari 10 menit dan tanpa transaksi aktif; Naufal memegang sakelar manual; setiap schema mencatat NIM dan waktu aktif; pilot dihentikan jika ada satu kejadian data yang belum di-submit hilang. Risiko kedua: bug wrapper membuat login gagal; mitigasi: perintah fallback ke login manual dan pengembalian konfigurasi dalam 10 menit.</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h3 id="fase-ii-menyusun-tangga-bukti-ladder-of-evidence-9.10"><strong>3. Fase II: Menyusun Tangga Bukti (<em>Ladder of Evidence</em>) [9.10]</strong></h3>
+<p>Kredibilitas Anda sebagai komunikator runtuh seketika jika Anda membuat klaim bombastis tanpa bukti (<em>overpromising</em>) [9.8, 9.12]. Untuk membangun keinginan yang tepercaya, Anda harus menyajikan bukti secara bertahap dan jujur [9.10].</p>
+<h4 id="pilihan-tingkat-bukti-anda-pilih-minimal-2-tingkat-untuk-demonstrasi-anda"><strong>Pilihan Tingkat Bukti Anda (Pilih minimal 2 tingkat untuk demonstrasi Anda):</strong></h4>
+<ul>
+<li><strong>Tingkat 1:</strong> Klaim logis dan penjelasan mekanisme (cara kerja sebab-akibat) [9.10].</li>
+<li><strong>Tingkat 2:</strong> Contoh konkret atau demonstrasi prototipe fisik/sketsa alur yang dapat disentuh langsung [9.10].</li>
+<li><strong>Tingkat 3:</strong> Cerita pengalaman pengguna nyata (<em>user story</em>) atau testimoni jujur yang relevan [9.10].</li>
+<li><strong>Tingkat 4:</strong> Data hasil uji coba skala kecil yang dilengkapi batasan konteks yang jelas [9.10].</li>
+</ul>
+<p><em>Tuliskan rancangan 2 bukti terpilih yang akan Anda tampilkan langsung saat simulasi:</em></p>
+<ul>
+<li><strong>Bukti A (Tingkat 4):</strong>
+<ul>
+<li><em>Deskripsi Bukti:</em> Tabel ringkas hasil pilot dua sesi: 14 <em>deadlock</em> pada dua sesi sebelum pilot, 2 <em>lock contention</em> pada dua sesi setelah pilot, dan 3 schema yatim yang masih dibersihkan manual. Saya juga membawa potongan log schema dan catatan tiket Naufal.</li>
+<li><em>Batasan/Keterbatasan Bukti ini (Nyatakan secara jujur):</em> Data hanya dari satu kelas, dua sesi, tanpa kelompok pembanding. Penurunan <em>lock contention</em> belum membuktikan nilai praktikum otomatis membaik atau beban Naufal hilang sepenuhnya. Tiga schema yatim justru menunjukkan masalah belum selesai.</li>
+</ul></li>
+<li><strong>Bukti B (Tingkat 2):</strong>
+<ul>
+<li><em>Deskripsi Bukti:</em> Demonstrasi langsung alur login: terminal menampilkan pembuatan schema <code>mhs_18225093</code>, <code>search_path</code>, daftar schema, dan simulasi schema idle yang masuk daftar auto-drop. Saya memperlihatkan sakelar manual yang dapat dipakai Naufal.</li>
+<li><em>Batasan/Keterbatasan Bukti ini (Nyatakan secara jujur):</em> Demo berjalan di PostgreSQL lokal, bukan server fakultas. Saya belum menguji skenario koneksi putus di tengah query; karena itu saya meminta Naufal menguji dengan stop rule, bukan menerima klaim “pasti aman”.</li>
+</ul></li>
+</ul>
+<hr />
+<h3 id="fase-iii-antisipasi-keberatan-sasaran-9.9"><strong>4. Fase III: Antisipasi Keberatan Sasaran [9.9]</strong></h3>
+<p>Keberatan bukan tanda permusuhan; <strong>keberatan adalah informasi berharga</strong> yang menunjukkan bagian mana dari solusi Anda yang belum dirasa aman atau layak oleh sasaran [9.9].</p>
+<p><em>Pikirkan sosok sasaran Anda. Antisipasilah keberatan utama mereka dan siapkan respons komunikatif Anda:</em></p>
+<ol type="1">
+<li><strong>Keberatan Usaha / Perubahan Perilaku (Skeptis terhadap kerumitan proses baru) [9.9]:</strong>
+<ul>
+<li><em>Kemungkinan tuduhan sasaran:</em> <em>“Ini pasti merepotkan staf saya di lapangan yang terbiasa manual.”</em></li>
+<li><em>Respons komunikasi Anda (Berpusat pada solusi mitigasi dan empati):</em> “Saya mengerti kekhawatiran itu. Wrapper berjalan otomatis saat login, jadi praktikan tidak perlu menghafal perintah baru. Beban tambahan untuk Anda hanya satu konfigurasi awal sekitar 15 menit dan satu kartu instruksi. Kalau dalam dua sesi Anda masih harus melakukan lebih dari satu reset manual per sesi, kita hentikan pilot dan kembali ke alur lama.”</li>
+</ul></li>
+<li><strong>Keberatan Biaya / Pengorbanan (Uang, Waktu, Energi) [9.9]:</strong>
+<ul>
+<li><em>Kemungkinan tuduhan sasaran:</em> <em>“Anggaran kami sangat terbatas tahun ini, tidak ada dana untuk ini.”</em></li>
+<li><em>Respons komunikasi Anda:</em> “Solusi ini tidak membutuhkan lisensi, server baru, atau perubahan akun root. Yang dibutuhkan hanya PostgreSQL yang sudah ada, satu skrip sekitar 120 baris, dan waktu pemeliharaan saya. Biaya nyatanya adalah waktu setup dan dua sesi pemantauan, bukan anggaran baru.”</li>
+</ul></li>
+<li><strong>Keberatan Risiko (Takut akan dampak buruk kegagalan sistem) [9.9]:</strong>
+<ul>
+<li><em>Kemungkinan tuduhan sasaran:</em> <em>“Bagaimana kalau sistem ini mati saat jam sibuk? Siapa yang tanggung jawab?”</em></li>
+<li><em>Respons komunikasi Anda (Sebutkan mitigasi dan batas tanggung jawab secara jujur):</em> “Saya tidak bisa menjanjikan nol kegagalan. Karena itu ada backup konfigurasi, fallback login manual, dan rollback maksimal 10 menit. Auto-drop hanya berlaku untuk schema idle tanpa transaksi aktif, dan Anda memegang sakelar untuk mematikannya. Tanggung jawab saya adalah memperbaiki skrip dan menyediakan log; keputusan menghentikan pilot tetap di tangan Anda sebagai pemegang otoritas lab.”</li>
+</ul></li>
+</ol>
+<hr />
+<h3 id="panduan-pelaksanaan-simulasi-demonstrasi-durasi-5-menit-9.15"><strong>5. Panduan Pelaksanaan Simulasi Demonstrasi (Durasi: 5 Menit) [9.15]</strong></h3>
+<p>Lakukan simulasi ini berpasangan di kelas. Rekan Anda akan memegang peran sebagai Sasaran Profesional yang skeptis tetapi membutuhkan solusi, dan Anda berperan sebagai Komunikator [9.15].</p>
+<pre><code>┌────────────────────────────────────────────────────────────────────────┐
+│               ALUR SIMULASI 5 MENIT (PANDUAN WAKTU)                    │
+├───────────────┬────────────────────────────────────────────────────────┤
+│ Menit 00-01   │ Fase Jembatan Batin (Hubungkan kembali dengan masalah  │
+│ (60 Detik)    │ yang diakui dan perkenalkan keadaan masa depan)        │
+├───────────────┼────────────────────────────────────────────────────────┤
+│ Menit 01-03   │ Fase Demonstrasi Mekanisme (Tunjukkan alur utama/      │
+│ (120 Detik)   │ prototipe fisik secara sederhana)                      │
+├───────────────┼────────────────────────────────────────────────────────┤
+│ Menit 03-04   │ Fase Tangga Bukti &amp; Risiko (Sajikan minimal 2 bukti    │
+│ (60 Detik)    │ dan akui satu keterbatasan secara jujur)               │
+├───────────────┼────────────────────────────────────────────────────────┤
+│ Menit 04-05   │ Fase Mengelola Keberatan &amp; Periksa Kebebasan           │
+│ (60 Detik)    │ (Dengarkan keberatan, jawab tenang, periksa kesiapan)  │
+└───────────────┴────────────────────────────────────────────────────────┘</code></pre>
+<h4 id="aturan-penting-selama-simulasi"><strong>Aturan Penting Selama Simulasi:</strong></h4>
+<ol type="1">
+<li><strong>Dilarang Monolog Kaku:</strong> Jika sasaran memotong pembicaraan atau mengajukan pertanyaan di tengah jalan, Anda harus segera berhenti berbicara, mendengarkan secara aktif, memparafrasa keberatan mereka, baru kemudian melanjutkan presentasi Anda [9.9, 9.15].</li>
+<li><strong>Dilarang Melakukan Pembuangan Fitur (<em>Feature Dumping</em>):</strong> Jangan menjelaskan seluruh fitur teknis solusi Anda. Hanya tunjukkan satu alur utama yang menyelesaikan masalah spesifik yang disepakati [7.12, 9.7.1].</li>
+<li><strong>Hargai Hak untuk Berkata Tidak:</strong> Di akhir sesi 5 menit, Anda dilarang menekan sasaran untuk langsung menyetujui kontrak kerja atau transaksi pembelian. Tugas Anda sepenuhnya hanyalah memeriksa keadaan batin mereka [9.12, 9.15].</li>
+</ol>
+<h4 id="catatan-pelaksanaan-simulasi-agas-sebagai-komunikator-naufal-sebagai-sasaran-randy-sebagai-pengamat"><strong>Catatan Pelaksanaan Simulasi (Agas sebagai Komunikator, Naufal sebagai Sasaran, Randy sebagai Pengamat)</strong></h4>
+<p><strong>Menit 00–01 — Jembatan batin.</strong> Agas: “Fal, dari pilot dua sesi, deadlock turun dari 14 menjadi 2. Tapi kamu masih membersihkan 3 schema yatim dan menerima tiket reset. Kalau angka deadlock turun tetapi pekerjaan manualmu tidak berkurang, apakah pilot ini bisa kita sebut berhasil?” Naufal: “Belum. Bagiku berhasil itu kalau tidak ada schema yatim dan tidak ada tiket reset tambahan. Kalau masih ada, aku cuma memindahkan masalah.”</p>
+<p><strong>Menit 01–03 — Mekanisme.</strong> Agas menunjukkan terminal: login <code>psql</code> memanggil wrapper, schema <code>mhs_18225093</code> dibuat, <code>search_path</code> diarahkan, lalu daftar schema dan waktu aktif ditampilkan. Agas: “Auto-drop hanya untuk schema yang idle lebih dari 10 menit dan tidak punya transaksi aktif. Sakelar ini bisa kamu pakai untuk mematikan auto-drop selama ujian.” Naufal: “Kalau koneksi putus saat mahasiswa masih menulis query, bagaimana kamu tahu schema itu tidak sedang dipakai?” Agas: “Wrapper mencatat transaksi aktif. Kalau transaksi aktif, schema tidak masuk daftar drop. Kalau ragu, kamu bisa mematikan auto-drop dan memeriksa log.”</p>
+<p><strong>Menit 03–04 — Bukti dan risiko.</strong> Agas menunjukkan tabel pilot dan berkata: “Ini data dua sesi, satu kelas, tanpa pembanding. Tiga schema yatim masih ada, jadi saya tidak akan bilang ini sudah selesai. Demo ini juga di PostgreSQL lokal, bukan server fakultas.” Naufal: “Bagus kamu bilang begitu. Aku lebih percaya kalau kamu menunjukkan bagian yang belum beres.”</p>
+<p><strong>Menit 04–05 — Keberatan dan kebebasan.</strong> Naufal: “Aku masih khawatir data hilang sebelum submit. Kalau aku ikut, aku mau auto-drop bisa kumatikan dan ada rollback.” Agas: “Bisa. Kita tulis stop rule: kalau ada satu data belum di-submit hilang, pilot berhenti. Kamu pegang sakelar manual. Apakah kamu ingin mencoba dua sesi dengan syarat itu, atau menunda sampai log lebih lengkap?” Naufal: “Aku mau coba dua sesi, tapi dengan syarat tertulis.” Agas: “Baik. Saya tulis syaratnya dan kirim sebelum sesi berikutnya. Kamu tetap bisa membatalkan kalau syaratnya tidak terpenuhi.”</p>
+<hr />
+<h3 id="lembar-evaluasi-umpan-balik-rekan-sejawat-8.9-9.15"><strong>6. Lembar Evaluasi &amp; Umpan Balik Rekan Sejawat [8.9, 9.15]</strong></h3>
+<p><em>(Bagian ini diisi oleh rekan yang menjadi lawan bicara atau pengamat setelah simulasi selesai)</em></p>
+<p>Gunakan format <strong>Umpan Balik Berbasis Bukti</strong> (nyatakan perilaku spesifik yang teramati, hindari kata menghakimi seperti <em>“Bagus sekali”</em> atau <em>“Kurang meyakinkan”</em>) [8.9]:</p>
+<blockquote>
+<p><strong>“Ketika Anda [sebutkan perilaku spesifik], saya mengamati respons [sebutkan respons nonverbal/verbal lawan bicara]. Hal itu menunjukkan keadaan batin Anda [analisis keadaan TAIDA]. Saya menyarankan [rekomendasi konkret].”</strong> [8.9]</p>
+</blockquote>
+<h4 id="evaluasi-kinerja-komunikator"><strong>Evaluasi Kinerja Komunikator:</strong></h4>
+<ol type="1">
+<li><strong>Membangun Jembatan Batin:</strong>
+<ul>
+<li><em>Perilaku Teramati:</em> Apakah komunikator berhasil membedakan Fitur, Manfaat, dan Nilai saat berbicara? Ataukah ia terjebak melakukan pembuangan fitur (<em>feature dumping</em>)? [7.12, 9.7]</li>
+<li><em>Umpan Balik Berbasis Bukti:</em> “Ketika Anda bertanya ‘kalau deadlock turun tetapi schema yatim masih ada, apakah berhasil?’, saya mengamati Naufal berhenti mengetik dan menjawab ‘belum’. Hal itu menunjukkan minatnya berubah menjadi keinginan untuk menilai hasil, bukan sekadar mendengar fitur. Saya menyarankan pertanyaan kontrafaktual itu dipertahankan di awal setiap demonstrasi.”</li>
+</ul></li>
+<li><strong>Penyajian Bukti &amp; Pengakuan Risiko:</strong>
+<ul>
+<li><em>Perilaku Teramati:</em> Apakah komunikator menyajikan minimal 2 tingkat bukti secara proporsional? Apakah komunikator berani menyatakan keterbatasan sistem/risiko secara jujur? [9.8, 9.10, 9.15]</li>
+<li><em>Umpan Balik Berbasis Bukti:</em> “Ketika Anda menunjukkan tabel pilot 14 menjadi 2 dan langsung menyebut tiga schema yatim serta demo lokal, saya mengamati Naufal condong ke depan dan bertanya tentang server fakultas. Hal itu menunjukkan kepercayaan tumbuh karena batas bukti tidak disembunyikan. Saya menyarankan menambahkan satu uji koneksi putus agar keberatan teknisnya terjawab.”</li>
+</ul></li>
+<li><strong>Mengelola Keberatan:</strong>
+<ul>
+<li><em>Perilaku Teramati:</em> Ketika sasaran mengajukan keberatan, apakah komunikator mendebat balik secara defensif, ataukah ia mendengarkan, memparafrasa, dan menyerapnya sebagai informasi? [9.9]</li>
+<li><em>Umpan Balik Berbasis Bukti:</em> “Ketika Naufal menyebut risiko data hilang sebelum submit, saya mengamati Anda mengulang ‘jadi yang kamu khawatirkan data hilang, bukan deadlock-nya’ dan Naufal mengangguk. Hal itu menunjukkan keberatan diterima sebagai informasi, bukan diserang. Saya menyarankan parafrasa itu diikuti satu pertanyaan ‘apa yang membuatmu merasa aman?’ agar solusinya digali dari sasaran.”</li>
+</ul></li>
+<li><strong>Etika Kebebasan Memilih:</strong>
+<ul>
+<li><em>Perilaku Teramati:</em> Apakah di akhir demonstrasi komunikator membiarkan sasaran memiliki ruang bebas untuk menolak/mempertimbangkan, ataukah ada tekanan psikologis yang memaksakan keputusan? [9.12]</li>
+<li><em>Umpan Balik Berbasis Bukti:</em> “Ketika Anda bertanya ‘mau coba dua sesi atau menunda?’, saya mengamati Naufal memilih ‘coba dua sesi, tapi dengan syarat tertulis’ tanpa nada tertekan. Hal itu menunjukkan keputusan diambil dengan sadar. Saya menyarankan opsi menunda tetap disebutkan pada demonstrasi berikutnya, bukan hanya opsi lanjut.”</li>
+</ul></li>
+</ol>
+<hr />
+<h3 id="lembar-refleksi-mandiri-mahasiswa-9.16"><strong>7. Lembar Refleksi Mandiri Mahasiswa [9.16]</strong></h3>
+<p><em>(Bagian ini wajib diisi sendiri oleh mahasiswa pascasimulasi sebagai bagian dari Portofolio UTS/UAS)</em></p>
+<ol type="1">
+<li><strong>Hasil nyata apa yang sebenarnya paling diinginkan oleh lawan bicara Anda setelah Anda mendengarkan pertanyaan-pertanyaannya sepanjang simulasi?</strong> [9.16]
+<ul>
+<li><em>Refleksi:</em> Naufal tidak menginginkan angka deadlock nol sebagai angka di layar. Ia menginginkan beban pemeliharaan yang benar-benar turun: tidak ada schema yatim, tidak ada tiket reset tambahan, dan ia tetap memegang kendali untuk menghentikan otomatisasi. Kesuksesan baginya adalah berkurangnya pekerjaan manual yang harus ia tanggung sendiri.</li>
+</ul></li>
+<li><strong>Bukti mana yang terbukti paling menumbuhkan rasa percaya di batin lawan bicara Anda? Mengapa bukti tersebut berhasil?</strong> [9.16]
+<ul>
+<li><em>Refleksi:</em> Bukti yang paling menumbuhkan kepercayaan adalah tabel pilot yang menunjukkan penurunan 14 menjadi 2 sekaligus mengakui tiga schema yatim dan keterbatasan demo lokal. Bukti itu berhasil karena tidak berpura-pura menjadi hasil akhir. Naufal melihat saya bersedia menunjukkan bagian yang belum selesai, sehingga klaim tentang bagian yang sudah bekerja terasa lebih dapat dipercaya.</li>
+</ul></li>
+<li><strong>Ketika Anda mengakui keterbatasan atau risiko solusi Anda secara jujur, apa perubahan bahasa tubuh atau nada bicara lawan bicara Anda yang Anda amati?</strong> [9.16]
+<ul>
+<li><em>Refleksi:</em> Naufal berhenti mengetik, memutar kursinya menghadap saya, dan nada bicaranya melambat. Ia tidak langsung menolak; ia justru mengajukan syarat tambahan. Perubahan itu menunjukkan kejujuran tentang risiko tidak melemahkan posisi saya, tetapi membuka ruang negosiasi yang lebih konkret.</li>
+</ul></li>
+<li><strong>Keberatan spesifik apa yang dilemparkan oleh rekan Anda yang membuat Anda menyadari adanya kelemahan dalam desain solusi kelompok Anda? Bagaimana Anda akan merevisinya?</strong> [9.16]
+<ul>
+<li><em>Refleksi:</em> Keberatan tentang koneksi putus saat query masih berjalan membuat saya menyadari bahwa auto-drop berbasis waktu saja berbahaya. Saya merevisi desain: auto-drop hanya untuk schema idle tanpa transaksi aktif, menambahkan log pemilik schema, memberi Naufal sakelar manual, dan menetapkan stop rule jika ada data belum di-submit yang hilang. Saya juga menambahkan rencana uji koneksi putus sebelum pilot diperluas.</li>
+</ul></li>
+<li><strong>Pernyataan Penggunaan AI:</strong> Jika Anda menggunakan bantuan AI (seperti ChatGPT atau Gemini) dalam merancang analogi, menyusun Tangga Bukti, atau melatih skenario keberatan sebelum kelas, tuliskan <strong>Pernyataan Penggunaan AI (<em>AI Statement</em>)</strong> Anda secara jujur dan transparan di bawah ini (Sebutkan: nama alat, peran AI, data yang dibagikan, perintah/prompt kunci, serta proses verifikasi mandiri yang Anda lakukan) [14.15, E.7]:
+<ul>
+<li><em>AI Statement:</em> Saya tidak menggunakan AI untuk merancang demonstrasi, menyusun naskah, atau mengolah data pilot. Angka 14, 2, dan 3 schema yatim berasal dari log PostgreSQL dan catatan Naufal. Saya hanya memakai pemeriksa ejaan bawaan editor untuk typo, bukan untuk menyusun argumen atau mengambil keputusan. Seluruh klaim saya verifikasi dengan membaca ulang log dan meminta Naufal mengoreksi bagian yang tidak sesuai.</li>
+</ul></li>
+</ol>
+<hr />
+<h3 id="rubrik-penilaian-mandiri-self-assessment-9.15"><strong>8. Rubrik Penilaian Mandiri (<em>Self-Assessment</em>) [9.15]</strong></h3>
+<p>Gunakan tabel rubrik ini untuk mengukur tingkat kompetensi batin dan teknis Anda setelah melaksanakan latihan ini:</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Kriteria</th>
+<th style="text-align: left;">Awal (Skor 1)</th>
+<th style="text-align: left;">Berkembang (Skor 2)</th>
+<th style="text-align: left;">Cakap (Skor 3)</th>
+<th style="text-align: left;">Unggul (Skor 4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Hasil yang Diinginkan</strong> [9.15]</td>
+<td style="text-align: left;">Menjelaskan solusi secara acak tanpa menyebutkan hasil masa depan yang diinginkan audiens.</td>
+<td style="text-align: left;">Menjelaskan manfaat secara generik (misal: <em>“ini sangat efisien”</em>) tanpa terikat peran spesifik audiens.</td>
+<td style="text-align: left;">Menyatakan keadaan sekarang dan masa depan yang bernilai secara jelas serta relevan bagi peran audiens.</td>
+<td style="text-align: left;">Menyelaraskan secara halus hasil masa depan dengan nilai batin, aspirasi, atau identitas unik sasaran.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Kejelasan Mekanisme</strong> [9.15]</td>
+<td style="text-align: left;">Terjebak melakukan pembuangan fitur (<em>feature dumping</em>) atau klaim sepihak tanpa cara kerja logis.</td>
+<td style="text-align: left;">Menjelaskan cara kerja tetapi masih berbelit-belit atau terlalu dipenuhi jargon teknis yang membingungkan.</td>
+<td style="text-align: left;">Menjelaskan alur kerja sebab-akibat solusi secara sederhana dan mudah dibayangkan oleh audiens nonteknis.</td>
+<td style="text-align: left;">Menggunakan analogi yang membumi beserta batasannya untuk menerjemahkan cara kerja rumit secara instan.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Tangga Bukti</strong> [9.15]</td>
+<td style="text-align: left;">Tidak menyertakan bukti pendukung sama sekali; hanya mengandalkan janji manis.</td>
+<td style="text-align: left;">Hanya menyertakan 1 tingkat bukti (misal: testimoni subjektif) tanpa menyadari keterbatasan bukti tersebut.</td>
+<td style="text-align: left;">Menyajikan minimal 2 bentuk bukti secara proporsional dan menyebutkan keterbatasannya secara jujur.</td>
+<td style="text-align: left;">Memilih dan memadukan bukti secara presisi sesuai tingkat risiko keputusan yang dihadapi audiens.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Pengakuan Risiko</strong> [9.15]</td>
+<td style="text-align: left;">Menyembunyikan risiko sistem; berusaha membuat solusi tampak sempurna 100% tanpa cela.</td>
+<td style="text-align: left;">Mengakui adanya risiko tetapi meremehkannya atau memberikan jawaban defensif yang mengelak.</td>
+<td style="text-align: left;">Mengakui satu risiko atau keterbatasan solusi secara realistis dan menyajikan rencana mitigasi yang logis.</td>
+<td style="text-align: left;">Kejujuran mengakui keterbatasan justru digunakan secara ksatria sebagai instrumen pembangun kredibilitas utama.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Manajemen Keberatan</strong> [9.15]</td>
+<td style="text-align: left;">Memotong pembicaraan audiens atau mendebat balik keberatan secara agresif dan defensif.</td>
+<td style="text-align: left;">Mendengarkan keberatan tetapi segera mengalihkan pembicaraan kembali ke naskah awal yang kaku.</td>
+<td style="text-align: left;">Mendengarkan, memparafrasa keberatan secara tentatif, dan menjawab tenang menggunakan bukti atau rencana revisi.</td>
+<td style="text-align: left;">Menggunakan keberatan audiens sebagai kompas interaktif untuk menyempurnakan kesepakatan bersama secara adil.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Etika Kebebasan Memilih</strong> [9.15]</td>
+<td style="text-align: left;">Menekan audiens secara psikologis untuk berkata <em>“ya”</em>; menciptakan urgensi palsu atau memanipulasi.</td>
+<td style="text-align: left;">Berfokus menutup kesepakatan secara tergesa-gesa tanpa memastikan kesiapan batin audiens sesungguhnya.</td>
+<td style="text-align: left;">Menghargai hak audiens untuk menolak atau meminta waktu berpikir; menjaga kelestarian martabat relasi.</td>
+<td style="text-align: left;">Menutup sesi dengan kesepakatan bahwa penolakan jujur dari audiens adalah data yang berharga dan sehat.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="hasil-self-assessment"><strong>Hasil Self-Assessment</strong></h4>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 38%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Kriteria</th>
+<th style="text-align: center;">Skor (1–4)</th>
+<th style="text-align: left;">Bukti singkat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Hasil yang Diinginkan</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Desired state Naufal (beban pemeliharaan) dan Randy (keutuhan data) dipisahkan, bukan disamakan dengan angka deadlock.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Kejelasan Mekanisme</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Alur login, schema per NIM, auto-drop, log, dan sakelar manual dijelaskan dengan bahasa operasional.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Tangga Bukti</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Dua tingkat bukti dipakai dan batasnya disebut; data baru dari satu kelas dan dua sesi.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pengakuan Risiko</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Risiko kehilangan data sebelum submit diakui dan diubah menjadi stop rule serta kontrol manual.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Manajemen Keberatan</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Keberatan koneksi putus diparafrasa, dijawab dengan mitigasi, lalu diuji lewat pertanyaan kesiapan.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Etika Kebebasan Memilih</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Naufal diberi opsi menunda atau mencoba dua sesi; keputusan dan syarat berasal dari dia.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Total:</strong> 23 / 24</p>
+<hr />
+<p><em>“Jangan membuat orang sekadar terpesona. Bantulah mereka menilai secara objektif apakah masa depan yang Anda tawarkan benar-benar bernilai, realistis, dan tepercaya bagi kehidupan mereka.”</em> [9.20]</p>
+</main>
+<footer>
+  <span>Agastya Tristan Dhaniswara &middot; 18225093 &middot; KIPP-2</span>
+  <span>Sumber: <code>lk/lk-09.qmd</code></span>
+</footer>
+</div>
+</body>
+</html>
