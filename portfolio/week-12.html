@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minggu 12 — Community Communication Challenge</title>
+<meta name="description" content="Portfolio KIPP-2 — Minggu 12 — Community Communication Challenge">
+<meta name="generator" content="qmd + quarto pandoc">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#ffffff; --panel:#ffffff; --fg:#1f2328; --muted:#59636e;
+  --border:#d1d9e0; --stripe:#f6f8fa; --code-bg:#eff1f3;
+  --link:#0969da; --accent:#8250df; --accent-bg:#fbefff;
+  --ok:#1a7f37; --ok-bg:#dafbe1; --warn:#9a6700; --warn-bg:#fff8c5;
+  --todo:#59636e; --todo-bg:#eaeef2;
+  --radius:8px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1117; --panel:#161b22; --fg:#e6edf3; --muted:#9198a1;
+    --border:#3d444d; --stripe:#161b22; --code-bg:#21262d;
+    --link:#4493f8; --accent:#d2a8ff; --accent-bg:#2d1b3d;
+    --ok:#3fb950; --ok-bg:#12261a; --warn:#d29922; --warn-bg:#2b2412;
+    --todo:#9198a1; --todo-bg:#21262d;
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+  font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* header */
+.crumb{font-size:.8rem;color:var(--muted);margin-bottom:10px}
+.crumb span+span::before{content:"/";margin:0 8px;opacity:.6}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+.desc{color:var(--muted);margin:0 0 18px}
+
+/* meta */
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.meta li{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);
+  background:var(--stripe);border:1px solid var(--border);border-radius:99px;padding:3px 11px}
+.meta b{color:var(--fg);font-weight:600}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 9px;
+  border-radius:99px;border:1px solid transparent;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--ok-bg);border-color:color-mix(in srgb,var(--ok) 30%,transparent)}
+.b-warn{color:var(--warn);background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
+.b-todo{color:var(--todo);background:var(--todo-bg);border-color:var(--border)}
+.b-accent{color:var(--accent);background:var(--accent-bg);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+
+/* week nav */
+nav.weeks{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:8px;margin:0 0 32px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.85rem}
+nav.weeks .lbl{color:var(--muted);padding:0 8px 0 6px;font-size:.75rem;
+  text-transform:uppercase;letter-spacing:.06em}
+nav.weeks a{padding:4px 10px;border-radius:6px;color:var(--fg);border:1px solid transparent}
+nav.weeks a:hover{background:var(--stripe);border-color:var(--border);text-decoration:none}
+nav.weeks a[aria-current]{background:var(--accent-bg);color:var(--accent);
+  border-color:color-mix(in srgb,var(--accent) 35%,transparent);font-weight:600}
+
+/* content */
+main h2{font-size:1.22rem;margin:34px 0 12px;padding-bottom:7px;
+  border-bottom:1px solid var(--border);letter-spacing:-.01em}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.03rem;margin:22px 0 8px}
+main p{margin:0 0 12px}
+main ul,main ol{margin:0 0 12px;padding-left:1.4em}
+main li{margin:3px 0}
+main strong{font-weight:650}
+main code{background:var(--code-bg);border-radius:5px;padding:.15em .38em;
+  font-size:.87em;font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
+
+/* tables */
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);
+  margin:0 0 16px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:9px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+thead th{background:var(--stripe);font-weight:650;white-space:nowrap;color:var(--fg)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--stripe) 55%,transparent)}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.num{text-align:right}
+
+/* index listing */
+td.t-week{white-space:nowrap;font-weight:600}
+td.t-score{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* evidence block */
+.evidence-block{border:1px solid var(--border);border-left:4px solid var(--accent);
+  background:var(--stripe);border-radius:var(--radius);padding:14px 18px;margin:0 0 16px}
+.evidence-block>p:first-child{margin-top:0}
+.evidence-block>p:last-child{margin-bottom:0}
+.evidence-block p,li{white-space:pre-line}
+
+/* callout */
+.callout{border:1px solid var(--border);border-left:4px solid var(--link);
+  background:var(--stripe);border-radius:var(--radius);padding:12px 18px;margin:0 0 18px}
+.callout .t{font-weight:650;display:block;margin-bottom:4px;color:var(--link)}
+
+/* total */
+.total{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:12px 18px;margin:20px 0 0;
+  font-size:1rem;font-weight:650;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.total span{color:var(--muted);font-weight:400;font-size:.85rem}
+.total em{font-style:normal;font-size:1.25rem;color:var(--accent)}
+
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+@media (max-width:600px){
+  .wrap{padding:24px 14px 48px}
+  h1{font-size:1.5rem}
+}
+@media print{
+  nav.weeks,.crumb,footer{display:none}
+  body{font-size:12px}
+  .wrap{max-width:none;padding:0}
+  .tw{overflow:visible}
+}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><span>Portfolio</span><span>Minggu 12</span></nav>
+<nav class="weeks"><span class="lbl">Minggu</span><a href="week-01.html">Minggu 1</a><a href="week-02.html">Minggu 2</a><a href="week-03.html">Minggu 3</a><a href="week-04.html">Minggu 4</a><a href="week-05.html">Minggu 5</a><a href="week-06.html">Minggu 6</a><a href="week-07.html">Minggu 7</a><a href="week-08.html">Minggu 8</a><a href="week-09.html">Minggu 9</a><a href="week-10.html">Minggu 10</a><a href="week-11.html">Minggu 11</a><a href="week-12.html" aria-current="page">Minggu 12</a><a href="week-13.html">Minggu 13</a><a href="week-14.html">Minggu 14</a><a href="week-15.html">Minggu 15</a><a href="UAS/index.html">UAS</a><a href="index.html">Indeks</a></nav>
+<h1>Community Communication Challenge</h1><p class="desc">Framing, deliberation, sufficient agreement, dan collective action.</p><ul class="meta"><li>Minggu <b>12</b></li><li>Status <span class="badge b-ok">Siap dinilai</span></li><li>Self <b>18</b></li><li>Assessor <b>—</b></li><li><span class="badge b-accent">Community</span> <span class="badge b-accent">Deliberation</span></li></ul><main><h2 id="kompetensi-target">Kompetensi target</h2>
+<p>Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.</p>
+<h2 id="evidence-wajib">Evidence wajib</h2>
+<ul>
+<li>Community person map dan fact/story/value/position.</li>
+<li>Sedikitnya tiga frames dan lima options.</li>
+<li>Deliberation evidence, safeguard, action, dan review plan.</li>
+</ul>
+<h2 id="konteks-performance">Konteks performance</h2>
+<p><strong>Tanggal dan setting:</strong> 12 November 2026, 16.30–17.30, Lab Jaringan Komputer, pertemuan komunitas praktikum Jaringan Komputer tentang jadwal perawatan perangkat lab.</p>
+<p><strong>Persons dan relationship:</strong> Agas (fasilitator), Randy (praktikan kelompok pagi), Owen (praktikan kelompok sore), Naufal (asisten lab Jaringan Komputer), dan Jose (koordinator divisi akademik). Hubungan komunitas akademik dengan akses dan otoritas berbeda.</p>
+<p><strong>Objective dan initial state:</strong> Menyepakati satu slot perawatan switch dan router yang tidak mengorbankan sesi praktikum, dengan pengumuman resmi dan mekanisme rollback. Initial state: Randy menolak perawatan pada jam praktikum karena konfigurasi pernah hilang; Owen menginginkan akses yang adil untuk kelompok sore; Naufal membutuhkan 90–120 menit; Jose menuntut kepastian jadwal dan komunikasi H-2.</p>
+<h2 id="evidence">Evidence</h2>
+<h3 id="community-person-map">Community person map</h3>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Person</th>
+<th>Fact yang dibawa</th>
+<th>Story/value</th>
+<th>Position awal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Randy (kelompok pagi)</td>
+<td>Dua kali konfigurasi switch ter-reset saat sesi pagi</td>
+<td>“Asisten sengaja mengulang dari awal” / praktikum tidak boleh terganggu</td>
+<td>Tidak ada perawatan pada jam praktikum</td>
+</tr>
+<tr>
+<td>Owen (kelompok sore)</td>
+<td>Lab hanya dapat dipakai setelah pukul 16.00</td>
+<td>“Lab Jarkom selalu rusak” / akses yang adil</td>
+<td>Perawatan Jumat malam</td>
+</tr>
+<tr>
+<td>Naufal (asisten lab)</td>
+<td>Perawatan membutuhkan 90–120 menit termasuk backup dan uji ulang</td>
+<td>“Mahasiswa tidak membaca prosedur” / stabilitas dan keamanan</td>
+<td>Butuh slot khusus tanpa praktikum</td>
+</tr>
+<tr>
+<td>Jose (koordinator akademik)</td>
+<td>Jadwal praktikum sudah dipublikasikan</td>
+<td>“Perubahan mendadak membuat panik” / kepastian dan komunikasi resmi</td>
+<td>Pengumuman H-2 wajib</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="fact-story-value-dan-position">Fact, story, value, dan position</h3>
+<p><strong>Fact yang disepakati:</strong> konfigurasi switch pernah ter-reset dua kali; lab memiliki sesi pagi dan sore; perawatan membutuhkan waktu; jadwal praktikum sudah diumumkan.</p>
+<p><strong>Story yang perlu dipisahkan dari fact:</strong> - “Asisten sengaja mengulang dari awal” adalah tafsiran Randy, bukan fakta. Naufal menjelaskan bahwa reset terjadi karena konfigurasi tidak tersimpan setelah listrik padam. - “Lab Jarkom selalu rusak” adalah generalisasi Owen. Catatan lab menunjukkan dua insiden, bukan kerusakan permanen.</p>
+<p><strong>Value:</strong> ketertiban jadwal, akses yang adil, keamanan perangkat, dan kepastian komunikasi.</p>
+<p><strong>Position:</strong> Randy menginginkan larangan perawatan saat jam praktikum; Owen menginginkan slot Jumat malam; Naufal menginginkan waktu cukup; Jose menginginkan pengumuman resmi.</p>
+<h3 id="tiga-frames">Tiga frames</h3>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Frame</th>
+<th>Cara membingkai masalah</th>
+<th>Efek pada percakapan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Keamanan</td>
+<td>Perawatan mencegah konfigurasi hilang dan mempercepat pemulihan</td>
+<td>Menyatukan semua pihak pada risiko teknis</td>
+</tr>
+<tr>
+<td>Keadilan akses</td>
+<td>Setiap kelompok membutuhkan lab pada jam yang berbeda</td>
+<td>Membuka pengalaman kelompok sore</td>
+</tr>
+<tr>
+<td>Kebersamaan belajar</td>
+<td>Semua pihak ingin praktikum berjalan tanpa saling menyalahkan</td>
+<td>Menurunkan nada tuduhan</td>
+</tr>
+</tbody>
+</table></div>
+<p>Frame yang dipilih: <strong>keadilan akses yang disertai kepastian jadwal</strong>. Frame ini tidak menjadikan salah satu kelompok sebagai penyebab masalah.</p>
+<h3 id="lima-options">Lima options</h3>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Opsi</th>
+<th>Slot</th>
+<th>Kelebihan</th>
+<th>Kekurangan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Sabtu 08.00–10.00</td>
+<td>Tidak bentrok dengan jadwal kelas</td>
+<td>Randy kehilangan waktu belajar pagi</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Jumat 17.00–19.00</td>
+<td>Setelah sesi terakhir; Naufal tersedia</td>
+<td>Owen harus menunggu; risiko lelah</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Minggu 09.00–11.00</td>
+<td>Tidak ada praktikum</td>
+<td>Akses lab terbatas; pengumuman mendadak</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Rolling per kelompok</td>
+<td>Fleksibel</td>
+<td>Sulit dikoordinasikan; beban asisten tinggi</td>
+</tr>
+<tr>
+<td>E</td>
+<td>On-call tanpa jadwal</td>
+<td>Tidak ada slot tetap</td>
+<td>Tidak ada kepastian; risiko konfigurasi hilang lagi</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="deliberation-evidence">Deliberation evidence</h3>
+<div class="evidence-block">
+<p>Agas: “Kita punya dua fakta: konfigurasi pernah hilang saat sesi pagi, dan lab hanya bisa dipakai sampai pukul 17.00. Saya ingin kita memilih slot yang tidak mengorbankan salah satu kelompok.”</p>
+<p>Randy: “Pokoknya jangan jam praktikum. Kalau bisa Sabtu pagi.”</p>
+<p>Owen: “Sabtu pagi aku kerja. Jumat malam lebih aman buat aku karena aku baru selesai kelas sore.”</p>
+<p>Naufal: “Jumat 17.00–19.00 saya bisa, tapi harus ada backup konfigurasi sebelum perubahan dan uji koneksi setelahnya.”</p>
+<p>Jose: “Jumat malam boleh, asal diumumkan H-2 dan tidak ada perubahan jam praktikum.”</p>
+<p>Agas: “Berarti Jumat 17.00–19.00. Randy, kelompokmu tidak memakai lab Jumat malam, benar?”</p>
+<p>Randy: “Benar, kelompokku pagi. Tapi kalau perawatan molor, Sabtu pagi bisa terganggu.”</p>
+<p>Agas: “Kita pasang stop rule: pukul 18.45 harus rollback jika uji koneksi belum stabil. Backup konfigurasi disimpan Naufal. Jose mengumumkan H-2. Apakah semua bisa menerima?”</p>
+<p>Owen: “Bisa.”</p>
+<p>Naufal: “Bisa, dengan catatan aku mengirim status selesai ke grup.”</p>
+<p>Jose: “Bisa. Aku akan menulis pengumuman dan menyebutkan kontak darurat.”</p>
+<p>Randy: “Aku tetap lebih suka Sabtu pagi, tapi aku bisa menerima Jumat malam asal rollback-nya jelas.”</p>
+<p><em>Kontribusi saya:</em> Memisahkan fakta dari tuduhan, mengubah pilihan dari “siapa yang menang” menjadi “slot mana yang paling sedikit merugikan”, dan menutup dengan safeguard yang dapat diperiksa.</p>
+</div>
+<h3 id="sufficient-agreement-dan-dissent">Sufficient agreement dan dissent</h3>
+<p><strong>Sufficient agreement:</strong> empat dari empat peserta menyetujui pilot Jumat 17.00–19.00. Randy menyatakan <strong>specific dissent</strong>: ia tetap menganggap Sabtu pagi lebih aman untuk kelompoknya, tetapi menerima pilot dengan syarat rollback pukul 18.45. Dissent dicatat dalam pengumuman, bukan dihapus.</p>
+<p><strong>Safeguard:</strong> - Backup konfigurasi sebelum perubahan, disimpan dengan nama tanggal. - Rollback maksimal 10 menit jika uji koneksi gagal. - Tidak ada data pribadi mahasiswa yang dibuka saat perawatan. - Pengumuman H-2 melalui Jose dan grup praktikum. - Kontak darurat Naufal aktif selama 17.00–19.00. - Review terbuka setelah dua sesi, 26 November 2026.</p>
+<h3 id="collective-action-dan-review-plan">Collective action dan review plan</h3>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Action</th>
+<th>Owner</th>
+<th>Deadline</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pengumuman H-2</td>
+<td>Jose</td>
+<td>18 November 2026</td>
+<td>Tangkapan layar pengumuman</td>
+</tr>
+<tr>
+<td>Backup konfigurasi</td>
+<td>Naufal</td>
+<td>20 November pukul 17.00</td>
+<td>Nama file backup</td>
+</tr>
+<tr>
+<td>Pilot perawatan</td>
+<td>Naufal dan Agas</td>
+<td>20 November 17.00–19.00</td>
+<td>Log uji koneksi dan rollback</td>
+</tr>
+<tr>
+<td>Kumpulan keluhan</td>
+<td>Randy dan Owen</td>
+<td>24 November 2026</td>
+<td>Catatan anonim</td>
+</tr>
+<tr>
+<td>Review</td>
+<td>Agas</td>
+<td>26 November 2026</td>
+<td>Ringkasan dan keputusan lanjut</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="analisis-komunikasi">Analisis komunikasi</h2>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Elemen</th>
+<th>Evidence dan analisis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Person &amp; character</td>
+<td>Randy dibaca sebagai pihak yang pernah dirugikan dan protektif terhadap jam praktikum; Owen sebagai pihak dengan akses terbatas; Naufal sebagai operator yang menanggung risiko teknis; Jose sebagai penjaga kepastian komunikasi.</td>
+</tr>
+<tr>
+<td>Objective &amp; state</td>
+<td>Objective bergeser dari “memilih jadwal” menjadi “menyepakati jadwal, safeguard, dan review”. State Randy bergerak dari penolakan menjadi dissent yang tercatat; Owen dari generalisasi menjadi usulan konkret; Naufal dari waspada menjadi pemilik prosedur rollback.</td>
+</tr>
+<tr>
+<td>Repertoire &amp; language</td>
+<td>Menggunakan pemisahan fact–story, tiga frames, round-robin, dan bahasa safeguard. Saya tidak memakai voting di awal karena pengalaman kelompok sore belum terdengar.</td>
+</tr>
+<tr>
+<td>Response &amp; adaptation</td>
+<td>Saat Randy menolak Jumat, saya tidak memaksakan consensus; saya menanyakan dampaknya dan menambahkan rollback. Saat Naufal menyebut risiko listrik, saya mengubah solusi dari “jadwal saja” menjadi “backup dan rollback”.</td>
+</tr>
+<tr>
+<td>Agreement/action</td>
+<td>Empat peserta menyetujui pilot, dissent dicatat, safeguard dan owner jelas, review dua minggu kemudian.</td>
+</tr>
+<tr>
+<td>Relationship outcome</td>
+<td>Komunitas memiliki keputusan yang dapat diperiksa tanpa menjadikan salah satu kelompok sebagai pihak yang kalah. Randy dan Owen tetap dapat menyampaikan keberatan mereka.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="penggunaan-ai">Penggunaan AI</h2>
+<p>Tidak menggunakan AI dalam fasilitasi maupun penyusunan pengumuman. Ringkasan rapat diperiksa ulang bersama Jose sebelum dipublikasikan.</p>
+<h2 id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
+<p><strong>Feedback yang diterima:</strong> 1. Jose: “Pengumuman yang menyebut dissent dan rollback membuat orang lebih percaya, bukan merasa dipaksa.” 2. Naufal: “Backup dan rollback adalah bagian yang paling penting, bukan jamnya. Kamu menangkap itu.”</p>
+<p><strong>Adaptation/replay:</strong> Saya mempertahankan kebiasaan menulis safeguard dan dissent di pengumuman, bukan hanya keputusan akhir.</p>
+<p><strong>Next practice:</strong> Menyediakan catatan anonim sebelum deliberation agar pihak yang paling terdampak tidak harus berbicara paling awal.</p>
+<h2 id="self-assessment">Self-assessment</h2>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Dimensi</th>
+<th style="text-align: right;">Skor 1–4</th>
+<th>Evidence singkat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Person &amp; Character</td>
+<td style="text-align: right;">4</td>
+<td>Empat person dengan akses dan pengalaman berbeda dipetakan</td>
+</tr>
+<tr>
+<td>Objective &amp; State</td>
+<td style="text-align: right;">4</td>
+<td>Fact, story, value, position, dan perubahan state dibedakan</td>
+</tr>
+<tr>
+<td>Repertoire, Language &amp; AI</td>
+<td style="text-align: right;">3</td>
+<td>Tiga frames dan lima opsi dipakai; masih perlu memperkuat peran pihak yang diam</td>
+</tr>
+<tr>
+<td>Response &amp; Adaptation</td>
+<td style="text-align: right;">4</td>
+<td>Penolakan Randy dan risiko Naufal mengubah desain safeguard</td>
+</tr>
+<tr>
+<td>Agreement, Action &amp; Relationship</td>
+<td style="text-align: right;">3</td>
+<td>Agreement dan action jelas; review masih menunggu pelaksanaan</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Total:</strong> 18 / 20</p>
+</main><div class="total">Total skor self-assessment<em>18<span style="opacity:.5">/20</span></em></div>
+<footer>
+  <span>Agastya Tristan Dhaniswara &middot; 18225093 &middot; KIPP-2</span>
+  <span>Sumber: <code>week-12.qmd</code></span>
+</footer>
+</div>
+</body>
+</html>

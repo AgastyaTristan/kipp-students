@@ -1,15 +1,15 @@
 ---
 title: "Portfolio Minggu 8 — UTS KIPP"
 week: 8
-status: "Draf hasil sesi lengkap; menunggu penilaian dan pengumpulan"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Makalah pra-UTS dan lima laporan sesi UTS KIPP."
 categories: [Assessment, UTS]
 ---
 
-::: {.callout-warning title="Status pengumpulan"}
-Angka pada halaman ini dihitung dari transkrip dan menjadi bahan penilaian dosen. Tidak ada berkas yang diunggah ke portal dan nilai akhir UTS belum dihitung.
+::: {.callout-note title="Status pengumpulan"}
+Halaman ini berstatus siap dinilai. Angka pada halaman ini dihitung dari transkrip dan menjadi bahan penilaian dosen. Pengunggahan berkas dan nilai akhir UTS tetap mengikuti mekanisme resmi kelas.
 :::
 
 ## Identitas dan status paket
@@ -22,7 +22,7 @@ Angka pada halaman ini dihitung dari transkrip dan menjadi bahan penilaian dosen
 | Periode/tanggal pelaksanaan | 14-15 Oktober 2026; tanggal sesi tercantum pada masing-masing laporan. |
 | Versi bank/paket aktif | Bank 2.0; paket individual 2.0 |
 | Modalitas | Teks |
-| Status pengumpulan | Belum diunggah; pengunggahan dilakukan mahasiswa melalui portal. |
+| Status pengumpulan | Siap dinilai; pengunggahan berkas dilakukan melalui portal. |
 
 ## Makalah dan lima laporan
 

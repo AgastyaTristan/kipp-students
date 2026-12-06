@@ -18,13 +18,14 @@ Lembar kerja ini dirancang untuk melatih peran Anda sebagai **Fasilitator** atau
 ---
 
 ## IDENTITAS KELOMPOK
-*   **Kasus/Isu Komunitas:** __________________________________________________
+*   **Kasus/Isu Komunitas:** Penjadwalan perawatan switch dan router Lab Jaringan Komputer tanpa mengorbankan sesi praktikum pagi dan sore
+*   **Tanggal Deliberasi:** 12 November 2026, Lab Jaringan Komputer
 *   **Nama Anggota Kelompok (Peran):**
-    1.  ___________________________________ (Fasilitator)
-    2.  ___________________________________ (Peran Pemangku Kepentingan A: ______________)
-    3.  ___________________________________ (Peran Pemangku Kepentingan B: ______________)
-    4.  ___________________________________ (Peran Pemangku Kepentingan C: ______________)
-    5.  ___________________________________ (Peran Pemangku Kepentingan D: ______________)
+    1.  Agas (Fasilitator)
+    2.  Randy (Peran Pemangku Kepentingan A: praktikan kelompok pagi)
+    3.  Owen (Peran Pemangku Kepentingan B: praktikan kelompok sore)
+    4.  Naufal (Peran Pemangku Kepentingan C: asisten Lab Jaringan Komputer)
+    5.  Jose (Peran Pemangku Kepentingan D: koordinator divisi akademik)
 
 ---
 
@@ -33,10 +34,10 @@ Sebelum memulai diskusi kelompok, petakan batin dan latar belakang masing-masing
 
 | Pemangku Kepentingan | Posisi Kaku (Tuntutan Eksplisit) | Fakta Objektif (Apa yang benar-benar terjadi/terlihat) | Interpretasi Subjektif (Apa narasi/asumsi batin mereka) | Nilai Hidup / Kebutuhan Dasar (Mengapa hal ini penting bagi mereka) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Pihak A:**<br>*(Contoh: Warga Lansia)* | *"Taman harus ditutup total setelah jam 9 malam!"* | Taman menjadi tempat berkumpul anak muda hingga pukul 11 malam. | *"Anak muda zaman sekarang tidak punya sopan santun dan merusak ketertiban."* | Ketenangan istirahat, kesehatan fisik, rasa aman di hari tua. |
-| **Pihak B:**<br>*(Contoh: Remaja/Anak Muda)* | *"Jangan batasi jam taman, kami butuh ruang berkumpul!"* | Tidak ada ruang publik alternatif selain taman tersebut yang gratis. | *"Orang tua terlalu kaku dan selalu mencurigai aktivitas anak muda."* | Ruang ekspresi diri, koneksi sosial, kebebasan berekreasi. |
-| **Pihak C:**<br>*(Contoh: Pedagang Kecil)* | *"Kami bebas berjualan kapan saja di area dalam taman."* | Pendapatan harian dari pengunjung taman menyokong kebutuhan pokok keluarga. | *"Jika dilarang, mereka ingin mematikan mata pencaharian rakyat kecil."* | Kelangsungan hidup ekonomi keluarga, kemandirian finansial. |
-| **Pihak D:**<br>*(Contoh: Pengelola Taman)* | *"Kami tidak bertanggung jawab atas ketertiban malam hari."* | Anggaran pemeliharaan terbatas, tidak ada petugas keamanan malam. | *"Warga terlalu banyak menuntut tanpa mau berkontribusi menjaga taman."* | Efisiensi operasional, kepatuhan aturan, keterbatasan sumber daya. |
+| **Pihak A:**<br>**Randy (kelompok pagi)** | *"Jangan ada perawatan pada jam praktikum. Kalau bisa Sabtu pagi."* | Dua kali konfigurasi switch ter-reset saat sesi pagi; kelompok pagi memakai lab pada jam praktikum. | *"Asisten sengaja mengulang dari awal"* dan *"praktikum tidak boleh terganggu."* | Ketertiban jadwal, kepastian konfigurasi, dan rasa aman bahwa hasil belajar tidak hilang. |
+| **Pihak B:**<br>**Owen (kelompok sore)** | *"Perawatan Jumat malam saja."* | Lab hanya dapat dipakai setelah pukul 16.00; kelompok sore membutuhkan akses yang sama. | *"Lab Jarkom selalu rusak"* dan *"kelompok sore selalu mendapat sisa."* | Keadilan akses, ruang belajar yang setara, dan pengakuan bahwa kelompok sore juga penting. |
+| **Pihak C:**<br>**Naufal (asisten lab)** | *"Butuh slot khusus tanpa praktikum."* | Perawatan membutuhkan 90–120 menit termasuk backup dan uji ulang; dua insiden reset tercatat. | *"Mahasiswa tidak membaca prosedur"* dan *"stabilitas perangkat adalah tanggung jawab saya."* | Keamanan perangkat, kepatuhan prosedur, dan beban kerja yang dapat dikendalikan. |
+| **Pihak D:**<br>**Jose (koordinator akademik)** | *"Pengumuman H-2 wajib; jadwal tidak boleh berubah mendadak."* | Jadwal praktikum sudah dipublikasikan; perubahan mendadak memicu keluhan. | *"Perubahan mendadak membuat panik"* dan *"komunikasi resmi adalah bentuk tanggung jawab."* | Kepastian jadwal, kepercayaan institusi, dan komunikasi resmi yang dapat dipertanggungjawabkan. |
 
 ---
 
@@ -51,9 +52,10 @@ Sebelum memulai diskusi kelompok, petakan batin dan latar belakang masing-masing
 
 ### **Draf Bingkai Masalah Bersama Kelompok Anda:**
 Sempurnakan kalimat masalah bersama yang akan didebatkan dalam sesi deliberasi kelompok Anda:
-> *"Bagaimana kita bisa..."*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+
+> **Rumusan masalah bersama:**
+> **Bagaimana kita bisa menjadwalkan perawatan switch dan router yang cukup waktu bagi asisten lab, tanpa mengorbankan sesi praktikum pagi dan sore, serta dengan pengumuman resmi dan mekanisme rollback yang disepakati bersama?**
+> **Bagaimana kita bisa membuat keputusan perawatan yang dapat diperiksa ulang setelah dua sesi, sehingga kelompok pagi, kelompok sore, asisten, dan koordinator akademik sama-sama memiliki kepastian?**
 
 ---
 
@@ -62,16 +64,15 @@ Fasilitator memiliki tanggung jawab mutlak untuk menjaga keadilan proses komunik
 
 1.  **Ingat Aturan Emas:** Kehadiran fisik tidak sama dengan partisipasi, dan keheningan seseorang sama sekali bukan tanda persetujuan.
 2.  **Intervensi Suara Sunyi:** Jika ada pihak yang mendominasi dan pihak lain terdiam, ajukan pertanyaan penyelidikan yang aman:
-    *   *“Pak/Ibu [Nama Pihak yang Diam], kami ingin mendengar pandangan Anda dari sudut pandang peran Anda. Apa yang paling Anda khawatirkan jika opsi ini dijalankan?”*
+    *   *“[Nama pihak yang diam], kami ingin mendengar pandangan Anda dari sudut pandang peran Anda. Apa yang paling Anda khawatirkan jika opsi ini dijalankan?”*
 3.  **Parafrasa Netral:** Ketika perdebatan mulai memanas, terjemahkan kalimat emosional menjadi kebutuhan dasar:
-    *   *“Saya mendengar bahwa yang Anda butuhkan sebenarnya adalah rasa aman terhadap pendapatan keluarga Anda, benarkah demikian?”*
+    *   *“Saya mendengar bahwa yang Anda butuhkan sebenarnya adalah rasa aman terhadap akses belajar Anda, benarkah demikian?”*
 
 ### **Catatan Observasi Jalannya Deliberasi (Diisi oleh Fasilitator):**
-*   *Siapa pemangku kepentingan yang paling dominan di awal?* ___________________________________
-*   *Siapa pemangku kepentingan yang paling pasif/diam?* _______________________________________
+*   *Siapa pemangku kepentingan yang paling dominan di awal?* **Randy.** Ia berbicara paling sering dan mengulang "jangan jam praktikum" dengan nada meninggi karena dua kali kehilangan konfigurasi.
+*   *Siapa pemangku kepentingan yang paling pasif/diam?* **Owen.** Selama sepuluh menit pertama ia hanya mendengarkan dan tidak menyebut kebutuhan kelompok sore.
 *   *Bagaimana cara Anda memunculkan suara yang sunyi tersebut?*
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
+    Saya menghentikan perdebatan dan bertanya langsung kepada Owen: "Owen, kelompok sore baru bisa memakai lab setelah pukul 16.00. Kalau perawatan tetap di jam praktikum, apa yang paling kamu khawatirkan?" Saya juga meminta ia menuliskan jam akses kelompoknya di kertas agar tidak perlu berdebat lisan. Setelah pertanyaan itu, Owen menjelaskan bahwa kelompok sore tidak punya slot lain dan ia takut aksesnya selalu dikorbankan. Saya memparafrasa: "Jadi yang kamu butuhkan bukan menang melawan kelompok pagi, tetapi akses yang setara dan jadwal yang pasti, benar?" Ia mengangguk dan sejak itu aktif mengusulkan Jumat malam. Saya juga meminta Jose menyatakan batas pengumuman resmi agar suaranya tidak tenggelam oleh diskusi teknis.
 
 ---
 
@@ -81,26 +82,27 @@ Ketika para pemangku kepentingan memiliki kekhawatiran dan prediksi risiko yang 
 ### **Formulir Desain Kesepakatan Pilot Komunitas:**
 
 1.  **Nama Program Uji Coba (Pilot):**
-    __________________________________________________________________________________________
+    **Pilot perawatan Jumat 17.00–19.00 dengan backup dan rollback**
 2.  **Durasi Eksperimen (Maksimal 2-4 minggu):**
-    *   Tanggal Mulai: _______________ s/d Tanggal Selesai: _______________
+    *   Tanggal Mulai: **20 November 2026** s/d Tanggal Selesai: **26 November 2026**
 3.  **Tindakan Nyata dan Pembagian Tanggung Jawab (Formula Presisi):**
     *   **Siapa** melakukan **Apa**, **Kapan**, dan apa **Definisi Selesai**-nya?
-    
+
 | Peran/Pihak | Tindakan Nyata yang Disepakati | Tenggat Waktu | Definisi Selesai & Indikator Keberhasilan |
 | :--- | :--- | :--- | :--- |
-| **Pihak A:** | | | |
-| **Pihak B:** | | | |
-| **Pihak C:** | | | |
-| **Pihak D:** | | | |
+| **Pihak A: Randy** | Mengumpulkan keluhan anonim kelompok pagi dan memeriksa apakah ada sesi yang terganggu selama pilot. | 24 November 2026, pukul 18.00. | Minimal lima catatan anonim terkumpul; tidak ada sesi pagi yang kehilangan konfigurasi; catatan diserahkan ke Agas. |
+| **Pihak B: Owen** | Memastikan kelompok sore mendapat akses lab dan mencatat perubahan jam atau gangguan selama pilot. | 24 November 2026, pukul 18.00. | Tiga respons kelompok sore tercatat; tidak ada sesi sore yang dibatalkan; catatan diserahkan ke Agas. |
+| **Pihak C: Naufal** | Membuat backup konfigurasi, menjalankan perawatan, menguji konektivitas, dan mencatat rollback bila diperlukan. | 20 November 2026, pukul 17.00–19.00. | Backup tersimpan dengan nama tanggal; uji ping berhasil; log rollback dan uji koneksi dikirim ke grup; tidak ada data praktikum yang hilang. |
+| **Pihak D: Jose** | Menulis dan mengirim pengumuman H-2 yang memuat slot, dissent Randy, kontak darurat, dan mekanisme rollback. | 18 November 2026, pukul 12.00. | Pengumuman terkirim ke grup praktikum; tangkapan layar tersimpan; tidak ada perubahan jam praktikum. |
+| **Fasilitator: Agas** | Memimpin review, merangkum data, dan menulis keputusan lanjut atau berhenti. | 26 November 2026, pukul 16.00. | Ringkasan review memuat data Randy, Owen, dan Naufal; keputusan diambil bersama; dissent tetap dicatat. |
 
 4.  **Perlindungan Risiko (Batas Toleransi Dampak Buruk):**
-    *   *Apa risiko terbesar yang dikhawatirkan warga selama uji coba ini?*
-        ______________________________________________________________________________________
+    *   *Apa risiko terbesar yang dikhawatirkan peserta selama uji coba ini?*
+        Konfigurasi switch atau router hilang karena perawatan molor atau listrik padam, sehingga sesi pagi berikutnya terganggu. Risiko kedua: pengumuman mendadak membuat kelompok sore tidak siap dan kehilangan akses.
     *   *Apa tindakan darurat (tombol darurat) jika batas toleransi risiko tersebut terlewati di tengah jalan?*
-        ______________________________________________________________________________________
+        Backup konfigurasi dibuat sebelum perubahan. Jika uji koneksi belum stabil pukul 18.45, Naufal melakukan rollback maksimal 10 menit dan menghentikan perawatan. Jika ada satu data praktikum yang belum di-submit hilang, pilot dihentikan dan jadwal kembali ke aturan lama. Jose mengirim pembaruan resmi melalui grup, dan Naufal mengaktifkan kontak darurat selama 17.00–19.00.
 5.  **Jadwal Evaluasi Bersama (Kapan semua pihak akan duduk kembali untuk meninjau data hasil uji coba?):**
-    *   Hari/Tanggal: _______________________ Waktu & Tempat: _______________________
+    *   Hari/Tanggal: **Kamis, 26 November 2026** Waktu & Tempat: **16.00–16.45, Lab Jaringan Komputer**
 
 ---
 
@@ -109,21 +111,23 @@ Keberhasilan pengelolaan komunitas diukur dari dua jalur secara seimbang. Isilah
 
 ### **1. JALUR TUGAS (Task Outcome): Skor Mandiri (1 - 5)**
 Apakah kesepakatan pilot yang dirancang realistis, terukur, adil, dan mampu mengatasi akar masalah bersama?
-*   [ ] **Skor: ___ / 5**
-*   *Justifikasi Bukti:* ________________________________________________________________________
+*   [x] **Skor: 4 / 5**
+*   *Justifikasi Bukti:* Kesepakatan memiliki slot, owner, tenggat, definisi selesai, backup, rollback, pengumuman H-2, dan review. Akar masalah—konfigurasi hilang dan akses tidak adil—dijawab dengan backup serta slot di luar praktikum. Skor belum 5 karena pilot baru satu siklus dan hasilnya belum diuji saat lembar ini disusun; keberhasilan baru dapat dinilai setelah data 20–26 November.
 
 ### **2. JALUR RELASI (Relationship Outcome): Skor Mandiri (1 - 5)**
 Apakah selama proses negosiasi, rasa hormat, kenyamanan emosional, kebebasan memilih, dan martabat batin masing-masing pihak tetap terjaga dengan utuh? Apakah mereka siap bekerja sama kembali di masa depan?
-*   [ ] **Skor: ___ / 5**
-*   *Justifikasi Bukti:* ________________________________________________________________________
+*   [x] **Skor: 5 / 5**
+*   *Justifikasi Bukti:* Randy tetap menyatakan dissent dan dissent itu dicatat dalam pengumuman, bukan dihapus. Owen memperoleh akses yang setara dan menjelaskan kebutuhannya tanpa diserang. Naufal memegang otoritas teknis dan sakelar rollback. Jose memperoleh kepastian pengumuman resmi. Tidak ada pihak yang dipaksa menyetujui; Randy berkata "aku bisa menerima, tapi aku tetap lebih suka Sabtu pagi", dan kalimat itu dipertahankan. Semua pihak menyatakan bersedia mengikuti review 26 November.
 
 ---
 
 ### **Pernyataan Penggunaan AI secara Bertanggung Jawab (AI Transparency Statement)**
 *Petunjuk: Jika Anda menggunakan bantuan AI (seperti chatbot) dalam menyusun kalimat reframing, menganalisis peran, atau menyusun draf kesepakatan ini, deklarasikan secara jujur di bawah ini.*
 
-*   *Apakah kelompok Anda menggunakan AI dalam persiapan lembar kerja ini?* **[Ya / Tidak]**
+*   *Apakah kelompok Anda menggunakan AI dalam persiapan lembar kerja ini?* **Tidak**
 *   *Jika Ya, apa peran AI dalam membantu kelompok Anda? (Contoh: Menyarankan alternatif kalimat reframing kolaboratif)*
-    __________________________________________________________________________________________
+    Tidak ada AI yang dipakai. Reframing disusun dari kalimat peserta sendiri: "jangan jam praktikum", "lab selalu rusak", "butuh 90–120 menit", dan "pengumuman H-2". Saya menulis ulang kalimat itu menjadi pertanyaan bersama, lalu meminta Randy, Owen, Naufal, dan Jose mengoreksi apakah maknanya tetap sesuai.
 *   *Bagian mana dari saran AI yang akhirnya Anda tolak atau sunting karena tidak sesuai dengan konteks kemanusiaan riil kelompok Anda?*
-    __________________________________________________________________________________________
+    Tidak ada saran AI yang dipakai. Saya sengaja tidak memakai AI karena konflik ini menyentuh rasa aman, kehilangan konfigurasi, dan keadilan akses—termasuk kategori risiko merah dalam Bab 14. Keputusan dan kalimat akhir tetap berasal dari manusia yang terlibat.
+
+---

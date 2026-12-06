@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lembar Kerja Praktis: Dokumen Kesepakatan &amp; Lingkar Komitmen</title>
+<meta name="description" content="Bab 10: TAIDA IV — Kesepakatan dan Tindakan">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#ffffff; --panel:#ffffff; --fg:#1f2328; --muted:#59636e;
+  --border:#d1d9e0; --stripe:#f6f8fa; --code-bg:#eff1f3;
+  --link:#0969da; --accent:#8250df; --accent-bg:#fbefff;
+  --ok:#1a7f37; --ok-bg:#dafbe1; --warn:#9a6700; --warn-bg:#fff8c5;
+  --todo:#59636e; --todo-bg:#eaeef2;
+  --radius:8px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1117; --panel:#161b22; --fg:#e6edf3; --muted:#9198a1;
+    --border:#3d444d; --stripe:#161b22; --code-bg:#21262d;
+    --link:#4493f8; --accent:#d2a8ff; --accent-bg:#2d1b3d;
+    --ok:#3fb950; --ok-bg:#12261a; --warn:#d29922; --warn-bg:#2b2412;
+    --todo:#9198a1; --todo-bg:#21262d;
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+  font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.crumb{font-size:.8rem;color:var(--muted);margin-bottom:10px}
+.crumb span+span::before{content:"/";margin:0 8px;opacity:.6}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+.desc{color:var(--muted);margin:0 0 18px}
+
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.meta li{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);
+  background:var(--stripe);border:1px solid var(--border);border-radius:99px;padding:3px 11px}
+.meta b{color:var(--fg);font-weight:600}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 9px;
+  border-radius:99px;border:1px solid transparent;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--ok-bg);border-color:color-mix(in srgb,var(--ok) 30%,transparent)}
+.b-warn{color:var(--warn);background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
+.b-todo{color:var(--todo);background:var(--todo-bg);border-color:var(--border)}
+.b-accent{color:var(--accent);background:var(--accent-bg);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+
+nav.weeks{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:8px;margin:0 0 32px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.85rem}
+nav.weeks .lbl{color:var(--muted);padding:0 8px 0 6px;font-size:.75rem;
+  text-transform:uppercase;letter-spacing:.06em}
+nav.weeks a{padding:4px 10px;border-radius:6px;color:var(--fg);border:1px solid transparent}
+nav.weeks a:hover{background:var(--stripe);border-color:var(--border);text-decoration:none}
+nav.weeks a[aria-current]{background:var(--accent-bg);color:var(--accent);
+  border-color:color-mix(in srgb,var(--accent) 35%,transparent);font-weight:600}
+
+main h2{font-size:1.22rem;margin:34px 0 12px;padding-bottom:7px;
+  border-bottom:1px solid var(--border);letter-spacing:-.01em}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.03rem;margin:22px 0 8px}
+main p{margin:0 0 12px}
+main ul,main ol{margin:0 0 12px;padding-left:1.4em}
+main li{margin:3px 0}
+main strong{font-weight:650}
+main code{background:var(--code-bg);border-radius:5px;padding:.15em .38em;
+  font-size:.87em;font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
+
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);
+  margin:0 0 16px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:9px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+thead th{background:var(--stripe);font-weight:650;white-space:nowrap;color:var(--fg)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--stripe) 55%,transparent)}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.num{text-align:right}
+
+.evidence-block{border:1px solid var(--border);border-left:4px solid var(--accent);
+  background:var(--stripe);border-radius:var(--radius);padding:14px 18px;margin:0 0 16px}
+.evidence-block>p:first-child{margin-top:0}
+.evidence-block>p:last-child{margin-bottom:0}
+
+.callout{border:1px solid var(--border);border-left:4px solid var(--link);
+  background:var(--stripe);border-radius:var(--radius);padding:12px 18px;margin:0 0 18px}
+.callout .t{font-weight:650;display:block;margin-bottom:4px;color:var(--link)}
+
+.total{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:12px 18px;margin:20px 0 0;
+  font-size:1rem;font-weight:650;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.total span{color:var(--muted);font-weight:400;font-size:.85rem}
+.total em{font-style:normal;font-size:1.25rem;color:var(--accent)}
+
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+@media (max-width:600px){
+  .wrap{padding:24px 14px 48px}
+  h1{font-size:1.5rem}
+}
+@media print{
+  nav.weeks,.crumb,footer{display:none}
+  body{font-size:12px}
+  .wrap{max-width:none;padding:0}
+  .tw{overflow:visible}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><span>Lembar Kerja</span><span>LK 10</span></nav>
+<nav class="weeks"><span class="lbl">Lembar Kerja</span><a href="lk-01.html">LK 01</a><a href="lk-02.html">LK 02</a><a href="lk-03.html">LK 03</a><a href="lk-04.html">LK 04</a><a href="lk-05.html">LK 05</a><a href="lk-06.html">LK 06</a><a href="lk-07.html">LK 07</a><a href="lk-09.html">LK 09</a><a href="lk-10.html" aria-current="page">LK 10</a><a href="lk-11.html">LK 11</a><a href="lk-12.html">LK 12</a><a href="lk-13.html">LK 13</a><a href="lk-14.html">LK 14</a><a href="index.html">Indeks</a></nav>
+<h1>Lembar Kerja Praktis: Dokumen Kesepakatan &amp; Lingkar Komitmen</h1><p class="desc">Bab 10: TAIDA IV — Kesepakatan dan Tindakan</p><ul class="meta"><li>Bab <b>10</b></li><li>Mahasiswa: <b>Agastya Tristan Dhaniswara (18225093)</b></li><li>Prodi: <b>Sistem dan Teknologi Informasi (STI) Semester 3 ITB</b></li></ul>
+<main>
+<p><strong>Bab 10: TAIDA IV — Kesepakatan dan Tindakan</strong></p>
+<hr />
+<h2 id="identitas-proyek-pihak-yang-terlibat">1. Identitas Proyek &amp; Pihak yang Terlibat</h2>
+<ul>
+<li><strong>Nama Proyek/Gagasan:</strong> Pilot integrasi topologi tiga router dan tabel VLSM untuk tugas Jaringan Komputer</li>
+<li><strong>Tanggal Diskusi:</strong> 29 Oktober 2026, 15.00–15.40, Lab Jaringan Komputer</li>
+<li><strong>Pihak-Pihak yang Menyusun Kesepakatan:</strong>
+<ol type="1">
+<li><strong>Pihak A (Nama &amp; Peran):</strong> Owen, rekan kelompok Jaringan Komputer, pemilik tabel VLSM dan instalasi Packet Tracer</li>
+<li><strong>Pihak B (Nama &amp; Peran):</strong> Agas, rekan kelompok Jaringan Komputer, pemilik topologi dan integrator</li>
+<li><strong>Pihak Lain/Pengamat (Jika ada):</strong> Naufal, asisten Lab Jaringan Komputer, pemegang otoritas penggunaan lab dan review kesiapan perangkat</li>
+</ol></li>
+</ul>
+<hr />
+<h2 id="pengantar-konsep-menjembatani-bahasa-menjadi-kenyataan">2. Pengantar Konsep: Menjembatani Bahasa Menjadi Kenyataan</h2>
+<p>Dalam dunia komunikasi profesional, ketertarikan (<em>Interest</em>) atau keinginan (<em>Desire</em>) yang besar terhadap suatu solusi belumlah cukup. Komunikasi baru benar-benar menghasilkan nilai nyata ketika berhasil ditutup dengan <strong>Kesepakatan</strong> (<em>Agreement</em>) yang menuntun pada <strong>Tindakan</strong> (<em>Action</em>) yang terkoordinasi secara etis.</p>
+<p>Lembar kerja ini membantu Anda dan tim melewati transisi penting tersebut melalui tiga instrumen utama: 1. <strong>Pemisahan Posisi vs. Kepentingan</strong>: Agar negosiasi tidak terjebak dalam ego masing-masing, melainkan berfokus pada kebutuhan batin dan peran nyata. 2. <strong>Formula Kesepakatan Presisi</strong>: Membuang bahasa kabur (seperti <em>“nanti dibantu”</em> atau <em>“secepatnya dikirim”</em>) dan menggantinya dengan komitmen operasional yang jelas tanggung jawab serta ukuran selesainya. 3. <strong>Kontrol Lingkar Komitmen</strong>: Memantau janji secara berkala melalui titik pemeriksaan (<em>checkpoint</em>) sebelum hari pengumpulan agar tanggung jawab tetap terpelihara bersama.</p>
+<hr />
+<h2 id="bagian-1-pemetaan-negosiasi-berbasis-kepentingan">Bagian 1: Pemetaan Negosiasi Berbasis Kepentingan</h2>
+<p>Sebelum merumuskan tindakan, sepakati dahulu apa kebutuhan mendasar masing-masing pihak. Bedakan antara <strong>Posisi</strong> (apa tuntutan kaku/solusi tunggal yang diajukan) dengan <strong>Kepentingan</strong> (mengapa hal itu penting bagi peran dan situasi mereka).</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Pihak</th>
+<th style="text-align: left;">Posisi (Tuntutan/Solusi Kaku yang Diajukan)</th>
+<th style="text-align: left;">Kepentingan (Kebutuhan Dasar, Dampak, atau Alasan Batin)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Contoh: Pemilik Kantin</strong></td>
+<td style="text-align: left;"><em>“Aplikasi pemesanan harus sudah online dan dipakai semua pelanggan hari Senin depan tanpa kecuali.”</em></td>
+<td style="text-align: left;"><em>Mencegah kerumunan antrean di depan kasir pada jam 12:00-13:00 karena keterbatasan staf kasir.</em></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Contoh: Tim Mahasiswa</strong></td>
+<td style="text-align: left;"><em>“Kami butuh waktu tambahan 2 minggu lagi untuk merilis fitur pembayaran nontunai secara sempurna.”</em></td>
+<td style="text-align: left;"><em>Menjaga keamanan data transaksi serta reputasi tim agar tidak meluncurkan sistem yang rentan error.</em></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Pihak A: Owen</strong></td>
+<td style="text-align: left;"><em>“Kamu kerjakan topologinya, aku bantu tulis laporan saja.”</em></td>
+<td style="text-align: left;">Menyelesaikan tugas tanpa terlihat tidak kompeten; ia belum memasang Packet Tracer dan tabel VLSM-nya masih kosong. Ia butuh rasa aman dan langkah belajar yang tidak mempermalukan.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Pihak B: Agas</strong></td>
+<td style="text-align: left;"><em>“Kamu harus mengisi tabel VLSM sendiri; aku pegang topologi.”</em></td>
+<td style="text-align: left;">Tugas selesai dengan bukti belajar Owen, bukan hanya hasil jadi. Saya juga perlu menjaga waktu integrasi agar tidak mengambil alih seluruh pekerjaan.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Pihak C: Naufal</strong></td>
+<td style="text-align: left;"><em>“Lab hanya bisa dipakai sampai pukul 17.00; kirim file sebelum pukul 14.00.”</em></td>
+<td style="text-align: left;">Lab siap dipakai, review bisa dilakukan, tidak ada overtime, dan penilaian kesiapan alat dapat dipertanggungjawabkan.</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Poin Temu Kepentingan Utama:</strong> Kami semua ingin topologi yang benar-benar berjalan dan dapat dinilai, bukan hanya laporan yang terlihat selesai. Owen membutuhkan pengalaman mengisi VLSM, Agas membutuhkan integrator yang tidak mengerjakan semuanya sendiri, dan Naufal membutuhkan file awal serta batas waktu lab yang jelas. Titik temunya: <strong>Owen mengisi VLSM, Agas menyiapkan topologi, Naufal me-review pada slot lab yang terbatas, lalu kami menguji bersama dengan stop rule.</strong></li>
+</ul>
+<hr />
+<h2 id="bagian-2-formula-kesepakatan-presisi-the-agreement-formula">Bagian 2: Formula Kesepakatan Presisi (The Agreement Formula)</h2>
+<p>Gunakan rumus terstruktur ini untuk mengunci setiap rencana tindakan kelompok. <strong>Hindari kata-kata kabur</strong> (seperti: <em>membantu</em>, <em>mengoordinasikan</em>, <em>mencoba</em>, <em>segera</em>, <em>nanti</em>). Ganti dengan <strong>kata kerja operasional</strong> yang dapat diamati dan diverifikasi secara objektif.</p>
+<h3 id="rumus-siapa-rightarrow-melakukan-apa-rightarrow-kapan-rightarrow-prasyaratsumber-daya-rightarrow-definisi-selesai-rightarrow-tindak-lanjut">Rumus: <strong>SIAPA <span class="math inline">→</span> Melakukan APA <span class="math inline">→</span> KAPAN <span class="math inline">→</span> Prasyarat/Sumber Daya <span class="math inline">→</span> DEFINISI SELESAI <span class="math inline">→</span> Tindak Lanjut</strong></h3>
+<h3 id="tabel-daftar-kesepakatan-tindakan">Tabel Daftar Kesepakatan Tindakan</h3>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">No</th>
+<th style="text-align: left;">SIAPA (Peran &amp; Nama Jelas)</th>
+<th style="text-align: left;">Melakukan APA (Tindakan spesifik, operasional, &amp; terukur)</th>
+<th style="text-align: left;">KAPAN (Tenggat waktu: Hari, Tanggal, Jam)</th>
+<th style="text-align: left;">Sumber Daya/Prasyarat (Alat, data, atau persetujuan yang dibutuhkan)</th>
+<th style="text-align: left;">DEFINISI SELESAI (Kriteria konkret untuk menyatakan tugas tuntas)</th>
+<th style="text-align: left;">Metode Tindak Lanjut (Melalui apa, kapan, dan kepada siapa dilaporkan)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Ex</strong></td>
+<td style="text-align: left;"><em>Developer Database</em></td>
+<td style="text-align: left;"><em>Melakukan migrasi data menu kantin dari file Excel ke basis data server utama.</em></td>
+<td style="text-align: left;"><em>Rabu, 16 Sept 2026, Pukul 15:00 WIB.</em></td>
+<td style="text-align: left;"><em>Daftar menu final dalam format .xlsx dari Pemilik Kantin.</em></td>
+<td style="text-align: left;"><em>Data menu sukses terbaca di halaman preview aplikasi tanpa karakter aneh/error.</em></td>
+<td style="text-align: left;"><em>Mengirim tangkapan layar (screenshot) sukses ke grup WhatsApp Tim Teknis.</em></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>1</strong></td>
+<td style="text-align: left;">Owen (pemilik tabel VLSM)</td>
+<td style="text-align: left;">Memasang Packet Tracer dan mengisi tiga soal VLSM: /28, /29, dan /30, termasuk jumlah host, network, broadcast, dan gateway.</td>
+<td style="text-align: left;">Kamis, 29 Oktober 2026, pukul 21.00.</td>
+<td style="text-align: left;">Laptop pribadi, installer Packet Tracer, modul VLSM, dan tabel kerja dari Agas.</td>
+<td style="text-align: left;">Tiga tabel VLSM terisi; jumlah host dan gateway cocok dengan kunci modul; tangkapan layar tabel dikirim ke grup.</td>
+<td style="text-align: left;">Mengirim tangkapan layar tabel ke grup kelompok dan Naufal pada Jumat, 30 Oktober 2026, pukul 13.40.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2</strong></td>
+<td style="text-align: left;">Agas (integrator)</td>
+<td style="text-align: left;">Menyelesaikan file topologi tiga router dan dua switch, memberi label VLAN serta trunk, lalu mengirim file ke Naufal.</td>
+<td style="text-align: left;">Jumat, 30 Oktober 2026, pukul 14.00.</td>
+<td style="text-align: left;">File <code>.pkt</code>, daftar alamat dari tabel VLSM Owen, dan catatan modul Jarkom.</td>
+<td style="text-align: left;">File dapat dibuka; tiga router dan dua switch terpasang; label VLAN/trunk lengkap; tidak ada alamat yang bentrok.</td>
+<td style="text-align: left;">Mengunggah file ke grup dan mengirim pesan konfirmasi ke Naufal pada pukul 14.00.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>3</strong></td>
+<td style="text-align: left;">Naufal (asisten lab)</td>
+<td style="text-align: left;">Memeriksa file topologi dan kesiapan lab sebelum sesi, lalu mendampingi review topologi selama 30 menit.</td>
+<td style="text-align: left;">Jumat, 30 Oktober 2026, pukul 14.00–14.30 untuk review file; lab dibuka pukul 15.00.</td>
+<td style="text-align: left;">File topologi dari Agas, tabel VLSM Owen, dan jadwal lab.</td>
+<td style="text-align: left;">Catatan review tertulis berisi minimal dua temuan teknis; lab siap dipakai pada pukul 15.00.</td>
+<td style="text-align: left;">Menyampaikan temuan secara lisan saat lab dan menuliskannya di catatan review yang dikirim ke grup.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4</strong></td>
+<td style="text-align: left;">Agas (integrator)</td>
+<td style="text-align: left;">Menjalankan uji integrasi topologi bersama Owen di lab, mencatat hasil ping, dan menerapkan stop rule bila diperlukan.</td>
+<td style="text-align: left;">Jumat, 30 Oktober 2026, pukul 15.00–16.30.</td>
+<td style="text-align: left;">Lab Jarkom, file topologi final, tabel VLSM Owen, dan catatan Naufal.</td>
+<td style="text-align: left;">Ping antardevice berhasil dan tangkapan layar disimpan; bila ping belum berhasil pukul 16.15, topologi disederhanakan menjadi dua router dan keputusan dicatat.</td>
+<td style="text-align: left;">Mengirim tangkapan layar ping dan catatan kendala ke grup pada pukul 16.30.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>5</strong></td>
+<td style="text-align: left;">Agas (integrator)</td>
+<td style="text-align: left;">Menyusun laporan final yang memuat tabel VLSM, topologi, bukti ping, temuan Naufal, dan pembagian tugas.</td>
+<td style="text-align: left;">Minggu, 1 November 2026, pukul 19.00.</td>
+<td style="text-align: left;">Semua bukti dari butir 1–4 dan format laporan mata kuliah.</td>
+<td style="text-align: left;">Laporan final terkirim dan memuat bagian kontribusi Owen, Agas, dan Naufal; tidak ada klaim yang tidak didukung bukti.</td>
+<td style="text-align: left;">Mengirim laporan ke grup dan portal pengumpulan pada pukul 19.00, lalu mencatat status pengumpulan.</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="bagian-3-kontrol-lingkar-komitmen-commitment-loop-checklist">Bagian 3: Kontrol Lingkar Komitmen (<em>Commitment Loop Checklist</em>)</h2>
+<p>Komunikasi lingkar tertutup (<em>closed-loop communication</em>) menuntut kita memantau janji sejak pertama kali diucapkan hingga benar-benar diserahkan dan diterima secara memuaskan oleh penerima manfaat.</p>
+<p>Isilah matriks ini untuk melacak kesehatan komitmen setiap butir tindakan di atas:</p>
+<h3 id="alur-pelacakan-janji">Alur Pelacakan Janji</h3>
+<pre><code>  [ Fase 1: JANJI ] ───────────► [ Fase 2: CHECKPOINT ]
+          │                                  │
+          ▼                                  ▼
+  [ Fase 4: PENERIMAAN ] ◄──────── [ Fase 3: BUKTI &amp; PEMERIKSAAN ]</code></pre>
+<ol type="1">
+<li><strong>Butir Tindakan No: 1 (Owen — tabel VLSM)</strong>
+<ul>
+<li><strong>Fase 1: Janji Terbentuk (Hari/Tanggal):</strong> Kamis, 29 Oktober 2026, pukul 15.40, di Lab Jaringan Komputer.</li>
+<li><strong>Fase 2: Checkpoint/Pemeriksaan Awal:</strong>
+<ul>
+<li><em>Kapan Checkpoint dilakukan? (Minimal 2 hari sebelum tenggat):</em> Kamis, 29 Oktober 2026, pukul 20.00. Checkpoint ini hanya H-1 karena tenggat lab sudah ditetapkan Jumat; risikonya saya akui dan saya pantau lewat pesan singkat.</li>
+<li><em>Apa kemajuan/kendala yang ditemukan saat checkpoint?</em> Owen sudah memasang Packet Tracer dan mengisi dua dari tiga soal. Soal /29 masih kelebihan host karena ia memakai mask /28. Saya tidak mengambil alih tabel; saya meminta ia menghitung ulang jumlah host dan mengirim hasilnya. Ia memperbaiki sendiri pada pukul 21.15.</li>
+</ul></li>
+<li><strong>Fase 3: Bukti &amp; Pemeriksaan Mandiri:</strong>
+<ul>
+<li><em>Bukti nyata apa yang diserahkan sebagai hasil kerja?</em> Tangkapan layar tiga tabel VLSM dan file <code>.pkt</code> yang dikirim ke grup pada 30 Oktober pukul 13.40.</li>
+<li><em>Apakah hasil tersebut sudah memenuhi “Definisi Selesai” di Bagian 2?</em> <code>[x] Ya</code> <code>[ ] Belum</code></li>
+</ul></li>
+<li><strong>Fase 4: Penerimaan Resmi:</strong>
+<ul>
+<li><em>Siapa penerima manfaat yang memeriksa dan menyatakan puas?</em> Naufal, asisten lab Jaringan Komputer.</li>
+<li><em>Catatan penerimaan:</em> Naufal mencatat bahwa tabel Owen sudah benar setelah koreksi /29; ia meminta agar gateway pada VLAN 20 dicocokkan ulang saat lab. Owen memperbaikinya sebelum ping.</li>
+</ul></li>
+</ul></li>
+<li><strong>Butir Tindakan No: 2 (Agas — file topologi)</strong>
+<ul>
+<li><strong>Fase 1: Janji Terbentuk (Hari/Tanggal):</strong> Kamis, 29 Oktober 2026, pukul 15.40, di Lab Jaringan Komputer.</li>
+<li><strong>Fase 2: Checkpoint/Pemeriksaan Awal:</strong>
+<ul>
+<li><em>Kapan Checkpoint dilakukan?</em> Kamis, 29 Oktober 2026, pukul 22.00 (H-1; sama seperti butir 1, karena file harus dikirim Jumat pukul 14.00).</li>
+<li><em>Apa kemajuan/kendala yang ditemukan saat checkpoint?</em> Tiga router dan dua switch sudah terpasang, tetapi label trunk belum lengkap dan gateway VLAN 20 masih kosong. Saya melengkapi label pada Jumat pagi, lalu mengirim file pukul 09.30 agar Naufal punya waktu review.</li>
+</ul></li>
+<li><strong>Fase 3: Bukti &amp; Pemeriksaan Mandiri:</strong>
+<ul>
+<li><em>Bukti nyata apa yang diserahkan sebagai hasil kerja?</em> File <code>.pkt</code> final dan tangkapan layar daftar VLAN/trunk yang dikirim ke grup pada 30 Oktober pukul 09.30.</li>
+<li><em>Apakah hasil tersebut sudah memenuhi “Definisi Selesai” di Bagian 2?</em> <code>[x] Ya</code> <code>[ ] Belum</code></li>
+</ul></li>
+<li><strong>Fase 4: Penerimaan Resmi:</strong>
+<ul>
+<li><em>Siapa penerima manfaat yang memeriksa dan menyatakan puas?</em> Naufal, asisten lab Jaringan Komputer.</li>
+<li><em>Catatan penerimaan:</em> Naufal menemukan gateway VLAN 20 masih salah saat review; saya memperbaikinya di lab dan ping berhasil pada pukul 16.08. Temuan itu saya tulis di laporan, bukan saya hapus.</li>
+</ul></li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="bagian-4-evaluasi-jalur-ganda-dual-track-evaluation">Bagian 4: Evaluasi Jalur Ganda (<em>Dual-Track Evaluation</em>)</h2>
+<p>Dalam komunikasi yang bertanggung jawab, keberhasilan tindakan tidak hanya dinilai dari tercapainya target pekerjaan, tetapi juga dari bagaimana relasi antar-pribadi dirawat di sepanjang proses kerja sama tersebut.</p>
+<h3 id="jalur-tugas-task-outcome">1. Jalur Tugas (<em>Task Outcome</em>)</h3>
+<ul>
+<li>Apakah semua target tindakan yang tertulis dalam dokumen kesepakatan ini berhasil diselesaikan sesuai tenggat waktu dan kriteria selesai? Jelaskan kendala nyata lapangan yang sempat dihadapi! Semua target utama selesai. Owen mengirim tabel VLSM pada 30 Oktober pukul 13.40, file topologi dikirim Agas pukul 09.30, Naufal melakukan review, dan sesi lab berjalan 15.05–16.25. Ping berhasil pada pukul 16.08 setelah koreksi gateway VLAN 20; stop rule pukul 16.15 tidak perlu dipakai. Laporan final dikirim 1 November pukul 19.00. Kendala nyata: tabel /29 Owen sempat salah, label trunk belum lengkap saat checkpoint, dan gateway VLAN 20 baru ketahuan saat lab. Semua kendala tercatat dan dikoreksi, bukan disembunyikan.</li>
+</ul>
+<h3 id="jalur-relasi-relationship-outcome">2. Jalur Relasi (<em>Relationship Outcome</em>)</h3>
+<ul>
+<li>Bagaimana kualitas batin relasi, kepercayaan, dan rasa saling menghargai di antara para pihak setelah melewati proses pengerjaan tugas ini? Apakah ada ketegangan peran yang sempat terjadi, dan bagaimana Anda meredakannya secara asertif? Relasi tetap terjaga. Ketegangan utama muncul saat Owen menawarkan diri hanya menulis laporan dan Agas menolak karena itu akan menghapus bukti belajar Owen. Agas tidak menuduh Owen malas; ia memisahkan barrier keterampilan dan alat dari kemampuan, lalu menegaskan kebutuhan (“aku butuh kamu mengisi VLSM sendiri”). Owen sempat terdiam, tetapi setelah diberi langkah kecil dan waktu, ia berkata “fair” dan mengerjakan tabelnya. Naufal merasa batas waktu lab dihargai karena file dikirim lebih awal dan stop rule disiapkan. Tidak ada pihak yang merasa dipaksa; Owen tetap memegang keputusan tentang cara belajarnya, dan Naufal tetap memegang otoritas lab.</li>
+</ul>
+<hr />
+<h2 id="rubrik-penilaian-mandiri-umpan-balik-sejawat">Rubrik Penilaian Mandiri &amp; Umpan Balik Sejawat</h2>
+<p>Evaluasilah kualitas Dokumen Kesepakatan yang Anda susun menggunakan skala nilai berikut: * <strong>Skor 1 (Kurang)</strong>: Banyak bagian menggunakan istilah kabur, penanggung jawab tidak terperinci, atau mengabaikan relasi. * <strong>Skor 2 (Cukup)</strong>: Tindakan sudah terperinci, tetapi kriteria selesai masih subjektif atau tidak menyertakan checkpoint komitmen. * <strong>Skor 3 (Sangat Baik)</strong>: Memenuhi seluruh aspek formula presisi, memetakan kepentingan dengan empati, memiliki mekanisme pelacakan komitmen yang jelas, serta menjaga harmoni relasi secara etis.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 18%" />
+<col style="width: 25%" />
+<col style="width: 31%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">No</th>
+<th style="text-align: left;">Aspek Penilaian Kinerja</th>
+<th style="text-align: center;">Skor (1-3)</th>
+<th style="text-align: left;">Bukti Perilaku / Catatan Perbaikan Mandiri</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1</strong></td>
+<td style="text-align: left;"><strong>Kejelasan Kepentingan (Bukan Posisi)</strong>:<br>Mampu melampaui ego tuntutan permukaan dan merumuskan titik temu kepentingan yang saling melayani peran masing-masing.</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Posisi Owen “hanya bantu laporan” diterjemahkan menjadi kebutuhan rasa aman dan langkah belajar; posisi Naufal tentang jam lab diterjemahkan menjadi kebutuhan review dan validitas penilaian.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2</strong></td>
+<td style="text-align: left;"><strong>Presisi Formula Kesepakatan</strong>:<br>Semua rencana tindakan bebas dari istilah kabur, mencantumkan penanggung jawab tunggal (<em>Who</em>), tenggat waktu yang pas (<em>When</em>), dan definisi selesai yang objektif.</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Setiap butir memiliki owner tunggal, tanggal dan jam, prasyarat, definisi selesai yang dapat diperiksa, serta bukti tindak lanjut. Tidak ada kata “segera” atau “dibantu” tanpa ukuran.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>3</strong></td>
+<td style="text-align: left;"><strong>Tanggung Jawab Pemeliharaan Komitmen</strong>:<br>Memiliki rencana titik pemeriksaan (<em>checkpoint</em>) konkret sebagai mitigasi risiko kegagalan, bukan sekadar menunggu hari H tenggat waktu.</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Checkpoint 29 Oktober pukul 20.00 dan 22.00 menemukan kesalahan /29 serta label trunk yang belum lengkap. Catatan: checkpoint hanya H-1 karena tenggat lab, sehingga ke depan perlu dijadwalkan lebih awal.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4</strong></td>
+<td style="text-align: left;"><strong>Keseimbangan Jalur Ganda</strong>:<br>Menunjukkan kepedulian yang tulus terhadap kenyamanan relasi, hak berpendapat, serta batas kemampuan etis tim (menyediakan ruang untuk berkata “tidak” tanpa intimidasi).</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Owen diberi ruang memilih cara belajar dan tetap memegang tabel VLSM; Naufal memegang otoritas lab; tidak ada pemaksaan atau pengambilan alih.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Skor total:</strong> 12 / 12</p>
+<hr />
+<p><em>“Bahasa mengantarkan kita pada jembatan pemahaman, tetapi kesepakatan yang berpusat pada tanggung jawab bersama adalah kendaraan yang membawa kita melintasi jembatan tersebut menuju kenyataan tindakan.”</em></p>
+</main>
+<footer>
+  <span>Agastya Tristan Dhaniswara &middot; 18225093 &middot; KIPP-2</span>
+  <span>Sumber: <code>lk/lk-10.qmd</code></span>
+</footer>
+</div>
+</body>
+</html>

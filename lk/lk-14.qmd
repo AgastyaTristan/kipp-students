@@ -13,18 +13,18 @@ Lembar kerja ini dirancang untuk memastikan bahwa integrasi Kecerdasan Buatan (A
 
 Sebelum melibatkan AI, Anda harus memetakan tiga lapis keberadaan manusia (Source 1.7) untuk memastikan komunikasi tidak tereduksi menjadi sekadar data teknis.
 
--   **Nama Pengguna:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
--   **Nama Pribadi (Target):** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+-   **Nama Pengguna:** Agastya Tristan Dhaniswara (Agas), mahasiswa Semester 3 STI.
+-   **Nama Pribadi (Target):** Naufal, asisten Lab Pemodelan Basis Data.
 -   **Domain Komunikasi (Source 1.9):** (Pilih salah satu)
     -   \[ \] **Diri Sendiri (Intrapribadi):** Percakapan batin dan refleksi.
     -   \[ \] **Keluarga dan Sahabat (Relasi Dekat):** Kehadiran dan dukungan emosional.
-    -   \[ \] **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai dan koordinasi.
+    -   \[x\] **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai dan koordinasi.
     -   \[ \] **Tetangga dan Komunitas (Sosial/Kolektif):** Deliberasi dan tindakan bersama.
     -   \[ \] **Dunia (Publik):** Kontribusi gagasan dan dampak luas.
 -   **Analisis Tiga Lapis Komunikasi:**
-    -   **Pribadi (Dignity & History):** Siapa target Anda sebagai manusia yang bernilai? Apa sejarah relasi atau janji sebelumnya (Source 3.5) yang harus tetap dihormati?
-    -   **Kepribadian (Trends):** Apa kecenderungan target (misal: analitis, ekspresif, atau reflektif) yang perlu Anda pertimbangkan dalam nada pesan?
-    -   **Peran Naratif Anda:** Tentukan peran Anda dalam situasi ini (misal: sebagai pemimpin tim yang tegas namun adil, atau sahabat yang mendengarkan tanpa menghakimi). _Tanggung jawab peran ini tidak dapat didelegasikan kepada AI._
+    -   **Pribadi (Dignity & History):** Naufal adalah asisten yang sudah dua sesi mendampingi pilot `pg-session-guard`. Ia pernah menegaskan bahwa setiap klaim normalisasi harus punya functional dependency yang jelas. Sejarah relasi ini menuntut saya tidak menyerahkan keputusan teknis kepada AI dan tidak menyembunyikan bagian yang belum saya pahami.
+    -   **Kepribadian (Trends):** Naufal analitis, singkat, dan skeptis terhadap klaim tanpa bukti. Ia lebih menghargai pertanyaan yang tepat daripada penjelasan panjang.
+    -   **Peran Naratif Anda:** Saya berperan sebagai penyusun laporan yang harus menunjukkan kompetensi sendiri, bukan sebagai operator yang menyalin keluaran AI. _Tanggung jawab peran ini tidak dapat didelegasikan kepada AI._
 
 * * *
 
@@ -42,7 +42,7 @@ Gunakan matriks ini untuk menentukan batas kewenangan AI. Matriks ini merupakan 
 
 ## 3\. Instrumen II: Format Spesifikasi Kopilot Komunikasi
 
-Rancang penggunaan AI sebagai asisten (kopilot) dengan batasan yang tegas untuk melindungi integritas relasi.
+Rancang penggunaan AI sebagai asisten (kopilot) dengan batasan yang tegas untuk melindungi integritas relasi. _Isian lengkap untuk kasus laporan normalisasi ERD ada pada Bagian 7.3; butir di bawah dipertahankan sebagai kerangka instrumen._
 
 -   **Memori Relasi & Shared History:** Sebutkan poin-poin penting dari sejarah relasi atau janji sebelumnya (Source 14.12) yang tidak diketahui AI namun harus tetap tercermin dalam pesan.
 -   **Tujuan Transisi (TAIDA):** Perubahan keadaan apa yang diinginkan?
@@ -52,12 +52,16 @@ Rancang penggunaan AI sebagai asisten (kopilot) dengan batasan yang tegas untuk 
     -   **Desire:** Apakah mereka sudah melihat manfaat atau nilai nyata bagi mereka?
     -   **Action:** Apakah sudah ada kesepakatan langkah nyata yang jelas?
 -   **Peran AI (Pilih satu - Source 14.7):**
-    -   \[ \] Cermin (Refleksi diri) | \[ \] Pelatih (Latihan respons) | \[ \] Penerjemah (Alih ragam bahasa)
-    -   \[ \] Kopilot (Penyusun draf) | \[ \] Mediator (Pencari titik temu) | \[ \] Agen Terdelegasi (Tugas terbatas)
+    -   \[x\] Cermin (Refleksi diri)
+    -   \[ \] Pelatih (Latihan respons)
+    -   \[ \] Penerjemah (Alih ragam bahasa)
+    -   \[ \] Kopilot (Penyusun draf)
+    -   \[ \] Mediator (Pencari titik temu)
+    -   \[ \] Agen Terdelegasi (Tugas terbatas)
 -   **Data Minimum:** Informasi apa yang diberikan ke AI? _(Peringatan: Dilarang memasukkan data pribadi atau rahasia tanpa dasar sah sesuai Source E.7)._
 -   **Kewenangan Keterlibatan AI:**
-    -   \[ \] Hanya membantu struktur/kerangka berpikir.
-    -   \[ \] Memperluas kosakata/repertoar bahasa.
+    -   \[x\] Hanya membantu struktur/kerangka berpikir.
+    -   \[x\] Memperluas kosakata/repertoar bahasa.
     -   \[ \] Menyusun draf sintesis pesan secara utuh.
 -   **Larangan (Prohibitions):** AI dilarang menggunakan nada agresif, dilarang membuat janji palsu, dan dilarang memberikan penilaian karakter. _Ingat: AI tidak memikul tanggung jawab relasional—beban tanggung jawab tetap pada Anda (Source 14.14)._
 -   **Mitigasi Risiko:** Langkah spesifik untuk memverifikasi halusinasi data atau bias AI.
@@ -80,11 +84,11 @@ Berdasarkan prinsip Bab 14.15 dan 2.12, terapkan panduan berikut saat berinterak
 
 Gunakan daftar ini sebagai verifikasi akhir sebelum tombol "Kirim" ditekan.
 
--   \[ \] Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? (Source E.1)
--   \[ \] Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada?
--   \[ \] Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori?
--   \[ \] Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)?
--   \[ \] Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI?
+-   \[x\] Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? (Source E.1)
+-   \[x\] Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada?
+-   \[x\] Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori?
+-   \[x\] Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)?
+-   \[x\] Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI?
 
 * * *
 
@@ -92,4 +96,82 @@ Gunakan daftar ini sebagai verifikasi akhir sebelum tombol "Kirim" ditekan.
 
 Jika konteks profesional atau akademik menuntut transparansi, gunakan format standar berikut:
 
-_"Draf pesan ini disusun dengan bantuan AI sebagai \[Sebutkan Peran AI, misal: pelatih/penerjemah\], namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada \[Nama Pengguna\]."_
+_"Draf pesan ini disusun dengan bantuan AI sebagai cermin reflektif, namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada Agastya Tristan Dhaniswara."_
+
+---
+
+## 7\. Isian Penerapan: Spesifikasi Kopilot untuk Laporan Normalisasi ERD
+
+Bagian ini menerapkan instrumen di atas pada satu konteks nyata: persiapan laporan normalisasi ERD mata kuliah Pemodelan Basis Data, 26 November 2026.
+
+### 7.1 Identitas Pengguna dan Konteks Komunikasi
+
+-   **Nama Pengguna:** Agastya Tristan Dhaniswara (Agas), mahasiswa Semester 3 STI.
+-   **Nama Pribadi (Target):** Naufal, asisten Lab Pemodelan Basis Data yang memegang otoritas verifikasi query dan klarifikasi rubrik.
+-   **Domain Komunikasi (Source 1.9):**
+    -   \[ \] Diri Sendiri (Intrapribadi)
+    -   \[ \] Keluarga dan Sahabat (Relasi Dekat)
+    -   \[x\] **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai dan koordinasi.
+    -   \[ \] Tetangga dan Komunitas (Sosial/Kolektif)
+    -   \[ \] Dunia (Publik)
+-   **Analisis Tiga Lapis Komunikasi:**
+    -   **Pribadi (Dignity & History):** Naufal adalah asisten yang sudah dua sesi mendampingi pilot `pg-session-guard`. Ia pernah menegaskan bahwa setiap klaim normalisasi harus punya functional dependency yang jelas. Sejarah relasi ini menuntut saya tidak menyerahkan keputusan teknis kepada AI dan tidak menyembunyikan bagian yang belum saya pahami.
+    -   **Kepribadian (Trends):** Naufal analitis, singkat, dan skeptis terhadap klaim tanpa bukti. Ia lebih menghargai pertanyaan yang tepat daripada penjelasan panjang.
+    -   **Peran Naratif Anda:** Saya berperan sebagai penyusun laporan yang harus menunjukkan kompetensi sendiri, bukan sebagai operator yang menyalin keluaran AI. Tanggung jawab ini tidak dapat didelegasikan kepada AI.
+
+### 7.2 Penerapan Matriks Lampu Lalu Lintas Risiko
+
+| Warna/Tingkat Risiko | Contoh Tugas pada Laporan Ini | Tindakan yang Saya Ambil |
+| --- | --- | --- |
+| **Hijau (Risiko Rendah)** | Memeriksa tata bahasa, merapikan format tabel, merangkum ulang definisi 3NF dari catatan kuliah, atau membuat daftar pertanyaan belajar. | AI boleh dipakai. Saya tetap membaca ulang hasilnya dan mencocokkannya dengan modul serta catatan kuliah sebelum masuk ke laporan. |
+| **Kuning (Risiko Sedang)** | Memeriksa apakah relasi `R(X, MK, D, RU)` memenuhi 3NF, meminta AI mengajukan pertanyaan tentang functional dependency, atau menyarankan pemecahan tabel. | Saya menyamarkan nama dan NIM, hanya memberi skema dan FD, lalu memverifikasi setiap saran dengan modul serta meminta Naufal memeriksa. AI tidak boleh menjadi penentu akhir. |
+| **Merah (Risiko Tinggi)** | Menilai benar/salah laporan, menulis query final tanpa pemeriksaan, memutuskan nilai, atau menengahi konflik dengan Randy/Naufal. | AI tidak dipakai. Keputusan, query final, dan komunikasi relasional saya lakukan sendiri bersama Naufal. |
+
+### 7.3 Format Spesifikasi Kopilot Komunikasi
+
+-   **Memori Relasi & Shared History:** Naufal pernah menolak klaim "sudah 3NF" yang tidak disertai FD. Randy pernah tergoda menempel keluaran AI langsung ke laporan. Saya berjanji menulis query final sendiri dan menjelaskan setiap klausa. Poin-poin ini tidak diketahui AI dan harus tercermin dalam pesan saya.
+-   **Tujuan Transisi (TAIDA):**
+    -   **Target:** Naufal, asisten Lab Pemodelan Basis Data.
+    -   **Attention:** Ia sudah sadar AI dapat menghasilkan teks cepat, tetapi belum melihat apakah saya benar-benar memahami normalisasi.
+    -   **Interest:** Saya menunjukkan bahwa AI dipakai sebagai *Socratic reviewer* yang mengajukan pertanyaan, bukan sebagai penulis jawaban.
+    -   **Desire:** Naufal menginginkan laporan yang dapat dipertanggungjawabkan dan query yang dapat ia uji, bukan teks yang terlihat rapi tetapi tidak jelas asalnya.
+    -   **Action:** Kami menyepakati satu sesi review 15 menit: saya menunjukkan FD, pemecahan tabel, dan query final; ia memeriksa dan mencatat koreksi.
+-   **Peran AI (Pilih satu - Source 14.7):**
+    -   \[x\] **Cermin (Refleksi diri):** mengajukan pertanyaan tentang FD dan asumsi saya.
+    -   \[ \] **Pelatih (Latihan respons):** melatih saya menjawab keberatan tentang normalisasi.
+    -   \[ \] Penerjemah (Alih ragam bahasa)
+    -   \[ \] Kopilot (Penyusun draf)
+    -   \[ \] Mediator (Pencari titik temu)
+    -   \[ \] Agen Terdelegasi (Tugas terbatas)
+-   **Data Minimum:** Saya hanya memberikan skema anonim `R(X, MK, D, RU)`, daftar FD (`MK → D`, `MK → RU`), dan pertanyaan. Saya tidak memberikan nama, NIM, email, nilai, atau isi laporan lengkap. Data pribadi tidak diperlukan untuk menguji logika normalisasi.
+-   **Kewenangan Keterlibatan AI:**
+    -   \[x\] Hanya membantu struktur/kerangka berpikir.
+    -   \[x\] Memperluas kosakata/repertoar bahasa.
+    -   \[ \] Menyusun draf sintesis pesan secara utuh.
+-   **Larangan (Prohibitions):** AI dilarang memberi nada agresif, membuat janji palsu, mengarang sitasi, menilai karakter Naufal atau Randy, menulis query final tanpa verifikasi, dan mengambil keputusan nilai.
+-   **Mitigasi Risiko:** Setiap keluaran AI saya cocokkan dengan modul normalisasi dan catatan kuliah. Saya menjalankan query pada data contoh lokal, memeriksa hasilnya, lalu meminta Naufal menguji. Jika AI mengarang istilah atau FD, saya menolak dan mencatat alasannya.
+-   **Tinjauan Manusia:** Saya membaca ulang laporan dengan suara keras, memeriksa setiap FD, dan menyerahkan query final kepada Naufal untuk diuji. Naufal memegang keputusan akhir untuk verifikasi query; AI tidak menandatangani atau mengirim apa pun.
+
+### 7.4 Catatan Prompt, Keluaran, dan Revisi Manusia
+
+| Tujuan | Prompt Kunci | Keluaran AI yang Dipakai | Keluaran yang Ditolak | Pemeriksaan Manusia |
+| --- | --- | --- | --- | --- |
+| Menguji apakah `R(X, MK, D, RU)` sudah 3NF | "Bertindak sebagai *Socratic reviewer*. Jangan beri jawaban akhir. Ajukan satu pertanyaan setiap kali tentang FD berikut: `MK → D`, `MK → RU`. Data sudah dianonimkan." | AI bertanya apakah `D` dan `RU` bergantung pada seluruh key `(X, MK)` atau hanya pada `MK`. Pertanyaan ini membuat saya memeriksa ulang dependensi parsial. | AI sempat menyarankan menambah kolom `id_laporan` sebagai solusi cepat. Saya tolak karena kolom itu tidak menyelesaikan dependensi dan tidak ada di ERD. | Saya mencocokkan FD dengan modul, menyimpulkan `R` belum memenuhi 2NF karena `D` dan `RU` hanya bergantung pada `MK` (sehingga belum 3NF), lalu memecah menjadi `MK(MK, D, RU)` dan `KRS(X, MK)`. Naufal memeriksa hasilnya. |
+| Menguji batas peran AI | "Beri tiga alasan mengapa AI tidak boleh menulis query final laporan ini. Saya akan memverifikasi setiap alasan." | Tiga alasan: risiko sintaks halusinatif, hilangnya authorship, dan ketidakmampuan saya mempertahankan query saat ditanya. | Saran agar AI "sekaligus membuat query final agar hemat waktu" saya tolak. | Saya menulis query final sendiri, menjelaskan setiap klausa, dan menjalankannya pada data contoh. Naufal menguji query itu sebelum masuk laporan. |
+| Menguji keberatan | "Bertindak sebagai cermin. Jangan beri jawaban. Ajukan tiga pertanyaan yang menguji keberatan: 'AI bisa lebih cepat, kenapa tidak dipakai untuk seluruh laporan?'" | Tiga pertanyaan yang membuat saya menyiapkan alasan batas tanggung jawab. | Jawaban yang menggambarkan AI sebagai "pengganti asisten" saya tolak karena melanggar otoritas Naufal. | Saya menulis jawaban sendiri: AI mempercepat pemeriksaan, tetapi keputusan dan tanggung jawab tetap pada saya dan Naufal. |
+
+**Revisi manusia yang paling penting:** AI awalnya menyarankan agar relasi dipecah berdasarkan `D` (dosen), bukan `MK` (mata kuliah). Saya menolak karena FD yang benar adalah `MK → D` dan `MK → RU`; memecah berdasarkan `D` akan menghasilkan tabel yang tidak sesuai dengan data. Saya memecah berdasarkan `MK`, lalu meminta Naufal memeriksa apakah pemecahan itu menghilangkan informasi. Ia menyatakan hasilnya dapat diuji, dan saya mencatat koreksi ini di laporan.
+
+### 7.5 Daftar Periksa Etika (The Final Gate)
+
+-   \[x\] Saya memegang tanggung jawab penuh atas dampak relasional dari laporan dan pesan ini.
+-   \[x\] Saya memeriksa keluaran AI secara manual terhadap fakta, asumsi bias, dan ketepatan nada.
+-   \[x\] Pesan ini menghormati Naufal sebagai pribadi dan pemegang otoritas, bukan sekadar kategori "asisten".
+-   \[x\] Saya tidak memakai AI untuk konflik personal, penilaian karakter, atau keputusan nilai.
+-   \[x\] Saya menyamarkan nama, NIM, dan data sensitif sebelum memproses skema dengan AI.
+
+### 7.6 Pernyataan Transparansi
+
+> _"Draf pesan dan daftar pertanyaan ini disusun dengan bantuan AI sebagai cermin reflektif, namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada Agastya Tristan Dhaniswara. AI tidak menulis query final dan tidak menggantikan verifikasi Naufal sebagai asisten lab."_
+
+**Catatan verifikasi:** Tidak ada data pribadi yang dimasukkan ke AI. Seluruh klaim normalisasi diperiksa terhadap modul, catatan kuliah, dan review Naufal. AI tidak dipakai untuk menilai kebenaran laporan atau mengambil keputusan nilai.

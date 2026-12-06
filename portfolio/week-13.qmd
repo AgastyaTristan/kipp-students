@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -18,8 +18,119 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 19 November 2026, 20.00–21.30, kamar kos. Publikasi carousel tiga panel di akun belajar pribadi, lalu review bersama Ariya dan Jose melalui pesan instan.
+
+**Persons dan relationship:** Agas (penulis dan pemilik akun belajar), Ariya (rekan seangkatan yang memeriksa kejelasan), dan Jose (rekan seangkatan yang memeriksa batas authority dan reputasi). Publik pembaca adalah mahasiswa yang akan mengambil Arsitektur Komputer, bukan audiens resmi program studi.
+
+**Objective dan initial state:** Membantu pembaca baru memahami tiga jenis pipeline hazard melalui satu contoh instruksi, tanpa mengklaim sebagai materi resmi dan tanpa menakut-nakuti. Initial state: draf awal terlalu abstrak, memakai istilah *stall* tanpa definisi, dan memuat kalimat yang menyalahkan pengalaman kelas.
+
+## Evidence
+
+### Public character, target, dan objective
+
+| Elemen | Isi |
+|---|---|
+| Public character | *Student contributor* yang membagikan catatan belajar, bukan juru bicara program studi |
+| Target | Mahasiswa yang akan atau sedang mengambil Arsitektur Komputer |
+| Objective | Pembaca dapat menyebut tiga jenis hazard dan memakai satu checklist untuk membaca diagram pipeline |
+| Batas | Bukan pengganti kuliah, modul lab, atau penilaian resmi |
+
+### TAIDA map
+
+| Tahap | Isi pesan |
+|---|---|
+| Attention | "Program yang benar secara logika bisa tetap lambat karena CPU menunggu instruksi lain." |
+| Interest | Tiga hazard: data, control, dan structural. |
+| Desire | Pembaca ingin bisa menemukan hazard pada diagram lima tahap. |
+| Action | Mencoba tiga pertanyaan checklist pada satu potongan kode MIPS. |
+
+### Public artifact
+
+::: {.evidence-block}
+**Panel 1 — Hook:**  
+"CPU modern tidak menunggu satu instruksi selesai sebelum memulai instruksi berikutnya. Karena itu, program yang benar secara logika bisa tetap terasa lambat."
+
+**Panel 2 — Tiga hazard:**  
+"**Data hazard:** instruksi berikutnya membutuhkan hasil yang belum ditulis. **Control hazard:** cabang membuat instruksi berikutnya belum pasti. **Structural hazard:** dua instruksi berebut unit perangkat keras yang sama. Contoh: `add $t0, $t1, $t2` lalu `sub $t3, $t0, $t4` membuat `sub` menunggu hasil `add`."
+
+**Panel 3 — Checklist dan sumber:**  
+"Sebelum menyalahkan compiler, cek: (1) dependensi register, (2) posisi branch, (3) unit yang dipakai bersamaan. Sumber: modul Arsitektur Komputer dan Patterson & Hennessy. Ini catatan belajar pribadi, bukan materi resmi. Koreksi dan pertanyaan diterima di komentar."
+
+**Sumber evidence:** modul praktikum Arsitektur Komputer, catatan kuliah, dan buku Patterson & Hennessy. Tidak ada data pribadi, nilai, atau tangkapan layar internal kelas.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+### Context-collapse dan reputation check
+
+| Risiko | Draf awal | Perbaikan |
+|---|---|---|
+| Menyalahkan pihak lain | "Banyak mahasiswa gagal karena materi disampaikan terlalu cepat" | Diganti menjadi "transisi dari kode high-level ke pipeline membutuhkan latihan" |
+| Klaim absolut | "Forwarding menghilangkan semua hazard" | Diganti menjadi "forwarding membantu data hazard, tetapi tidak menghilangkan control dan structural hazard" |
+| Authority | Tidak ada batas peran | Ditambahkan "catatan belajar pribadi, bukan materi resmi" |
+| Istilah teknis | *Stall* dipakai tanpa definisi | Ditambahkan definisi singkat: "stall adalah jeda pipeline" |
+| Privasi | Tidak ada data pribadi | Tetap tidak memuat nama, NIM, nilai, atau tangkapan layar kelas |
+
+### Response dan correction
+
+::: {.evidence-block}
+Ariya: "Panel 2 masih abstrak. Kamu menyebut data hazard, tapi pembaca baru belum melihat instruksi mana yang menunggu. Tambahkan satu timeline lima tahap dan satu contoh register."
+
+Agas: "Betul. Aku tambahkan contoh `add` lalu `sub` dan tabel lima tahap. Apakah penjelasannya cukup tanpa membuat panel terlalu penuh?"
+
+Ariya: "Cukup kalau tabelnya kecil. Jangan tambah paragraf baru."
+
+Jose: "Satu lagi: jangan pakai istilah stall tanpa definisi. Pembaca baru bisa bingung, lalu mengira ini materi resmi yang harus dihafal."
+
+Agas: "Aku tambahkan definisi satu baris dan disclaimer bahwa ini catatan belajar. Apakah batas authority-nya sudah jelas?"
+
+Jose: "Sudah. Jangan menjanjikan nilai atau menjelaskan soal ujian."
+
+*Koreksi publik:* Randy berkomentar bahwa "semua hazard bisa dihilangkan dengan forwarding". Saya membalas: "Forwarding membantu data hazard, tetapi control hazard dan structural hazard tetap perlu penanganan lain." Koreksi dicatat pada komentar yang disematkan.
+
+**Perubahan state:** Ariya bergerak dari "panel sudah cukup" menjadi memberi contoh konkret; Jose bergerak dari waspada terhadap klaim resmi menjadi menerima batas authority setelah disclaimer dan definisi ditambahkan.
+:::
+
+### Response dan metrik
+
+- 28 tampilan, 6 simpanan, dan 3 pertanyaan dalam 48 jam.
+- Pertanyaan terbanyak: perbedaan structural hazard dan control hazard.
+- Satu koreksi publik dicatat; tidak ada klaim bahwa materi sudah dipahami semua pembaca.
+- Metrik engagement tidak dianggap bukti learning. Bukti yang lebih kuat adalah Ariya dan Randy yang mengirim ulang checklist dengan kata sendiri.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya tampil sebagai *student contributor* dengan batas authority yang jelas. Ariya dibaca sebagai reviewer kejelasan; Jose sebagai reviewer reputasi dan batas institusional. |
+| Objective & state | Objective dibatasi pada tiga hazard dan satu checklist, bukan seluruh materi Arsitektur Komputer. State Ariya dan Jose berubah setelah contoh dan disclaimer ditambahkan. |
+| Repertoire & language | Menggunakan hook singkat, contoh instruksi, definisi istilah, disclaimer, dan sumber. Saya menghindari klaim absolut dan nada menggurui. |
+| Response & adaptation | Masukan Ariya mengubah struktur panel; masukan Jose mengubah bahasa dan batas authority; koreksi publik mengubah klaim tentang forwarding. |
+| Agreement/action | Artefak dipublikasikan dengan sumber, disclaimer, dan jalur koreksi. Ariya dan Randy mengirim ulang checklist; satu koreksi tercatat. |
+| Relationship outcome | Ariya merasa masukannya mengubah hasil, bukan hanya dikomentari. Jose menilai artefak tidak melampaui authority. Reputasi akademik tetap terjaga. |
+
+## Penggunaan AI
+
+Tidak menggunakan AI untuk menulis artifact, memilih contoh, atau membalas komentar. Pemeriksaan akhir dilakukan dengan membaca modul Arsitektur Komputer dan buku sumber.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+1. Ariya: "Contoh `add` lalu `sub` membuat panel kedua jauh lebih konkret."
+2. Jose: "Disclaimer dan definisi stall menyelamatkan artifact dari kesan materi resmi."
+
+**Adaptation/replay:** Saya mempertahankan kebiasaan meminta Ariya mengulang isi artifact dengan kata sendiri sebelum publikasi.
+
+**Next practice:** Menulis satu batas authority di setiap artifact publik, bukan hanya di caption.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Public character dan batas authority dinyatakan eksplisit |
+| Objective & State | 4 | TAIDA map dan batas outcome jelas; respons reviewer mengubah artifact |
+| Repertoire, Language & AI | 3 | Artifact, sumber, dan definisi tersedia; masih perlu menguji pemahaman pembaca baru |
+| Response & Adaptation | 4 | Masukan Ariya, Jose, dan koreksi publik ditindaklanjuti |
+| Agreement, Action & Relationship | 3 | Action dan koreksi tercatat; metrik engagement tidak dibesar-besarkan |
+
+**Total:** 18 / 20

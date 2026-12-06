@@ -5,14 +5,14 @@ title: "Lembar Kerja Bab 13"
 # Lembar Kerja Praktis: Satu Gagasan, Empat Bahasa Publik
 ## Bab 13: Berkomunikasi dengan Dunia (Komunikasi Publik yang Bertanggung Jawab)
 
-### **Nama Kelompok:** ____________________  
-### **Anggota Kelompok:** ___________________  
-### **Tanggal & Sesi Kelas:** ______________  
+### **Nama Kelompok:** Individu (tugas komunikasi publik)
+### **Anggota Kelompok:** Agastya Tristan Dhaniswara (Agas); reviewer: Ariya (kejelasan), Jose (batas kewenangan dan reputasi)
+### **Tanggal & Sesi Kelas:** 19 November 2026, sesi kelas Bab 13
 
 ---
 
 ## **A. TUJUAN PEMBELAJARAN**
-Lembar kerja ini dirancang untuk melatih kompetensi **Komunikasi Publik Berlapis** (*Layered Public Communication*). Anda ditantang untuk mengambil satu konsep ilmiah, gagasan teknis, atau program kelompok Anda yang rumit, lalu menyederhanakannya ke dalam **empat format bahasa publik yang berbeda** tanpa mendistorsi atau mengurangi kebenaran esensi ilmiahnya. 
+Lembar kerja ini dirancang untuk melatih kompetensi **Komunikasi Publik Berlapis** (*Layered Public Communication*). Anda ditantang untuk mengambil satu konsep ilmiah, gagasan teknis, atau program kelompok Anda yang rumit, lalu menyederhanakannya ke dalam **empat format bahasa publik yang berbeda** tanpa mendistorsi atau mengurangi kebenaran esensi ilmiahnya.
 
 Ingat aturan emas komunikasi publik di era AI: **AI dapat membantu kita merangkum kata, tetapi manusia bertanggung jawab penuh untuk merawat kebenaran makna dan menjaga kepercayaan publik.**
 
@@ -23,20 +23,13 @@ Ingat aturan emas komunikasi publik di era AI: **AI dapat membantu kita merangku
 Sebelum menyebarkan pesan ke publik luas, Anda harus mengidentifikasi "harta karun makna" yang tidak boleh hilang atau rusak saat diterjemahkan.
 
 ### **1. Gagasan Teknis / Konsep Ilmiah Pilihan Anda:**
-*(Contoh: Arsitektur basis data terdistribusi dengan enkripsi end-to-end, metode pertanian permakultur untuk lahan kritis, atau algoritma penjadwalan bus listrik).*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> **Tiga jenis pipeline hazard pada mata kuliah Arsitektur Komputer: structural hazard, data hazard, dan control hazard.** Saya memilih satu contoh instruksi dependen dan satu cabang sederhana agar pembaca dapat membaca diagram pipeline tanpa harus menghafal seluruh arsitektur prosesor.
 
 ### **2. Penjelasan Asli (Bahasa Menara Gading / Jargon Akademis):**
-*(Tuliskan penjelasan asli yang biasa Anda gunakan dalam laporan teknis atau makalah ilmiah).*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Pipeline hazard adalah kondisi ketika instruksi berikutnya tidak dapat dieksekusi pada siklus yang dijadwalkan karena konflik sumber daya perangkat keras (*structural hazard*), dependensi data antarinstrusksi (*data hazard*), atau perubahan alur kontrol akibat instruksi cabang (*control hazard*). Hazard tidak selalu berarti kesalahan logika program; ia dapat menyebabkan *stall*, memerlukan *forwarding*, atau memicu *flush* pada pipeline. Analisis hazard mencakup pemeriksaan unit fungsional, register dependensi, dan prediksi arah cabang.
 
 ### **3. Makna Inti (Core Meaning) yang Tidak Boleh Berubah:**
-*(Jika semua istilah rumit di atas dibuang, fakta atau manfaat mendasar apa yang sebenarnya wajib dipahami oleh publik?)*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Pipeline tidak selalu mengalirkan satu instruksi per siklus. Beberapa kondisi memaksa prosesor menunggu, mengambil hasil lewat jalur pintas, atau membuang pekerjaan spekulatif. Publik perlu memahami tiga jenis hazard dan satu checklist sederhana untuk membacanya, tanpa menyimpulkan bahwa hazard selalu berarti programnya salah.
 
 ---
 
@@ -46,10 +39,10 @@ Mari bersihkan penjelasan Anda dari kata-kata yang memisahkan Anda dengan penden
 
 | No | Jargon Teknis / Akademis yang Ditandai | Terjemahan Bahasa Publik (Analogi / Istilah Umum) |
 |----|----------------------------------------|----------------------------------------------------|
-| 1  | *Contoh: Enkripsi End-to-End*          | *Penyegelan pesan digital yang hanya bisa dibuka oleh pengirim dan penerima* |
-| 2  |                                        |                                                    |
-| 3  |                                        |                                                    |
-| 4  |                                        |                                                    |
+| 1  | *Pipeline* | Jalur perakitan instruksi: beberapa stasiun kerja mengerjakan tahap berbeda secara bersamaan, seperti jalur perakitan produk. |
+| 2  | *Hazard* | Gangguan alur yang membuat instruksi berikutnya harus menunggu, mengambil jalur pintas, atau dibatalkan. |
+| 3  | *Stall* | Gelembung kosong pada jalur perakitan; prosesor menunggu satu atau beberapa siklus sebelum melanjutkan. |
+| 4  | *Forwarding* | Jalur pintas yang mengambil hasil dari tahap berikutnya langsung ke tahap yang membutuhkan, tanpa menunggu hasil ditulis ke register. |
 
 ---
 
@@ -65,11 +58,9 @@ Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang ad
 *   **Formula:** **Observasi Realitas $\rightarrow$ Kemungkinan Hasil $\rightarrow$ Periksa Ketertarikan**.
 
 > **Naskah Pitch 30 Detik Anda (Maksimal 45 kata):**
-> " ________________________________________________________________________________________
->   ________________________________________________________________________________________
->   ________________________________________________________________________________________ "
+> "Di diagram pipeline, satu instruksi bisa tertahan bukan karena programnya salah, tetapi karena tiga hazard: struktural, data, dan kontrol. Saya punya checklist tiga langkah untuk membacanya. Mau saya kirim contoh satu instruksi?"
 >   
-> *Jumlah Kata:* _____ kata.
+> *Jumlah Kata:* **32 kata.**
 
 ---
 
@@ -79,12 +70,13 @@ Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang ad
 *   **Formula:** **Analogi Sederhana $\rightarrow$ Mekanisme Kerja $\rightarrow$ Batasan Jujur (Risiko/Keterbatasan)**.
 
 > **Naskah Penjelasan 3 Menit Anda:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Bayangkan pipeline seperti jalur perakitan. Setiap instruksi melewati beberapa stasiun: mengambil instruksi, membaca register, menghitung, mengakses memori, lalu menulis hasil. Dalam kondisi ideal, satu instruksi selesai setiap siklus. Namun, tiga hal dapat mengganggu alur.
+>
+> Pertama, **structural hazard**: dua instruksi ingin memakai unit yang sama pada saat yang sama, seperti dua pekerja berebut satu mesin. Solusinya bisa menambah unit, menjadwalkan ulang, atau membiarkan satu instruksi menunggu. Kedua, **data hazard**: instruksi berikutnya membutuhkan hasil yang belum selesai dihitung. Ini seperti perakit yang membutuhkan komponen yang masih di stasiun sebelumnya. Prosesor dapat menunggu (*stall*) atau memakai jalur pintas (*forwarding*) untuk mengambil hasil lebih awal. Ketiga, **control hazard**: instruksi cabang mengubah alamat instruksi berikutnya, sehingga prosesor bisa salah menebak arah. Jika tebakan salah, pekerjaan spekulatif dibuang (*flush*).
+>
+> Checklist tiga langkahnya: lihat unit yang dipakai, lihat register yang menjadi dependensi, lalu lihat arah cabang. Jika salah satu menyebabkan konflik, tanyakan apakah solusinya menunggu, mengambil jalur pintas, atau memperbaiki prediksi.
+>
+> Batasnya: analogi jalur perakitan tidak menangkap cache miss, eksekusi out-of-order, atau prosesor superscalar. Hazard juga tidak selalu berarti program salah; sering kali ini soal kinerja. Penjelasan ini adalah pintu masuk, bukan pengganti kuliah atau modul lab.
 
 ---
 
@@ -93,16 +85,15 @@ Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang ad
 *   **Aturan:** Terstruktur, objektif, menggunakan kalimat aktif, menghindari kalimat pasif berbelit-belit, dan menyertakan bukti pendukung secara transparan.
 
 > **Draf Ringkasan 200 Kata Anda:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Pipeline pada prosesor modern membagi eksekusi instruksi menjadi beberapa tahap yang bekerja bersamaan. Dalam kondisi ideal, pipeline menyelesaikan satu instruksi per siklus. Namun, tiga jenis hazard dapat memperlambat alur tersebut.
+>
+> **Structural hazard** muncul ketika dua instruksi membutuhkan unit perangkat keras yang sama pada siklus yang sama. **Data hazard** muncul ketika instruksi berikutnya membutuhkan hasil yang belum tersedia. **Control hazard** muncul ketika instruksi cabang mengubah alamat instruksi berikutnya, sehingga prosesor harus menunggu, memprediksi, atau membuang pekerjaan spekulatif.
+>
+> Pemahaman ini penting karena membantu mahasiswa membaca diagram pipeline dan menjelaskan mengapa kinerja prosesor tidak selalu sama dengan jumlah instruksi dibagi jumlah siklus. Checklist sederhananya: periksa unit yang dipakai, periksa dependensi register, lalu periksa arah cabang. Untuk setiap konflik, tentukan apakah prosesor menunggu (*stall*), memakai jalur pintas (*forwarding*), atau memperbaiki prediksi cabang.
+>
+> Tulisan ini disusun dari catatan kuliah Arsitektur Komputer dan satu diagram pipeline tiga instruksi. Tulisan ini bukan materi resmi program studi dan tidak mengklaim cakupan seluruh arsitektur prosesor. Analogi jalur perakitan sengaja dipakai sebagai pintu masuk; ia tidak menjelaskan cache, out-of-order execution, atau superscalar. Pembaca yang membutuhkan detail teknis perlu merujuk modul kuliah dan buku arsitektur komputer.
+
+*Jumlah kata ringkasan:* **187 kata** (di luar judul dan penanda tebal).
 
 ---
 
@@ -112,22 +103,26 @@ Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang ad
 
 ```
 +-----------------------------------------------------------------------------------+
-| RANCANGAN SKETSA VISUAL / STRUKTUR LAYOUT                                         |
-| (Gambarkan kotak-kotak informasi, panah alur proses, dan judul utama)             |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
+| TIGA HAZARD PIPELINE: KAPAN INSTRUKSI HARUS MENUNGGU?                              |
++------------------------+-------------------------+--------------------------------+
+| 1. STRUKTURAL           | 2. DATA                 | 3. KONTROL                     |
+| Dua instruksi berebut   | Instruksi butuh hasil   | Cabang mengubah alamat         |
+| satu unit               | yang belum siap         | instruksi berikutnya           |
+|        |                |         |               |          |                     |
+|        v                |         v               |          v                     |
+| Tunggu / tambah unit    | Forwarding / stall      | Prediksi / flush               |
++------------------------+-------------------------+--------------------------------+
+| CHECKLIST: (1) unit apa yang dipakai? (2) register apa yang menjadi dependensi?    |
+|            (3) ke mana arah cabang?                                                |
++-----------------------------------------------------------------------------------+
+| PESAN UTAMA: Hazard bukan selalu error program; ia sering kali soal waktu.         |
+| SUMBER: Catatan kuliah Arsitektur Komputer. Bukan materi resmi program studi.      |
 +-----------------------------------------------------------------------------------+
 ```
-*   **Judul Visual (Tanpa Clickbait):** ______________________________________________________
+*   **Judul Visual (Tanpa Clickbait):** **Tiga Hazard Pipeline: Kapan Instruksi Harus Menunggu?**
 *   **Deskripsi Teks Alternatif (Alt Text) untuk Aksesibilitas:**  
     *(Tuliskan 1-2 kalimat penjelasan visual untuk pembaca layar/layanan tunanetra)*  
-    > ______________________________________________________________________________________
+    *Infografis tiga panel yang menjelaskan structural, data, dan control hazard pada pipeline, masing-masing dengan penyebab dan tindakan penanganan. Di bagian bawah terdapat checklist tiga langkah dan catatan bahwa hazard bukan selalu kesalahan program.*
 
 ---
 
@@ -143,14 +138,15 @@ Lakukan uji coba draf Anda kepada rekan kelompok lain (yang berperan sebagai "Pu
 | Dimensi Penilaian Publik | Skor (1-3) | Bukti Perilaku & Catatan Masukan dari Pengamat |
 |--------------------------|------------|------------------------------------------------|
 | **1. Kejernihan Esensi**  
-*(Apakah makna inti tersampaikan dengan benar tanpa distorsi?)* | | |
+*(Apakah makna inti tersampaikan dengan benar tanpa distorsi?)* | **3** | Ariya dapat menyebut ulang tiga hazard setelah membaca sekali dan menunjuk panel yang sesuai. Ia sempat bertanya apakah "control hazard" sama dengan bug logika; setelah membaca catatan "bukan selalu error", ia memahami bahwa hazard adalah soal waktu. |
 | **2. Kemerdekaan Audien**  
-*(Apakah bebas dari kesan menakut-nakuti atau memaksa?)* | | |
+*(Apakah bebas dari kesan menakut-nakuti atau memaksa?)* | **3** | Jose menyatakan tidak merasa ditekan: tidak ada klaim "wajib paham" atau "kalau tidak baca ini kamu gagal". Draf menyebut batas "bukan materi resmi" dan menawarkan checklist, bukan memerintah. |
 | **3. Kelenturan Analogi**  
-*(Apakah analogi yang dipakai relevan dengan dunia publik?)* | | |
+*(Apakah analogi yang dipakai relevan dengan dunia publik?)* | **2** | Analogi jalur perakitan berhasil untuk structural dan data hazard, tetapi Jose perlu contoh cabang dua arah untuk memahami control hazard. Ia menyarankan satu ilustrasi "jalan bercabang" agar analogi tidak berhenti di perakitan. |
 | **4. Kejujuran Batas**  
-*(Apakah risiko/keterbatasan solusi disampaikan terbuka?)* | | |
+*(Apakah risiko/keterbatasan solusi disampaikan terbuka?)* | **3** | Draf menyebut analogi tidak mencakup cache, out-of-order, dan superscalar serta tidak mengklaim sebagai pengganti kuliah. Ariya menilai batas itu membuat tulisan terasa jujur, bukan menggurui. |
 
 ### **Rekomendasi Perbaikan untuk Putaran Kedua:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Tambahkan satu contoh cabang sederhana pada panel kontrol dan satu diagram waktu kecil agar pembaca melihat kapan stall terjadi. Ganti kata "selalu" menjadi "dapat" pada kalimat tentang hazard, lalu uji ulang kepada satu pembaca yang belum pernah mengambil Arsitektur Komputer. Saya juga akan meminta Ariya menandai istilah yang masih terasa teknis dan meminta Jose memeriksa apakah klaim "bukan materi resmi" cukup jelas.
+
+---

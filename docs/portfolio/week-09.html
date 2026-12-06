@@ -260,6 +260,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Capstone Performance Portfolio</span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
@@ -273,14 +279,17 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
   <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
+  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a>
+  <ul class="collapse">
+  <li><a href="#current-dan-desired-state" id="toc-current-dan-desired-state" class="nav-link" data-scroll-target="#current-dan-desired-state">Current dan desired state</a></li>
+  <li><a href="#featurebenefitvalueoutcome-chain" id="toc-featurebenefitvalueoutcome-chain" class="nav-link" data-scroll-target="#featurebenefitvalueoutcome-chain">Feature–benefit–value–outcome chain</a></li>
+  <li><a href="#percakapan-desired-state" id="toc-percakapan-desired-state" class="nav-link" data-scroll-target="#percakapan-desired-state">Percakapan desired state</a></li>
+  <li><a href="#risk-evidence-threshold-dan-adaptasi" id="toc-risk-evidence-threshold-dan-adaptasi" class="nav-link" data-scroll-target="#risk-evidence-threshold-dan-adaptasi">Risk, evidence threshold, dan adaptasi</a></li>
+  </ul></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
   <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
   <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
-  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
-  <ul class="collapse">
-  <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
-  </ul></li>
+  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a></li>
   </ul>
 </nav>
     </div>
@@ -326,35 +335,119 @@ ul.task-list li input[type="checkbox"] {
 <li>Feature–benefit–value–outcome chain.</li>
 <li>Risk, evidence threshold, response, dan adaptation.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled" title="Lihat contoh pengisian">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-09.html">Buka contoh fiktif Minggu 9</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
 </section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<p><strong>Tanggal dan setting:</strong> 22 Oktober 2026, 16.00–17.00, ruang kontrol Lab Komputer setelah sesi Praktikum Pemodelan Basis Data.</p>
+<p><strong>Persons dan relationship:</strong> Agas (praktikan Basdat), Naufal (asisten lab Basdat), dan Randy (rekan kelompok uji coba). Hubungan kolaboratif dengan pembagian otoritas yang jelas: Naufal memegang konfigurasi server, Randy memegang data praktikum kelompoknya.</p>
+<p><strong>Objective dan initial state:</strong> Menyepakati desired state yang dimiliki Naufal dan Randy untuk adopsi <code>pg-session-guard</code>, bukan hanya mengejar penurunan angka deadlock. Initial state: Naufal menilai pilot berhasil secara teknis, tetapi masih menganggap pembersihan schema sebagai beban tambahan; Randy hanya ingin datanya tidak tertimpa.</p>
 </section>
 <section id="evidence" class="level2">
 <h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
+<section id="current-dan-desired-state" class="level3">
+<h3 class="anchored" data-anchor-id="current-dan-desired-state">Current dan desired state</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Person</th>
+<th>Current state</th>
+<th>Desired state</th>
+<th>Value</th>
+<th>Acceptable risk</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Naufal (asisten lab)</td>
+<td>Deadlock turun dari 14 menjadi 2 <em>lock contention</em>, tetapi 3 schema yatim masih dibersihkan manual</td>
+<td>Tidak ada schema yatim dan tidak ada tiket reset tambahan; asisten hanya menangani exception</td>
+<td>Waktu asisten untuk pengecekan dan kepercayaan pada otomatisasi</td>
+<td>Pilot dua sesi; auto-drop hanya untuk schema idle lebih dari 10 menit; pilot dihentikan jika data yang belum di-submit hilang</td>
+</tr>
+<tr class="even">
+<td>Randy (rekan praktikan)</td>
+<td>Data tabel kelompoknya tertimpa pada sesi 3 dan harus mengulang submit</td>
+<td>Submit selesai sekali jalan dan nilai praktikum tidak hilang</td>
+<td>Kepastian hasil praktikum</td>
+<td>Satu reset manual masih dapat diterima asalkan data tidak hilang</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="featurebenefitvalueoutcome-chain" class="level3">
+<h3 class="anchored" data-anchor-id="featurebenefitvalueoutcome-chain">Feature–benefit–value–outcome chain</h3>
+<p><code>auto-create schema per NIM</code> → <code>sesi praktikan terisolasi</code> → <code>tidak ada lock wait antarkelompok</code> → <code>submit tidak tertimpa</code> → <code>nilai praktikum valid dan keluhan ke asisten berkurang</code>.</p>
+<p>Setiap panah adalah hipotesis yang perlu diuji, bukan hasil yang sudah terbukti. Data pilot baru menunjukkan penurunan <em>lock contention</em>; belum ada bukti bahwa nilai praktikum otomatis membaik.</p>
+</section>
+<section id="percakapan-desired-state" class="level3">
+<h3 class="anchored" data-anchor-id="percakapan-desired-state">Percakapan desired state</h3>
 <div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
+<p>Agas: “Fal, kalau pilot ini dianggap berhasil, keadaan seperti apa yang sebenarnya ingin Anda lihat?”</p>
+<p>Naufal: “Bukan sekadar deadlock hilang. Saya ingin tidak ada schema yatim yang harus saya bersihkan, dan tidak ada tiket reset tambahan. Kalau deadlock turun tetapi pembersihan schema masih manual, bagi saya itu belum berhasil.”</p>
+<p>Agas: “Berarti ukuran keberhasilan Anda adalah beban pemeliharaan, bukan hanya angka error ya. Saya catat.”</p>
+<p>Randy: “Kalau dari saya, berhasil itu kalau data kelompok saya tidak tertimpa dan kami tidak mengulang submit. Kemarin kami kehilangan waktu satu jam hanya untuk memasukkan ulang data.”</p>
+<p>Agas: “Dua desired state ini berbeda. Naufal mengukur beban pemeliharaan, Randy mengukur keutuhan data. Kita uji keduanya, bukan menggabungkannya menjadi satu klaim.”</p>
+<p><em>Kontribusi saya:</em> Memisahkan dua desired state yang berbeda dan tidak menyamakan penurunan error dengan keberhasilan bagi kedua person.</p>
 </div>
+</section>
+<section id="risk-evidence-threshold-dan-adaptasi" class="level3">
+<h3 class="anchored" data-anchor-id="risk-evidence-threshold-dan-adaptasi">Risk, evidence threshold, dan adaptasi</h3>
+<p>Naufal mengangkat risiko yang belum terlihat di demo: “Kalau koneksi putus saat mahasiswa masih menulis query, siapa yang menjamin schema-nya tidak dihapus sebelum datanya di-submit?”</p>
+<p>Saya mengubah mekanisme solusi, bukan hanya menjelaskannya ulang:</p>
+<ul>
+<li><strong>Auto-drop dibatasi:</strong> hanya schema yang idle lebih dari 10 menit dan tidak memiliki transaksi aktif.</li>
+<li><strong>Log pemilik schema:</strong> setiap schema mencatat NIM, waktu dibuat, dan waktu terakhir aktif sehingga Naufal dapat menelusuri exception.</li>
+<li><strong>Kontrol manual tetap ada:</strong> Naufal dapat menonaktifkan auto-drop selama sesi ujian atau asistensi.</li>
+<li><strong>Stop rule:</strong> pilot dihentikan jika ada satu kejadian data yang belum di-submit hilang, bukan hanya jika deadlock muncul kembali.</li>
+</ul>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Evidence threshold</th>
+<th>Cara diukur</th>
+<th>Review</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tidak ada data kelompok yang tertimpa</td>
+<td>Log submit dan laporan Randy</td>
+<td>Setiap akhir sesi</td>
+</tr>
+<tr class="even">
+<td>Maksimal satu reset manual per sesi</td>
+<td>Catatan Naufal</td>
+<td>Setelah dua sesi</td>
+</tr>
+<tr class="odd">
+<td>Tidak ada schema yatim lebih dari 24 jam</td>
+<td>Query daftar schema</td>
+<td>29 Oktober 2026</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Perubahan state:</strong> Naufal bergerak dari “pilot sudah cukup” menjadi bersedia menguji dengan stop rule dan batas auto-drop yang ia kontrol. Randy bergerak dari pasrah menerima risiko menjadi ikut menetapkan kriteria data yang tidak boleh hilang.</p>
+</section>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Elemen</th>
@@ -364,51 +457,49 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Naufal dibaca sebagai operator yang menilai keberhasilan dari beban kerja, bukan hanya angka teknis. Randy dibaca sebagai pengguna yang menilai keberhasilan dari keutuhan hasil praktikum. Saya berperan sebagai fasilitator yang menjaga kedua kepentingan tetap terlihat.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Objective awal saya “menunjukkan pilot berhasil” berubah menjadi “mendefinisikan keberhasilan menurut Naufal dan Randy”. State Naufal dan Randy berubah dari penerima solusi menjadi pemilik kriteria.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Menggunakan pertanyaan kontrafaktual (“kalau deadlock turun tetapi pembersihan masih manual, apakah itu berhasil?”), parafrasa, dan bahasa hipotesis. Saya tidak memakai klaim “pasti aman” karena data pilot belum cukup.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Risiko auto-drop direspons dengan membatasi cakupan, menambah log, dan menyerahkan kontrol manual kepada Naufal. Adaptasi ini mengubah mekanisme, bukan hanya kalimat persuasif.</td>
 </tr>
 <tr class="odd">
 <td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Kesepakatan konkret: pilot dua sesi, auto-drop hanya untuk schema idle, log pemilik schema, stop rule kehilangan data, dan review 29 Oktober 2026.</td>
 </tr>
 <tr class="even">
 <td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Naufal merasa otoritas dan beban kerjanya dihitung; Randy merasa kebutuhan datanya tidak ditenggelamkan oleh metrik teknis. Kepercayaan pada proses pilot meningkat.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
-<ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
-</ul>
+<p>Tidak menggunakan AI dalam percakapan maupun penyusunan desired state. Pengecekan terakhir terhadap rantai manfaat dilakukan dengan membaca ulang log pilot dan catatan Naufal.</p>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<p><strong>Feedback yang diterima:</strong> 1. Naufal (asisten lab): “Pertanyaanmu soal schema yatim itu yang membuat saya sadar desired state saya bukan cuma deadlock hilang.” 2. Randy (rekan praktikan): “Saya merasa kebutuhan kelompok saya ikut dicatat, bukan cuma dianggap keluhan.”</p>
+<p><strong>Adaptation/replay:</strong> Saya mempertahankan kebiasaan bertanya “kalau fitur ini berhasil, apa yang masih membuatmu repot?” sebelum menawarkan solusi tambahan.</p>
+<p><strong>Next practice:</strong> Menetapkan satu metrik yang dimiliki target, bukan hanya metrik teknis yang mudah saya ukur.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
@@ -419,39 +510,32 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Dua person dengan nilai keberhasilan berbeda dipetakan tanpa disamakan</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Current dan desired state dinyatakan oleh Naufal dan Randy sendiri</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Pertanyaan kontrafaktual dan parafrasa dipakai, tetapi rantai manfaat masih perlu diuji lebih ketat</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Risiko auto-drop mengubah mekanisme dan menambahkan stop rule</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Kesepakatan dan review jelas; bukti action baru akan tersedia setelah dua sesi</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
-<section id="assessment-dosen" class="level3 assessor-only">
-<h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
-<p><strong>Skor:</strong> — / 20<br>
-<strong>Evidence yang mendukung:</strong> —<br>
-<strong>Prioritas perbaikan:</strong> —<br>
-<strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
-</section>
+<p><strong>Total:</strong> 18 / 20</p>
 
 
 </section>

@@ -197,7 +197,7 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#alur-pelacakan-janji" id="toc-alur-pelacakan-janji" class="nav-link" data-scroll-target="#alur-pelacakan-janji">Alur Pelacakan Janji</a></li>
   </ul></li>
-  <li><a href="#bagian-4-evaluasi-jalur-ganda-dual-track-evaluation" id="toc-bagian-4-evaluasi-jalur-ganda-dual-track-evaluation" class="nav-link" data-scroll-target="#bagian-4-evaluasi-jalur-ganda-dual-track-evaluation">Bagian 4: Evaluasi Jalur Ganda (Dual-Track Evaluation)</a>
+  <li><a href="#bagian-4-evaluasi-jalur-ganda-dual-track-evaluation" id="toc-bagian-4-evaluasi-jalur-ganda-dual-track-evaluation" class="nav-link" data-scroll-target="#bagian-4-evaluasi-jalur-ganda-dual-track-evaluation">Bagian 4: Evaluasi Jalur Ganda (<em>Dual-Track Evaluation</em>)</a>
   <ul class="collapse">
   <li><a href="#jalur-tugas-task-outcome" id="toc-jalur-tugas-task-outcome" class="nav-link" data-scroll-target="#jalur-tugas-task-outcome">1. Jalur Tugas (<em>Task Outcome</em>)</a></li>
   <li><a href="#jalur-relasi-relationship-outcome" id="toc-jalur-relasi-relationship-outcome" class="nav-link" data-scroll-target="#jalur-relasi-relationship-outcome">2. Jalur Relasi (<em>Relationship Outcome</em>)</a></li>
@@ -236,13 +236,13 @@ window.Quarto = {
 <section id="identitas-proyek-pihak-yang-terlibat" class="level2">
 <h2 class="anchored" data-anchor-id="identitas-proyek-pihak-yang-terlibat">1. Identitas Proyek &amp; Pihak yang Terlibat</h2>
 <ul>
-<li><strong>Nama Proyek/Gagasan:</strong> __________________________________________________</li>
-<li><strong>Tanggal Diskusi:</strong> ________________________</li>
+<li><strong>Nama Proyek/Gagasan:</strong> Pilot integrasi topologi tiga router dan tabel VLSM untuk tugas Jaringan Komputer</li>
+<li><strong>Tanggal Diskusi:</strong> 29 Oktober 2026, 15.00–15.40, Lab Jaringan Komputer</li>
 <li><strong>Pihak-Pihak yang Menyusun Kesepakatan:</strong>
 <ol type="1">
-<li><strong>Pihak A (Nama &amp; Peran):</strong> ____________________________________________</li>
-<li><strong>Pihak B (Nama &amp; Peran):</strong> ____________________________________________</li>
-<li><strong>Pihak Lain/Pengamat (Jika ada):</strong> _______________________________________</li>
+<li><strong>Pihak A (Nama &amp; Peran):</strong> Owen, rekan kelompok Jaringan Komputer, pemilik tabel VLSM dan instalasi Packet Tracer</li>
+<li><strong>Pihak B (Nama &amp; Peran):</strong> Agas, rekan kelompok Jaringan Komputer, pemilik topologi dan integrator</li>
+<li><strong>Pihak Lain/Pengamat (Jika ada):</strong> Naufal, asisten Lab Jaringan Komputer, pemegang otoritas penggunaan lab dan review kesiapan perangkat</li>
 </ol></li>
 </ul>
 <hr>
@@ -281,19 +281,24 @@ window.Quarto = {
 <td style="text-align: left;"><em>Menjaga keamanan data transaksi serta reputasi tim agar tidak meluncurkan sistem yang rentan error.</em></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Pihak A</strong></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>Pihak A: Owen</strong></td>
+<td style="text-align: left;"><em>“Kamu kerjakan topologinya, aku bantu tulis laporan saja.”</em></td>
+<td style="text-align: left;">Menyelesaikan tugas tanpa terlihat tidak kompeten; ia belum memasang Packet Tracer dan tabel VLSM-nya masih kosong. Ia butuh rasa aman dan langkah belajar yang tidak mempermalukan.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Pihak B</strong></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>Pihak B: Agas</strong></td>
+<td style="text-align: left;"><em>“Kamu harus mengisi tabel VLSM sendiri; aku pegang topologi.”</em></td>
+<td style="text-align: left;">Tugas selesai dengan bukti belajar Owen, bukan hanya hasil jadi. Saya juga perlu menjaga waktu integrasi agar tidak mengambil alih seluruh pekerjaan.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Pihak C: Naufal</strong></td>
+<td style="text-align: left;"><em>“Lab hanya bisa dipakai sampai pukul 17.00; kirim file sebelum pukul 14.00.”</em></td>
+<td style="text-align: left;">Lab siap dipakai, review bisa dilakukan, tidak ada overtime, dan penilaian kesiapan alat dapat dipertanggungjawabkan.</td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li><strong>Poin Temu Kepentingan Utama:</strong> <em>(Tuliskan 1-2 kalimat area kepentingan yang saling mendukung sebagai dasar kolaborasi)</em> __________________________________________________________________________________________ __________________________________________________________________________________________</li>
+<li><strong>Poin Temu Kepentingan Utama:</strong> Kami semua ingin topologi yang benar-benar berjalan dan dapat dinilai, bukan hanya laporan yang terlihat selesai. Owen membutuhkan pengalaman mengisi VLSM, Agas membutuhkan integrator yang tidak mengerjakan semuanya sendiri, dan Naufal membutuhkan file awal serta batas waktu lab yang jelas. Titik temunya: <strong>Owen mengisi VLSM, Agas menyiapkan topologi, Naufal me-review pada slot lab yang terbatas, lalu kami menguji bersama dengan stop rule.</strong></li>
 </ul>
 <hr>
 </section>
@@ -329,39 +334,57 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td style="text-align: left;"><strong>Ex</strong></td>
-<td style="text-align: left;"><em>Budi (Developer Database)</em></td>
+<td style="text-align: left;"><em>Developer Database</em></td>
 <td style="text-align: left;"><em>Melakukan migrasi data menu kantin dari file Excel ke basis data server utama.</em></td>
 <td style="text-align: left;"><em>Rabu, 16 Sept 2026, Pukul 15:00 WIB.</em></td>
-<td style="text-align: left;"><em>Daftar menu final dalam format .xlsx dari Ibu Siti (Pemilik Kantin).</em></td>
+<td style="text-align: left;"><em>Daftar menu final dalam format .xlsx dari Pemilik Kantin.</em></td>
 <td style="text-align: left;"><em>Data menu sukses terbaca di halaman preview aplikasi tanpa karakter aneh/error.</em></td>
 <td style="text-align: left;"><em>Mengirim tangkapan layar (screenshot) sukses ke grup WhatsApp Tim Teknis.</em></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>1</strong></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">Owen (pemilik tabel VLSM)</td>
+<td style="text-align: left;">Memasang Packet Tracer dan mengisi tiga soal VLSM: /28, /29, dan /30, termasuk jumlah host, network, broadcast, dan gateway.</td>
+<td style="text-align: left;">Kamis, 29 Oktober 2026, pukul 21.00.</td>
+<td style="text-align: left;">Laptop pribadi, installer Packet Tracer, modul VLSM, dan tabel kerja dari Agas.</td>
+<td style="text-align: left;">Tiga tabel VLSM terisi; jumlah host dan gateway cocok dengan kunci modul; tangkapan layar tabel dikirim ke grup.</td>
+<td style="text-align: left;">Mengirim tangkapan layar tabel ke grup kelompok dan Naufal pada Jumat, 30 Oktober 2026, pukul 13.40.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>2</strong></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">Agas (integrator)</td>
+<td style="text-align: left;">Menyelesaikan file topologi tiga router dan dua switch, memberi label VLAN serta trunk, lalu mengirim file ke Naufal.</td>
+<td style="text-align: left;">Jumat, 30 Oktober 2026, pukul 14.00.</td>
+<td style="text-align: left;">File <code>.pkt</code>, daftar alamat dari tabel VLSM Owen, dan catatan modul Jarkom.</td>
+<td style="text-align: left;">File dapat dibuka; tiga router dan dua switch terpasang; label VLAN/trunk lengkap; tidak ada alamat yang bentrok.</td>
+<td style="text-align: left;">Mengunggah file ke grup dan mengirim pesan konfirmasi ke Naufal pada pukul 14.00.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>3</strong></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">Naufal (asisten lab)</td>
+<td style="text-align: left;">Memeriksa file topologi dan kesiapan lab sebelum sesi, lalu mendampingi review topologi selama 30 menit.</td>
+<td style="text-align: left;">Jumat, 30 Oktober 2026, pukul 14.00–14.30 untuk review file; lab dibuka pukul 15.00.</td>
+<td style="text-align: left;">File topologi dari Agas, tabel VLSM Owen, dan jadwal lab.</td>
+<td style="text-align: left;">Catatan review tertulis berisi minimal dua temuan teknis; lab siap dipakai pada pukul 15.00.</td>
+<td style="text-align: left;">Menyampaikan temuan secara lisan saat lab dan menuliskannya di catatan review yang dikirim ke grup.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>4</strong></td>
+<td style="text-align: left;">Agas (integrator)</td>
+<td style="text-align: left;">Menjalankan uji integrasi topologi bersama Owen di lab, mencatat hasil ping, dan menerapkan stop rule bila diperlukan.</td>
+<td style="text-align: left;">Jumat, 30 Oktober 2026, pukul 15.00–16.30.</td>
+<td style="text-align: left;">Lab Jarkom, file topologi final, tabel VLSM Owen, dan catatan Naufal.</td>
+<td style="text-align: left;">Ping antardevice berhasil dan tangkapan layar disimpan; bila ping belum berhasil pukul 16.15, topologi disederhanakan menjadi dua router dan keputusan dicatat.</td>
+<td style="text-align: left;">Mengirim tangkapan layar ping dan catatan kendala ke grup pada pukul 16.30.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>5</strong></td>
+<td style="text-align: left;">Agas (integrator)</td>
+<td style="text-align: left;">Menyusun laporan final yang memuat tabel VLSM, topologi, bukti ping, temuan Naufal, dan pembagian tugas.</td>
+<td style="text-align: left;">Minggu, 1 November 2026, pukul 19.00.</td>
+<td style="text-align: left;">Semua bukti dari butir 1–4 dan format laporan mata kuliah.</td>
+<td style="text-align: left;">Laporan final terkirim dan memuat bagian kontribusi Owen, Agas, dan Naufal; tidak ada klaim yang tidak didukung bukti.</td>
+<td style="text-align: left;">Mengirim laporan ke grup dan portal pengumpulan pada pukul 19.00, lalu mencatat status pengumpulan.</td>
 </tr>
 </tbody>
 </table>
@@ -379,42 +402,42 @@ window.Quarto = {
           ▼                                  ▼
   [ Fase 4: PENERIMAAN ] ◄──────── [ Fase 3: BUKTI &amp; PEMERIKSAAN ]</code></pre>
 <ol type="1">
-<li><strong>Butir Tindakan No: ____</strong>
+<li><strong>Butir Tindakan No: 1 (Owen — tabel VLSM)</strong>
 <ul>
-<li><strong>Fase 1: Janji Terbentuk (Hari/Tanggal):</strong> ________________________</li>
+<li><strong>Fase 1: Janji Terbentuk (Hari/Tanggal):</strong> Kamis, 29 Oktober 2026, pukul 15.40, di Lab Jaringan Komputer.</li>
 <li><strong>Fase 2: Checkpoint/Pemeriksaan Awal:</strong>
 <ul>
-<li><em>Kapan Checkpoint dilakukan? (Minimal 2 hari sebelum tenggat):</em> ________________________</li>
-<li><em>Apa kemajuan/kendala yang ditemukan saat checkpoint?</em> ______________________________________________________________________________________</li>
+<li><em>Kapan Checkpoint dilakukan? (Minimal 2 hari sebelum tenggat):</em> Kamis, 29 Oktober 2026, pukul 20.00. Checkpoint ini hanya H-1 karena tenggat lab sudah ditetapkan Jumat; risikonya saya akui dan saya pantau lewat pesan singkat.</li>
+<li><em>Apa kemajuan/kendala yang ditemukan saat checkpoint?</em> Owen sudah memasang Packet Tracer dan mengisi dua dari tiga soal. Soal /29 masih kelebihan host karena ia memakai mask /28. Saya tidak mengambil alih tabel; saya meminta ia menghitung ulang jumlah host dan mengirim hasilnya. Ia memperbaiki sendiri pada pukul 21.15.</li>
 </ul></li>
 <li><strong>Fase 3: Bukti &amp; Pemeriksaan Mandiri:</strong>
 <ul>
-<li><em>Bukti nyata apa yang diserahkan sebagai hasil kerja?</em> ________________________</li>
-<li><em>Apakah hasil tersebut sudah memenuhi “Definisi Selesai” di Bagian 2?</em> <code>[ ] Ya</code> <code>[ ] Belum</code></li>
+<li><em>Bukti nyata apa yang diserahkan sebagai hasil kerja?</em> Tangkapan layar tiga tabel VLSM dan file <code>.pkt</code> yang dikirim ke grup pada 30 Oktober pukul 13.40.</li>
+<li><em>Apakah hasil tersebut sudah memenuhi “Definisi Selesai” di Bagian 2?</em> <code>[x] Ya</code> <code>[ ] Belum</code></li>
 </ul></li>
 <li><strong>Fase 4: Penerimaan Resmi:</strong>
 <ul>
-<li><em>Siapa penerima manfaat yang memeriksa dan menyatakan puas?</em> ________________________</li>
-<li><em>Catatan penerimaan:</em> ______________________________________________________________________________________</li>
+<li><em>Siapa penerima manfaat yang memeriksa dan menyatakan puas?</em> Naufal, asisten lab Jaringan Komputer.</li>
+<li><em>Catatan penerimaan:</em> Naufal mencatat bahwa tabel Owen sudah benar setelah koreksi /29; ia meminta agar gateway pada VLAN 20 dicocokkan ulang saat lab. Owen memperbaikinya sebelum ping.</li>
 </ul></li>
 </ul></li>
-<li><strong>Butir Tindakan No: ____</strong>
+<li><strong>Butir Tindakan No: 2 (Agas — file topologi)</strong>
 <ul>
-<li><strong>Fase 1: Janji Terbentuk (Hari/Tanggal):</strong> ________________________</li>
+<li><strong>Fase 1: Janji Terbentuk (Hari/Tanggal):</strong> Kamis, 29 Oktober 2026, pukul 15.40, di Lab Jaringan Komputer.</li>
 <li><strong>Fase 2: Checkpoint/Pemeriksaan Awal:</strong>
 <ul>
-<li><em>Kapan Checkpoint dilakukan?</em> ________________________</li>
-<li><em>Apa kemajuan/kendala yang ditemukan saat checkpoint?</em> ______________________________________________________________________________________</li>
+<li><em>Kapan Checkpoint dilakukan?</em> Kamis, 29 Oktober 2026, pukul 22.00 (H-1; sama seperti butir 1, karena file harus dikirim Jumat pukul 14.00).</li>
+<li><em>Apa kemajuan/kendala yang ditemukan saat checkpoint?</em> Tiga router dan dua switch sudah terpasang, tetapi label trunk belum lengkap dan gateway VLAN 20 masih kosong. Saya melengkapi label pada Jumat pagi, lalu mengirim file pukul 09.30 agar Naufal punya waktu review.</li>
 </ul></li>
 <li><strong>Fase 3: Bukti &amp; Pemeriksaan Mandiri:</strong>
 <ul>
-<li><em>Bukti nyata apa yang diserahkan sebagai hasil kerja?</em> ________________________</li>
-<li><em>Apakah hasil tersebut sudah memenuhi “Definisi Selesai” di Bagian 2?</em> <code>[ ] Ya</code> <code>[ ] Belum</code></li>
+<li><em>Bukti nyata apa yang diserahkan sebagai hasil kerja?</em> File <code>.pkt</code> final dan tangkapan layar daftar VLAN/trunk yang dikirim ke grup pada 30 Oktober pukul 09.30.</li>
+<li><em>Apakah hasil tersebut sudah memenuhi “Definisi Selesai” di Bagian 2?</em> <code>[x] Ya</code> <code>[ ] Belum</code></li>
 </ul></li>
 <li><strong>Fase 4: Penerimaan Resmi:</strong>
 <ul>
-<li><em>Siapa penerima manfaat yang memeriksa dan menyatakan puas?</em> ________________________</li>
-<li><em>Catatan penerimaan:</em> ______________________________________________________________________________________</li>
+<li><em>Siapa penerima manfaat yang memeriksa dan menyatakan puas?</em> Naufal, asisten lab Jaringan Komputer.</li>
+<li><em>Catatan penerimaan:</em> Naufal menemukan gateway VLAN 20 masih salah saat review; saya memperbaikinya di lab dan ping berhasil pada pukul 16.08. Temuan itu saya tulis di laporan, bukan saya hapus.</li>
 </ul></li>
 </ul></li>
 </ol>
@@ -422,18 +445,18 @@ window.Quarto = {
 </section>
 </section>
 <section id="bagian-4-evaluasi-jalur-ganda-dual-track-evaluation" class="level2">
-<h2 class="anchored" data-anchor-id="bagian-4-evaluasi-jalur-ganda-dual-track-evaluation">Bagian 4: Evaluasi Jalur Ganda (Dual-Track Evaluation)</h2>
+<h2 class="anchored" data-anchor-id="bagian-4-evaluasi-jalur-ganda-dual-track-evaluation">Bagian 4: Evaluasi Jalur Ganda (<em>Dual-Track Evaluation</em>)</h2>
 <p>Dalam komunikasi yang bertanggung jawab, keberhasilan tindakan tidak hanya dinilai dari tercapainya target pekerjaan, tetapi juga dari bagaimana relasi antar-pribadi dirawat di sepanjang proses kerja sama tersebut.</p>
 <section id="jalur-tugas-task-outcome" class="level3">
 <h3 class="anchored" data-anchor-id="jalur-tugas-task-outcome">1. Jalur Tugas (<em>Task Outcome</em>)</h3>
 <ul>
-<li>Apakah semua target tindakan yang tertulis dalam dokumen kesepakatan ini berhasil diselesaikan sesuai tenggat waktu dan kriteria selesai? Jelaskan kendala nyata lapangan yang sempat dihadapi! __________________________________________________________________________________________ __________________________________________________________________________________________ __________________________________________________________________________________________</li>
+<li>Apakah semua target tindakan yang tertulis dalam dokumen kesepakatan ini berhasil diselesaikan sesuai tenggat waktu dan kriteria selesai? Jelaskan kendala nyata lapangan yang sempat dihadapi! Semua target utama selesai. Owen mengirim tabel VLSM pada 30 Oktober pukul 13.40, file topologi dikirim Agas pukul 09.30, Naufal melakukan review, dan sesi lab berjalan 15.05–16.25. Ping berhasil pada pukul 16.08 setelah koreksi gateway VLAN 20; stop rule pukul 16.15 tidak perlu dipakai. Laporan final dikirim 1 November pukul 19.00. Kendala nyata: tabel /29 Owen sempat salah, label trunk belum lengkap saat checkpoint, dan gateway VLAN 20 baru ketahuan saat lab. Semua kendala tercatat dan dikoreksi, bukan disembunyikan.</li>
 </ul>
 </section>
 <section id="jalur-relasi-relationship-outcome" class="level3">
 <h3 class="anchored" data-anchor-id="jalur-relasi-relationship-outcome">2. Jalur Relasi (<em>Relationship Outcome</em>)</h3>
 <ul>
-<li>Bagaimana kualitas batin relasi, kepercayaan, dan rasa saling menghargai di antara para pihak setelah melewati proses pengerjaan tugas ini? Apakah ada ketegangan peran yang sempat terjadi, dan bagaimana Anda meredakannya secara asertif? __________________________________________________________________________________________ __________________________________________________________________________________________ __________________________________________________________________________________________</li>
+<li>Bagaimana kualitas batin relasi, kepercayaan, dan rasa saling menghargai di antara para pihak setelah melewati proses pengerjaan tugas ini? Apakah ada ketegangan peran yang sempat terjadi, dan bagaimana Anda meredakannya secara asertif? Relasi tetap terjaga. Ketegangan utama muncul saat Owen menawarkan diri hanya menulis laporan dan Agas menolak karena itu akan menghapus bukti belajar Owen. Agas tidak menuduh Owen malas; ia memisahkan barrier keterampilan dan alat dari kemampuan, lalu menegaskan kebutuhan (“aku butuh kamu mengisi VLSM sendiri”). Owen sempat terdiam, tetapi setelah diberi langkah kecil dan waktu, ia berkata “fair” dan mengerjakan tabelnya. Naufal merasa batas waktu lab dihargai karena file dikirim lebih awal dan stop rule disiapkan. Tidak ada pihak yang merasa dipaksa; Owen tetap memegang keputusan tentang cara belajarnya, dan Naufal tetap memegang otoritas lab.</li>
 </ul>
 <hr>
 </section>
@@ -460,29 +483,30 @@ window.Quarto = {
 <tr class="odd">
 <td style="text-align: left;"><strong>1</strong></td>
 <td style="text-align: left;"><strong>Kejelasan Kepentingan (Bukan Posisi)</strong>:<br>Mampu melampaui ego tuntutan permukaan dan merumuskan titik temu kepentingan yang saling melayani peran masing-masing.</td>
-<td style="text-align: center;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Posisi Owen “hanya bantu laporan” diterjemahkan menjadi kebutuhan rasa aman dan langkah belajar; posisi Naufal tentang jam lab diterjemahkan menjadi kebutuhan review dan validitas penilaian.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>2</strong></td>
 <td style="text-align: left;"><strong>Presisi Formula Kesepakatan</strong>:<br>Semua rencana tindakan bebas dari istilah kabur, mencantumkan penanggung jawab tunggal (<em>Who</em>), tenggat waktu yang pas (<em>When</em>), dan definisi selesai yang objektif.</td>
-<td style="text-align: center;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Setiap butir memiliki owner tunggal, tanggal dan jam, prasyarat, definisi selesai yang dapat diperiksa, serta bukti tindak lanjut. Tidak ada kata “segera” atau “dibantu” tanpa ukuran.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>3</strong></td>
 <td style="text-align: left;"><strong>Tanggung Jawab Pemeliharaan Komitmen</strong>:<br>Memiliki rencana titik pemeriksaan (<em>checkpoint</em>) konkret sebagai mitigasi risiko kegagalan, bukan sekadar menunggu hari H tenggat waktu.</td>
-<td style="text-align: center;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Checkpoint 29 Oktober pukul 20.00 dan 22.00 menemukan kesalahan /29 serta label trunk yang belum lengkap. Catatan: checkpoint hanya H-1 karena tenggat lab, sehingga ke depan perlu dijadwalkan lebih awal.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>4</strong></td>
 <td style="text-align: left;"><strong>Keseimbangan Jalur Ganda</strong>:<br>Menunjukkan kepedulian yang tulus terhadap kenyamanan relasi, hak berpendapat, serta batas kemampuan etis tim (menyediakan ruang untuk berkata “tidak” tanpa intimidasi).</td>
-<td style="text-align: center;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Owen diberi ruang memilih cara belajar dan tetap memegang tabel VLSM; Naufal memegang otoritas lab; tidak ada pemaksaan atau pengambilan alih.</td>
 </tr>
 </tbody>
 </table>
+<p><strong>Skor total:</strong> 12 / 12</p>
 <hr>
 <p><em>“Bahasa mengantarkan kita pada jembatan pemahaman, tetapi kesepakatan yang berpusat pada tanggung jawab bersama adalah kendaraan yang membawa kita melintasi jembatan tersebut menuju kenyataan tindakan.”</em></p>
 

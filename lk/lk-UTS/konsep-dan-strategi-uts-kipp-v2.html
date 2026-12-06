@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Komunikasi sebagai Edukasi ASK</title>
+<meta name="description" content="Konsep, strategi, dan panduan mahasiswa untuk tiga kasus UTS KIPP versi 2.0">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#ffffff; --panel:#ffffff; --fg:#1f2328; --muted:#59636e;
+  --border:#d1d9e0; --stripe:#f6f8fa; --code-bg:#eff1f3;
+  --link:#0969da; --accent:#8250df; --accent-bg:#fbefff;
+  --ok:#1a7f37; --ok-bg:#dafbe1; --warn:#9a6700; --warn-bg:#fff8c5;
+  --todo:#59636e; --todo-bg:#eaeef2;
+  --radius:8px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1117; --panel:#161b22; --fg:#e6edf3; --muted:#9198a1;
+    --border:#3d444d; --stripe:#161b22; --code-bg:#21262d;
+    --link:#4493f8; --accent:#d2a8ff; --accent-bg:#2d1b3d;
+    --ok:#3fb950; --ok-bg:#12261a; --warn:#d29922; --warn-bg:#2b2412;
+    --todo:#9198a1; --todo-bg:#21262d;
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+  font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.crumb{font-size:.8rem;color:var(--muted);margin-bottom:10px}
+.crumb span+span::before{content:"/";margin:0 8px;opacity:.6}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+.desc{color:var(--muted);margin:0 0 18px}
+
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.meta li{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);
+  background:var(--stripe);border:1px solid var(--border);border-radius:99px;padding:3px 11px}
+.meta b{color:var(--fg);font-weight:600}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 9px;
+  border-radius:99px;border:1px solid transparent;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--ok-bg);border-color:color-mix(in srgb,var(--ok) 30%,transparent)}
+.b-warn{color:var(--warn);background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
+.b-todo{color:var(--todo);background:var(--todo-bg);border-color:var(--border)}
+.b-accent{color:var(--accent);background:var(--accent-bg);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+
+nav.weeks{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:8px;margin:0 0 32px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.85rem}
+nav.weeks .lbl{color:var(--muted);padding:0 8px 0 6px;font-size:.75rem;
+  text-transform:uppercase;letter-spacing:.06em}
+nav.weeks a{padding:4px 10px;border-radius:6px;color:var(--fg);border:1px solid transparent}
+nav.weeks a:hover{background:var(--stripe);border-color:var(--border);text-decoration:none}
+nav.weeks a[aria-current]{background:var(--accent-bg);color:var(--accent);
+  border-color:color-mix(in srgb,var(--accent) 35%,transparent);font-weight:600}
+
+main h2{font-size:1.22rem;margin:34px 0 12px;padding-bottom:7px;
+  border-bottom:1px solid var(--border);letter-spacing:-.01em}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.03rem;margin:22px 0 8px}
+main p{margin:0 0 12px}
+main ul,main ol{margin:0 0 12px;padding-left:1.4em}
+main li{margin:3px 0}
+main strong{font-weight:650}
+main code{background:var(--code-bg);border-radius:5px;padding:.15em .38em;
+  font-size:.87em;font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
+
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);
+  margin:0 0 16px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:9px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+thead th{background:var(--stripe);font-weight:650;white-space:nowrap;color:var(--fg)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--stripe) 55%,transparent)}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.num{text-align:right}
+
+.evidence-block{border:1px solid var(--border);border-left:4px solid var(--accent);
+  background:var(--stripe);border-radius:var(--radius);padding:14px 18px;margin:0 0 16px}
+.evidence-block>p:first-child{margin-top:0}
+.evidence-block>p:last-child{margin-bottom:0}
+
+.callout{border:1px solid var(--border);border-left:4px solid var(--link);
+  background:var(--stripe);border-radius:var(--radius);padding:12px 18px;margin:0 0 18px}
+.callout .t{font-weight:650;display:block;margin-bottom:4px;color:var(--link)}
+
+.total{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:12px 18px;margin:20px 0 0;
+  font-size:1rem;font-weight:650;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.total span{color:var(--muted);font-weight:400;font-size:.85rem}
+.total em{font-style:normal;font-size:1.25rem;color:var(--accent)}
+
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+@media (max-width:600px){
+  .wrap{padding:24px 14px 48px}
+  h1{font-size:1.5rem}
+}
+@media print{
+  nav.weeks,.crumb,footer{display:none}
+  body{font-size:12px}
+  .wrap{max-width:none;padding:0}
+  .tw{overflow:visible}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><span>Lembar Kerja</span><span>Konsep dan strategi</span></nav>
+<nav class="weeks"><span class="lbl">Lembar Kerja</span><a href="../index.html">Indeks LK</a><a href="index.html">UTS</a></nav>
+<h1>Komunikasi sebagai Edukasi ASK</h1><p class="desc">Konsep, strategi, dan panduan mahasiswa untuk tiga kasus UTS KIPP versi 2.0</p>
+<main>
+<h2 class="unnumbered" id="abstrak">Abstrak</h2>
+<p>Paper konseptual ini menjelaskan asesmen komunikasi interpersonal dan publik melalui tiga kasus: memimpin diri untuk terus belajar, membangun persahabatan dan profesionalitas, serta menawarkan solusi teknologi informasi dan AI kepada customer. Komunikasi dipandang sebagai rangkaian stimulus–respons yang memfasilitasi pembaruan Attitude, Knowledge, dan Skill (ASK). Pembaruan tersebut dapat mengubah penilaian subjektif atas peluang, ancaman, kekuatan, dan keterbatasan, sehingga tindakan yang diharapkan menjadi lebih bermakna dan layak. TAIDA digunakan sebagai platform strategi; preferensi personal dan karakter dalam kultur atau ko-kultur menjadi dasar adaptasi pesan. Versi 2.0 memasukkan persahabatan, kepedulian, dan kasih yang tulus sebagai kualitas relasional yang ditunjukkan melalui mendengarkan, bantuan konkret, konsistensi, serta penghormatan terhadap pilihan. Paper menyajikan strategi per kasus, contoh ilustratif, petunjuk uji ulang, dan cara menyusun laporan berbukti. Keberhasilan maksimal diartikan sebagai kualitas diagnosis, pelaksanaan, adaptasi, hasil, dan pembelajaran, bukan semata persetujuan lawan bicara.</p>
+<p><strong>Kata kunci:</strong> komunikasi, ASK, SWOT subjektif, TAIDA, kepedulian, asesmen percakapan.</p>
+<h1 id="pendahuluan">Pendahuluan</h1>
+<p>Mahasiswa sering mampu menjelaskan teori komunikasi tetapi belum tentu dapat memilih respons yang sesuai ketika teman kecewa, dirinya kehilangan fokus, atau customer menolak tawaran. Asesmen percakapan memberi kesempatan untuk memperlihatkan kemampuan tersebut dalam situasi yang berkembang. Respons berikutnya dari lawan bicara menjadi informasi untuk menentukan langkah selanjutnya.</p>
+<p>Paket UTS versi 2.0 menggunakan lima sesi: satu sesi Kasus 1, dua sesi Kasus 2, dan dua sesi Kasus 3. Dua sasaran berbeda pada Kasus 2 dan 3 menguji adaptasi: pendekatan yang berhasil pada seseorang belum tentu efektif pada orang lain. Skenario dasar tetap sama; profil dan alasan respons sasaran bervariasi [1–3].</p>
+<p>Paper ini merupakan penjelasan konseptual dan panduan persiapan berdasarkan rancangan asesmen tersebut. Contoh dialog adalah ilustrasi belajar, bukan transkrip hasil ujian atau jawaban wajib. Paper tidak melaporkan eksperimen efektivitas, diagnosis kepribadian, ataupun instrumen psikometri yang telah divalidasi.</p>
+<h1 id="landasan-stimulus-status-respons-dan-pembelajaran">Landasan: stimulus, status, respons, dan pembelajaran</h1>
+<h2 id="empat-prinsip-respons">Empat prinsip respons</h2>
+<p>Dalam kerangka UEI yang dioperasionalkan pada rancangan asesmen [1], suatu peristiwa menghadirkan stimulus, manusia memprosesnya, lalu berespons. Respons dipengaruhi kondisi internal dan pengalaman.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Prinsip</th>
+<th>Rute pemrosesan dalam model</th>
+<th>Contoh ilustratif</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Refleks–instingtif</td>
+<td>Perceive–Perform</td>
+<td>Reaksi otomatis terhadap kejutan</td>
+</tr>
+<tr>
+<td>Reaktif</td>
+<td>Perceive–Recall–Perform</td>
+<td>Membalas defensif karena mengingat pengalaman disalahkan</td>
+</tr>
+<tr>
+<td>Responsif</td>
+<td>Perceive–Recall–Plan–Perform</td>
+<td>Memeriksa fakta dan memilih jawaban untuk tujuan bersama</td>
+</tr>
+<tr>
+<td>Apresiatif–edukatif</td>
+<td>Siklus disertai pembaruan status internal</td>
+<td>Pada kejadian berikutnya, mengklarifikasi sebelum menyalahkan</td>
+</tr>
+</tbody>
+</table></div>
+<p>Prinsip ini dapat hadir bersamaan. Sasaran pembelajaran adalah memperbaiki kualitas respons sesuai situasi. Jawaban terencana pada satu kesempatan belum membuktikan bahwa kebiasaan telah berubah; uji ulang menyediakan bukti awal penerapan pembelajaran.</p>
+<h2 id="swot-subjektif-dan-ask">SWOT subjektif dan ASK</h2>
+<p>Dalam percakapan, komunikan menilai dua pertanyaan: “Apakah situasi ini peluang atau ancaman?” dan “Apakah saya mampu menghadapinya?” Ini adalah kesimpulan SWOT subjektif yang perlu diperiksa, bukan selalu gambaran objektif keadaan.</p>
+<p>ASK menyediakan isi yang mendasari penilaian: <strong>Attitude</strong> mencakup nilai, sikap, kepercayaan dan kemauan; <strong>Knowledge</strong> mencakup pemahaman situasi dan pilihan; <strong>Skill</strong> mencakup kemampuan menjalankan tindakan. Penolakan dapat berasal dari salah satu atau beberapa unsur. Menambah penjelasan belum tentu membantu orang yang sudah paham tetapi tidak memiliki waktu atau keterampilan.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Respons permukaan</th>
+<th>Hipotesis awal</th>
+<th>Langkah diagnosis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“Saya tidak tertarik.”</td>
+<td>Manfaat belum relevan atau ada ketidakpercayaan</td>
+<td>Tanyakan prioritas dan pengalaman sebelumnya</td>
+</tr>
+<tr>
+<td>“Saya belum bisa.”</td>
+<td>Kemampuan belum memadai atau kepercayaan diri rendah</td>
+<td>Gali bagian yang sulit dan kemampuan yang sudah ada</td>
+</tr>
+<tr>
+<td>“Nanti saja.”</td>
+<td>Prioritas, informasi atau dukungan belum jelas</td>
+<td>Klarifikasi alasan dan kondisi yang memungkinkan</td>
+</tr>
+<tr>
+<td>“Usulan itu keliru.”</td>
+<td>Ancaman dirasakan atau ada keberatan yang valid</td>
+<td>Minta alasan, periksa bukti dan evaluasi usulan</td>
+</tr>
+</tbody>
+</table></div>
+<p>Pola mendekati, melawan, menghindar atau menunda merupakan petunjuk. Jangan menganggap orang yang mengkritik pasti lemah atau yang antusias pasti siap bertindak.</p>
+<h2 id="personalisasi-dan-relasi">Personalisasi dan relasi</h2>
+<p>Preferensi personal membantu memilih tempo, bentuk penjelasan, detail dan ruang berpikir. Dalam bank simulator, MBTI adalah parameter fiktif dengan perilaku operasional. Tugas mahasiswa adalah membaca perilaku serta memvalidasi kebutuhan; menebak kode MBTI bukan tujuan asesmen.</p>
+<p>Karakter yang diperankan dan norma kelompok juga penting. Seseorang sebagai teman dekat dapat terbuka tentang perasaan, tetapi sebagai pengelola usaha perlu memastikan biaya dan tanggung jawab. Periksa harapan peran: “Apa yang perlu Anda pastikan sebelum menyepakati ini?” Hindari menggeneralisasi berdasarkan kelompok budaya atau label personalitas.</p>
+<p>Kepedulian menjadi nyata ketika komunikator menyebut detail yang benar, mendengarkan, membantu sesuai kebutuhan, dan menepati batas yang dijanjikan. Pesan hangat dapat membuka percakapan; konsistensi diperlukan untuk mempertahankan kepercayaan. Komunikan tetap dapat merasa dipedulikan sekaligus menolak pilihan yang tidak layak.</p>
+<h1 id="taida-sebagai-platform-strategi">TAIDA sebagai platform strategi</h1>
+<p>TAIDA menyediakan urutan kerja untuk mengarahkan edukasi ASK [1,2]. Urutan ini fleksibel; keberatan baru dapat memerlukan klarifikasi atau penggalian kebutuhan kembali.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Tahap</th>
+<th>Pertanyaan komunikator</th>
+<th>Hasil yang diperiksa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Target</td>
+<td>Siapa sasaran, bagaimana keadaan awalnya, dan tindakan apa yang dituju?</td>
+<td>Tujuan konkret dan diagnosis sementara</td>
+</tr>
+<tr>
+<td>Attention</td>
+<td>Mengapa percakapan ini layak diperhatikan dan cukup aman?</td>
+<td>Kesediaan menanggapi secara relevan</td>
+</tr>
+<tr>
+<td>Interest</td>
+<td>Bagaimana pesan berkaitan dengan kebutuhan atau nilai sasaran?</td>
+<td>Minat mengetahui, bertanya atau membuka informasi</td>
+</tr>
+<tr>
+<td>Desire</td>
+<td>Apakah manfaat diinginkan dan risikonya dapat diterima?</td>
+<td>Pilihan yang beralasan</td>
+</tr>
+<tr>
+<td>Action</td>
+<td>Apakah sasaran bersedia dan mampu mengambil langkah berikutnya?</td>
+<td>Kesepakatan tindakan, waktu, dukungan dan indikator</td>
+</tr>
+</tbody>
+</table></div>
+<p>Target adalah fungsi perencanaan komunikator. AIDA memetakan perkembangan kesiapan, sedangkan ASK menjelaskan isi pembelajaran. Pada setiap tahap, gunakan siklus: <strong>amati respons, rumuskan dugaan, konfirmasi, pilih stimulus, jalankan, dan evaluasi</strong>.</p>
+<h1 id="kasus-1-memimpin-diri-dan-terus-belajar">Kasus 1: memimpin diri dan terus belajar</h1>
+<h2 id="konsep-dan-tujuan">Konsep dan tujuan</h2>
+<p>Komunikator dan sasaran utama adalah diri mahasiswa. AI memfasilitasi dialog, bukan mengetahui isi batin atau menentukan identitas mahasiswa. Tujuannya mengenali profil diri, memperbaiki pesan kepada diri, dan mengambil langkah pengembangan kemampuan yang berguna. Tokoh fiktif menjadi cermin pembanding untuk melihat bahwa orang lain dapat memerlukan pendekatan berbeda.</p>
+<p>Perubahan yang dicari mencakup sikap terhadap belajar, pemahaman hambatan, dan kemampuan merespons distraksi atau kesulitan. Kasih pada diri diartikan sebagai penghargaan terhadap martabat dan keterbatasan disertai tanggung jawab untuk bertumbuh.</p>
+<h2 id="strategi-pelaksanaan">Strategi pelaksanaan</h2>
+<p>Pilih satu kemampuan dan satu situasi spesifik. “Ingin menjadi lebih baik” terlalu luas. Contoh tujuan: membuat demo aplikasi sederhana, memperoleh masukan pengguna, dan memilih satu perbaikan. Tentukan indikator serta waktu yang realistis; angka dan tenggat berasal dari situasi mahasiswa, bukan harus mengikuti contoh.</p>
+<p>Pisahkan fakta, interpretasi, emosi, dan tindakan. “Saya berhenti setelah satu latihan” adalah laporan tindakan; “saya tidak berbakat” adalah kesimpulan yang perlu diuji. Gali apakah hambatan berasal dari pengetahuan, skill, beban komitmen atau sikap terhadap kegagalan.</p>
+<p>Tuliskan pesan kepada diri dan periksa responsnya. Contoh ilustratif: “Saya belum menguasai seluruh materi, tetapi sudah memahami langkah pertama. Hari ini saya mencoba satu latihan; bagian yang belum bisa akan saya tanyakan.” Pesan ini mengakui gap tanpa merendahkan diri dan menghubungkan kemampuan yang ada dengan langkah selanjutnya.</p>
+<p>Jika pesan belum membantu, revisi diagnosis. Dorongan motivasional tidak menyelesaikan jadwal yang penuh; pembagian waktu dan pengurangan komitmen mungkin diperlukan. Saat berinteraksi dengan tokoh pembanding, amati apakah pesan yang membantu diri juga membantu tokoh tersebut.</p>
+<h2 id="bukti-keberhasilan-dan-uji-ulang">Bukti keberhasilan dan uji ulang</h2>
+<p>Uji ulang menghadirkan hambatan sejenis. Jika distraksi muncul, mahasiswa memperlihatkan respons konkret: mengklarifikasi urgensi, menjadwalkan, mendelegasikan, atau kembali ke tugas sesuai kebutuhan. Dalam simulasi, respons tertulis adalah demonstrasi awal, bukan bukti pekerjaan telah selesai di luar sesi.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Kesalahan umum</th>
+<th>Perbaikan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menetapkan terlalu banyak tujuan</td>
+<td>Pilih satu kemampuan dan satu langkah pertama</td>
+</tr>
+<tr>
+<td>Menggunakan label negatif sebagai fakta</td>
+<td>Tunjukkan peristiwa dan uji interpretasi</td>
+</tr>
+<tr>
+<td>Mengulang afirmasi tanpa rencana</td>
+<td>Hubungkan pesan dengan waktu, dukungan dan tindakan</td>
+</tr>
+<tr>
+<td>Menulis refleksi yang menyenangkan penilai</td>
+<td>Jelaskan satu dugaan yang keliru serta bukti revisinya</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="kasus-2-persahabatan-dan-profesionalitas">Kasus 2: persahabatan dan profesionalitas</h1>
+<h2 id="konsep-dan-tujuan-1">Konsep dan tujuan</h2>
+<p>Tenggat tugas kelompok tinggal 48 jam. Teman belum mengirim bagiannya dan merasa pembagian tidak adil. Mahasiswa mengajak percakapan untuk memahami persoalan, menjaga hubungan, dan mencapai kesepakatan tanggung jawab [2].</p>
+<p>Teman dapat melihat percakapan sebagai ancaman: disalahkan, dianggap tidak mampu, atau dipaksa menerima beban. Edukasi ASK mengubah pemahaman tentang pembagian, sikap terhadap kerja sama, dan kemampuan menyelesaikan pekerjaan. Kepercayaan dan akuntabilitas perlu dibangun bersama.</p>
+<h2 id="strategi-pelaksanaan-1">Strategi pelaksanaan</h2>
+<p>Buka dengan fakta dan kepedulian yang relevan. Contoh: “Bagian analisis belum masuk, sementara penggabungan perlu dimulai. Saya ingin memahami kendalamu dan mencari pembagian yang adil. Apa yang paling menghambat?” Kalimat ini memberi ruang informasi sekaligus menyampaikan kebutuhan tim.</p>
+<p>Dengarkan sebelum membela pembagian lama. Jika rekan mengangkat ketidakadilan, parafrasa dan konfirmasi: “Apakah masalah utamanya beban analisis lebih besar dari perkiraan?” Mengakui pengalaman tidak berarti menyetujui seluruh kesimpulan sebelum memeriksa fakta.</p>
+<p>Bandingkan lingkup pekerjaan, dependensi, waktu dan dukungan. Pisahkan kecakapan dari kapasitas: orang paling ahli belum tentu memiliki waktu paling banyak. Nyatakan kebutuhan secara asertif: tim memerlukan pemberitahuan kendala lebih awal agar dapat menyesuaikan rencana.</p>
+<p>Tawarkan alternatif yang realistis dan minta pandangannya. Kesepakatan perlu menyebut bagian yang dikerjakan, bagian yang dibantu, tenggat antara, dan cara melaporkan hambatan. Jangan menyelesaikan semua beban teman hanya untuk menjaga suasana baik.</p>
+<h2 id="adaptasi-dua-sasaran">Adaptasi dua sasaran</h2>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Petunjuk respons</th>
+<th>Penyesuaian yang dapat dicoba</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menjelaskan rasa tidak dihargai</td>
+<td>Akui kontribusi spesifik, lalu periksa kebutuhan dan pembagian</td>
+</tr>
+<tr>
+<td>Meminta dasar pembagian beban</td>
+<td>Sajikan informasi dan periksa asumsi bersama</td>
+</tr>
+<tr>
+<td>Jawaban pendek dan ragu</td>
+<td>Beri ruang, pertanyaan terbuka dan kesempatan klarifikasi</td>
+</tr>
+<tr>
+<td>Ingin segera bertindak</td>
+<td>Ringkas pilihan dan sepakati langkah; tetap periksa definisi selesai</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tabel adalah pilihan strategi, bukan aturan pasti. Gunakan respons aktual untuk menilai kecocokannya. Sesi 2b dimulai dengan tokoh baru; jangan menganggap kepercayaan dari sesi 2a otomatis berpindah.</p>
+<h2 id="bukti-keberhasilan-dan-uji-ulang-1">Bukti keberhasilan dan uji ulang</h2>
+<p>Bukti relasional dapat berupa keterbukaan tentang kendala; bukti profesional berupa kesepakatan pembagian dan pelaporan. Pada uji ulang, kendala baru menuntut penyesuaian tanpa menyalahkan atau menghapus akuntabilitas. Jika kesepakatan belum tercapai, jelaskan hambatan dan langkah yang tetap tersedia.</p>
+<h1 id="kasus-3-menawarkan-solusi-ti-dan-ai">Kasus 3: menawarkan solusi TI dan AI</h1>
+<h2 id="konsep-dan-tujuan-2">Konsep dan tujuan</h2>
+<p>Customer menghadapi pertanyaan pelanggan berulang, pesanan tercecer, dan tenaga terbatas. Mahasiswa menggali kebutuhan kemudian menawarkan solusi yang sesuai, dengan tujuan keputusan atau uji coba konkret [2].</p>
+<p>Customer dapat melihat AI sebagai peluang sekaligus ancaman: efisiensi diharapkan, tetapi biaya, akurasi, penggunaan dan layanan personal diragukan. Pembaruan K memperjelas fungsi serta batas, A membantu menimbang nilai dan kepercayaan, sedangkan S mencakup kemampuan menggunakan solusi dengan dukungan.</p>
+<h2 id="strategi-pelaksanaan-2">Strategi pelaksanaan</h2>
+<p>Mulai dengan discovery. Gali bagaimana pekerjaan berlangsung, di mana masalah muncul, dampaknya, cara mengatasi saat ini, serta prioritas customer. Tanyakan pertanyaan lanjutan berdasarkan jawaban, bukan membacakan daftar tanpa mendengarkan.</p>
+<p>Rangkum kebutuhan sebelum menawarkan: “Jadi prioritasnya pesanan tercatat, sementara jawaban yang tidak pasti tetap ditangani petugas. Apakah benar?” Setelah dikonfirmasi, jelaskan solusi melalui hubungan masalah–fungsi–manfaat–bukti. Bila AI belum diperlukan, solusi TI sederhana dapat lebih sesuai.</p>
+<p>Jelaskan klaim secara proporsional. Bedakan kemampuan yang sudah ditunjukkan, rancangan yang belum diuji, dan asumsi simulasi. Jangan menjanjikan akurasi sempurna atau biaya tertentu tanpa dasar. Kepedulian tampak ketika mahasiswa memperhitungkan beban staf, hak memilih, dan dampak kesalahan.</p>
+<p>Tangani keberatan melalui klarifikasi. “Terlalu mahal” dapat berarti dana tidak tersedia atau manfaat belum jelas. “Staf tidak bisa” dapat menunjuk antarmuka rumit, pengalaman buruk, atau kurang pelatihan. Respons berikutnya disesuaikan alasan yang dikonfirmasi.</p>
+<h2 id="uji-coba-dan-action">Uji coba dan Action</h2>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Unsur kesepakatan</th>
+<th>Contoh ilustratif</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lingkup</td>
+<td>Satu alur pertanyaan atau pencatatan pesanan</td>
+</tr>
+<tr>
+<td>Dukungan</td>
+<td>Demonstrasi, panduan dan pendampingan yang disepakati</td>
+</tr>
+<tr>
+<td>Batas solusi</td>
+<td>Jawaban meragukan dialihkan ke petugas</td>
+</tr>
+<tr>
+<td>Ukuran keberhasilan</td>
+<td>Waktu respons atau pesanan terlewat, dibanding kondisi awal</td>
+</tr>
+<tr>
+<td>Waktu dan evaluasi</td>
+<td>Periode uji serta pertemuan penilaian disepakati</td>
+</tr>
+<tr>
+<td>Keputusan lanjut</td>
+<td>Perbaiki, perluas atau hentikan berdasarkan hasil</td>
+</tr>
+</tbody>
+</table></div>
+<p>Angka target ditetapkan setelah kondisi awal diketahui. Persetujuan demonstrasi atau pertemuan berikutnya dapat menjadi Action yang layak; pembelian bukan satu-satunya hasil. Dalam uji ulang, mahasiswa memperlihatkan penyesuaian terhadap staf atau kondisi baru, tanpa mengarang bahwa sistem telah dibangun.</p>
+<h1 id="menghasilkan-kinerja-maksimal-dalam-enam-dimensi">Menghasilkan kinerja maksimal dalam enam dimensi</h1>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Dimensi</th>
+<th>Praktik yang memperkuat bukti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tujuan dan konteks</td>
+<td>Nyatakan tindakan yang diharapkan, nilai, batas dan indikator</td>
+</tr>
+<tr>
+<td>Persepsi dan validasi profil/status</td>
+<td>Kaitkan dugaan dengan ucapan dan periksa melalui pertanyaan</td>
+</tr>
+<tr>
+<td>Pemilihan dan urutan repertoar</td>
+<td>Jelaskan alasan stimulus; urutkan sesuai kesiapan</td>
+</tr>
+<tr>
+<td>Eksekusi jelas, peduli dan konsisten</td>
+<td>Sampaikan pesan ringkas, akurat, personal dan konsisten</td>
+</tr>
+<tr>
+<td>Evaluasi dan adaptasi</td>
+<td>Gunakan respons berikutnya untuk memperbaiki pendekatan</td>
+</tr>
+<tr>
+<td>Refleksi dan lesson learned</td>
+<td>Tunjukkan koreksi dugaan dan penerapannya pada uji ulang</td>
+</tr>
+</tbody>
+</table></div>
+<p>Skala 1–4 mengikuti rubrik paket. Bukti yang belum cukup diberi BT, bukan otomatis nol. Nilai usulan per sesi dihitung hanya ketika semua dimensi teramati: jumlah skor dibagi 24, dikalikan 100. Dosen memoderasi penilaian; bobot UTS adalah 10% makalah dan 18% untuk masing-masing dari lima sesi [1,3].</p>
+<p>Untuk menulis evaluasi yang kuat, pilih episode dan jelaskan urutannya: ucapan yang memicu dugaan, stimulus yang dipilih, respons yang muncul, serta keputusan adaptasi. Contoh format: “Saya memperkirakan hambatan K dari giliran U/AI tertentu. Setelah klarifikasi, ternyata kendalanya S. Saya mengubah penjelasan menjadi dukungan latihan. Respons selanjutnya menunjukkan ….” Isi dan kutipan harus berasal dari sesi sendiri.</p>
+<p>Refleksi mencakup hasil dan batas. Pernyataan “saya berhasil membuatnya percaya” perlu bukti. Keterbukaan yang meningkat mungkin mendukung dugaan tersebut, tetapi tidak membuktikan motif batin atau penyebab tunggal. Hasil maksimal mencakup kemampuan mengakui kebutuhan perubahan usulan.</p>
+<h1 id="petunjuk-pelaksanaan-dan-laporan">Petunjuk pelaksanaan dan laporan</h1>
+<p>Unggah lima ZIP milik NIM sendiri, tanpa password. Minta inventarisasi dan jalankan sesi 1, 2a, 2b, 3a, 3b secara berurutan. Jika ZIP tidak terbaca, ekstrak ke folder terpisah dan unggah isi per sesi. Jangan memakai arsip induk seluruh kelas. Bila konteks terlalu panjang, gunakan sesi baru dengan paket aktif dan laporan Kasus 1 [3].</p>
+<p>Jawab sebagai komunikator: benar-benar sampaikan pesan kepada sasaran, bukan hanya menjelaskan kepada AI apa yang mungkin akan dilakukan. Pada Kasus 1, tulis pesan kepada diri dan bedakan respons yang dirasakan dari rencana hipotetis. Pada sesi lain, berinteraksilah dengan tokoh yang diperankan.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Bagian laporan</th>
+<th>Isi yang harus diperiksa sebelum pengumpulan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A. Identitas</td>
+<td>Nama, NIM, kasus/sesi, target, tanggal, modalitas dan versi</td>
+</tr>
+<tr>
+<td>B. Kasus dan Tujuan</td>
+<td>Konteks, tujuan, profil sementara dan rencana awal</td>
+</tr>
+<tr>
+<td>C. Skrip Percakapan</td>
+<td>Transkrip aktual lengkap dari identifikasi sampai konfirmasi</td>
+</tr>
+<tr>
+<td>D. Hasil, Evaluasi dan Refleksi</td>
+<td>Bukti ASK/SWOT/relasi, uji ulang, rubrik, lesson learned dan tindak lanjut</td>
+</tr>
+</tbody>
+</table></div>
+<p>ChatGPT menghasilkan QMD setelah tanya jawab dan konfirmasi. Periksa bahwa tujuan serta refleksi mencerminkan jawaban sendiri; kutipan tidak diperbaiki atau direkayasa. Jangan menyamakan niat dengan tindakan di luar sesi. Jika transkrip parsial, nyatakan dan lengkapi dari riwayat yang tersedia.</p>
+<p>Unduh lima file: <code>hasil_1_NIM.qmd</code>, <code>hasil_2a_NIM.qmd</code>, <code>hasil_2b_NIM.qmd</code>, <code>hasil_3a_NIM.qmd</code>, dan <code>hasil_3b_NIM.qmd</code>, dengan NIM aktual. Unggah melalui portal mahasiswa sesuai ketentuan dosen. Paket tidak mengirim otomatis.</p>
+<p>Sebelum mengumpulkan, pastikan setiap sesi memiliki tujuan yang jelas, kesempatan diagnosis, pesan yang benar-benar dieksekusi, evaluasi berbukti, uji ulang, dan refleksi. Kemajuan pada dua sasaran berbeda perlu dibandingkan dari cara beradaptasi, bukan hanya skor akhir.</p>
+<h1 id="penutup">Penutup</h1>
+<p>Ketiga kasus menghubungkan kesadaran diri, relasi yang bertanggung jawab, dan penciptaan nilai bagi customer. Kompetensi tampak ketika mahasiswa membaca status secara hati-hati, mengedukasi ASK melalui stimulus yang sesuai, menjaga kepedulian serta kejujuran, dan memperbaiki respons berdasarkan hasil. TAIDA menyediakan platform strategi; perkembangan percakapan menentukan penggunaannya. Uji ulang dan refleksi memungkinkan mahasiswa menunjukkan pembelajaran awal yang dapat dilanjutkan dalam kehidupan nyata.</p>
+<h2 class="unnumbered" id="rujukan">Rujukan</h2>
+<p>[1] Tim pengembangan asesmen KIPP. 2026. <em>Konsep Asesmen UTS KIPP 2026</em>, versi 2.0. Dokumen internal: <code>01-konsep-asesmen.md</code>. Mengoperasionalkan kerangka UEI dan diskusi perancangan asesmen.</p>
+<p>[2] Tim pengembangan asesmen KIPP. 2026. <em>Prompt Umum Asesmen UTS KIPP 2026</em>, versi 2.0. Dokumen internal: <code>02-prompt-umum-kasus-1-2-3.md</code>.</p>
+<p>[3] Tim pengembangan asesmen KIPP. 2026. <em>Petunjuk UTS KIPP 2026</em>, versi 2.0. Dokumen internal: <code>petunjuk-uts.md</code>. Penugasan pada paket individual berlaku untuk nama target dan laporan masing-masing.</p>
+<p>{{&lt; include “../../includes/uts-penilaian.md” &gt;}}</p>
+</main>
+<footer>
+  <span>Agastya Tristan Dhaniswara &middot; 18225093 &middot; KIPP-2</span>
+  <span>Sumber: <code>lk/lk-UTS/konsep-dan-strategi-uts-kipp-v2.qmd</code></span>
+</footer>
+</div>
+</body>
+</html>

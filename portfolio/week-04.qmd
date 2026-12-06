@@ -20,9 +20,9 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning bagi lima audie
 
 ## Konteks performance
 
-**Tanggal dan setting:** 18 Oktober 2026. Penyiapan instruksi teknis awal praktikum minggu pertama mata kuliah Jaringan Komunikasi di Lab STI.
+**Tanggal dan setting:** 17 September 2026. Penyiapan instruksi teknis awal praktikum minggu pertama mata kuliah Jaringan Komputer di Lab STI.
 
-**Persons dan relationship:** Agas (penyusun pesan/asisten praktikan), Naufal (rekan teknis lab), Randy (mahasiswa praktikan Lab Jaringan Komunikasi), serta dosen pengampu mata kuliah.
+**Persons dan relationship:** Agas (penyusun pesan/asisten praktikan), Naufal (rekan teknis lab), Randy (mahasiswa praktikan Lab Jaringan Komputer), serta Jose (koordinator divisi akademik himpunan).
 
 **Objective dan initial state:** Menyampaikan pesan inti (*core meaning*): *"Semua mahasiswa praktikan wajib mengubah password default akun server lab mereka melalui terminal SSH paling lambat hari Jumat pukul 23.59 WIB agar akun tidak terkunci dan dapat mengikuti sesi praktikum minggu depan."*
 
@@ -37,23 +37,23 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning bagi lima audie
 2. **Technical Peer (Rekan Asisten Lab — Naufal):**  
    "Fal, skrip provisioning akun praktikan di server Linux lab sudah running semua. Mohon broadcast ke seluruh praktikan kelas kita untuk force change default password lewat command `passwd` via SSH sebelum Jumat 23.59, biar privilese akun mereka aktif di sistem."
 
-3. **Manager (Dosen Pembimbing Lab Jaringan):**  
-   "Selamat siang, Pak. Seluruh konfigurasi akun praktikan di server lab Jaringan Komunikasi telah selesai dibuat. Kami telah menetapkan kebijakan keamanan wajib ganti password awal dengan tenggat hari Jumat pukul 23.59 WIB guna memastikan integritas sistem sebelum praktikum perdana."
+3. **Manager (Koordinator Divisi Akademik Himpunan — Jose):**  
+   "Selamat siang, Kak Jose. Seluruh konfigurasi akun praktikan di server lab Jaringan Komputer telah selesai dibuat. Kami telah menetapkan kebijakan keamanan wajib ganti password awal dengan tenggat hari Jumat pukul 23.59 WIB guna memastikan integritas sistem sebelum praktikum perdana."
 
 4. **Customer (Mahasiswa Praktikan — Randy):**  
-   "Halo teman-teman praktikan Lab Jaringan Komunikasi! Demi keamanan data dan kenyamanan praktikum, teman-teman dimohon untuk masuk (login) ke server lab menggunakan terminal SSH dan segera mengganti password bawaan masing-masing sebelum hari Jumat pukul 23.59 WIB ya. Panduan perintah langkah demi langkah sudah tersedia di tautan terlampir. Terima kasih banyak atas kerja samanya!"
+   "Halo teman-teman praktikan Lab Jaringan Komputer! Demi keamanan data dan kenyamanan praktikum, teman-teman dimohon untuk masuk (login) ke server lab menggunakan terminal SSH dan segera mengganti password bawaan masing-masing sebelum hari Jumat pukul 23.59 WIB ya. Panduan perintah langkah demi langkah sudah tersedia di tautan terlampir. Terima kasih banyak atas kerja samanya!"
 
 5. **Public (Sosial Media Himpunan Mahasiswa STI):**  
-   "📢 [PENGUMUMAN PENTING PRAKTIKUM JARKOM] ⚠️ Halo massa STI! Bagi seluruh praktikan Jaringan Komunikasi semester ini, pastikan kamu sudah login via SSH dan memperbarui password default akun server labmu sebelum Jumat, 23.59 WIB ya! Yuk amankan akunmu agar siap praktikum minggu depan. Panduan lengkap cek link bio!"
+   "📢 [PENGUMUMAN PENTING PRAKTIKUM JARKOM] ⚠️ Halo massa STI! Bagi seluruh praktikan Jaringan Komputer semester ini, pastikan kamu sudah login via SSH dan memperbarui password default akun server labmu sebelum Jumat, 23.59 WIB ya! Yuk amankan akunmu agar siap praktikum minggu depan. Panduan lengkap cek link bio!"
 :::
 
 ## Validasi adaptasi ke target Customer (Praktikan: Randy)
 
-Untuk memenuhi rubrik wajib validasi audiens, draf versi *Customer* diuji secara langsung kepada Randy (mahasiswa semester 3 STI yang terdaftar sebagai praktikan Lab Jaringan Komunikasi) guna menguji apakah instruksi dipahami secara presisi tanpa ambiguitas.
+Untuk memenuhi rubrik wajib validasi audiens, draf versi *Customer* diuji secara langsung kepada Randy (mahasiswa semester 3 STI yang terdaftar sebagai praktikan Lab Jaringan Komputer) guna menguji apakah instruksi dipahami secara presisi tanpa ambiguitas.
 
 **Arsip artefak:** Tangkapan layar chat konfirmasi pemahaman (`validasi-customer-randy.png`), rekaman panggilan suara 2 menit 15 detik, dan catatan observasi.
 
-**Tanggal dan setting:** 19 Oktober 2026, 19.30, simulasi pengujian pesan via WhatsApp chat dan panggilan suara.
+**Tanggal dan setting:** 18 September 2026, 19.30, simulasi pengujian pesan via WhatsApp chat dan panggilan suara.
 
 **Metode pengujian:** Randy diminta membaca draf pesan versi *Customer* secara mandiri tanpa penjelasan tambahan dari saya, kemudian diminta menjawab tiga pertanyaan verifikasi:
 1. Tindakan apa yang wajib dilakukan?
@@ -77,9 +77,9 @@ Berdasarkan umpan balik langsung dari Randy, draf pesan versi *Customer* disempu
 
 ::: {.evidence-block}
 **Draf Revisi Versi Customer (Setelah Masukan Randy):**  
-"Halo teman-teman praktikan Lab Jaringan Komunikasi! Demi keamanan akun dan kelancaran sesi praktikum minggu depan, silakan buka aplikasi Terminal (macOS/Linux) atau PowerShell (Windows), lakukan remote login via SSH ke alamat `praktikan@10.x.x.x`, lalu ketik perintah `passwd` untuk mengganti password bawaan akunmu sebelum hari Jumat pukul 23.59 WIB ya. Tautan panduan visual bergambar dapat diakses di link berikut. Jika ada kendala koneksi SSH, silakan langsung hubungi tim asisten lab."
+"Halo teman-teman praktikan Lab Jaringan Komputer! Demi keamanan akun dan kelancaran sesi praktikum minggu depan, silakan buka aplikasi Terminal (macOS/Linux) atau PowerShell (Windows), lakukan remote login via SSH ke alamat `praktikan@10.x.x.x`, lalu ketik perintah `passwd` untuk mengganti password bawaan akunmu sebelum hari Jumat pukul 23.59 WIB ya. Tautan panduan visual bergambar dapat diakses di link berikut. Jika ada kendala koneksi SSH, silakan langsung hubungi tim asisten lab."
 
-**Sesi Verifikasi Ulang bersama Randy (19 Oktober 2026, 20.00):**  
+**Sesi Verifikasi Ulang bersama Randy (18 September 2026, 20.00):**  
 Randy membaca draf revisi dan merespons:  
 "Nah, kalau redaksinya seperti ini sudah 100% jelas, Gas! Langsung kebayang kalau harus buka PowerShell/Terminal dan ketik `passwd`, jadi nggak bakal nyari-nyari tombol ganti password di web lagi. Instruksinya aman banget buat praktikan yang baru pertama kali kenal CLI."
 :::
@@ -88,12 +88,12 @@ Randy membaca draf revisi dan merespons:
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Berperan sebagai komunikator teknis yang adaptif. Karakter bergeser sesuai domain: teman akrab yang santai (Owen), kolega teknis yang presisi (Naufal), asisten lab yang santun dan formal (Dosen), fasilitator yang ramah dan instruktif (Randy/Praktikan), serta narator publik yang antusias (Sosmed). |
+| Person & character | Berperan sebagai komunikator teknis yang adaptif. Karakter bergeser sesuai domain: teman akrab yang santai (Owen), kolega teknis yang presisi (Naufal), koordinator akademik yang santun dan formal (Jose), fasilitator yang ramah dan instruktif (Randy/Praktikan), serta narator publik yang antusias (Sosmed). |
 | Objective & state | Seluruh lima versi mempertahankan satu *core meaning* yang identik. Perubahan state Randy teramati nyata: dari kebingungan memilih antarmuka (*interface ambiguity*) menjadi kejelasan operasional teknis yang siap dieksekusi (*action-ready*). |
-| Repertoire & language | Repertoire disesuaikan dengan latar pendengar: jargon ringkas bagi Naufal (`provisioning`, `passwd`, CLI), bahasa akuntabilitas bagi Dosen (kebijakan keamanan, integritas sistem), analogi instruksional ramah bagi Randy (langkah Terminal/PowerShell), dan visual headline bagi publik. |
+| Repertoire & language | Repertoire disesuaikan dengan latar pendengar: jargon ringkas bagi Naufal (`provisioning`, `passwd`, CLI), bahasa akuntabilitas bagi Jose (kebijakan keamanan, integritas sistem), analogi instruksional ramah bagi Randy (langkah Terminal/PowerShell), dan visual headline bagi publik. |
 | Response & adaptation | Adaptasi berbasis data umpan balik empiris dari audiens target (Randy), bukan sekadar intuisi pribadi. Celah ambiguitas antarmuka ditutup dengan menyertakan instruksi aplikatif spesifik. |
 | Agreement/action | Randy memahami instruksi secara akurat dan berhasil mempraktikkan penggantian password via SSH secara mandiri pada sesi simulasi. |
-| Relationship outcome | Membangun relasi profesional yang andal: praktikan merasa dipandu dengan empati dan dosen mendapatkan kepastian prosedur operasional lab yang rapi. |
+| Relationship outcome | Membangun relasi profesional yang andal: praktikan merasa dipandu dengan empati dan koordinator akademik mendapatkan kepastian prosedur operasional lab yang rapi. |
 
 ## Penggunaan AI
 
@@ -102,7 +102,7 @@ ChatGPT dimanfaatkan untuk mengevaluasi draf awal versi *Public* guna memastikan
 ## Feedback dan tindak lanjut
 
 **Feedback yang diterima:**
-1. Dosen Pengampu Lab: "Instruksi yang baik Agas. Pastikan asisten lab stand-by bagi mahasiswa yang terkendala jaringan lokal."
+1. Jose (Koordinator Divisi Akademik): "Instruksi yang baik Agas. Pastikan asisten lab stand-by bagi mahasiswa yang terkendala jaringan lokal."
 2. Randy (Praktikan): "Pemberian contoh nama aplikasi (PowerShell/Terminal) di revisi pesan sangat membantu kami yang belum terbiasa dengan SSH."
 
 **Adaptation/replay:** Menambahkan daftar pertanyaan umum (FAQ) kendala koneksi SSH pada tautan panduan praktikum.

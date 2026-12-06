@@ -1,8 +1,8 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -18,8 +18,109 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 - Options dan trade-off yang dibahas.
 - Agreement dengan owner/deadline serta bukti action atau review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 29 Oktober 2026, 15.00–15.40, Lab Jaringan Komputer, tiga hari sebelum batas pengumpulan tugas topologi dan subnetting.
+
+**Persons dan relationship:** Agas dan Owen (rekan sekelompok Jaringan Komputer), serta Naufal (asisten lab Jaringan Komputer). Hubungan setara sebagai rekan praktikum, dengan Naufal sebagai pemegang otoritas penggunaan lab dan penilaian kesiapan alat.
+
+**Objective dan initial state:** Mengubah keinginan Owen untuk "menyelesaikan tugas Jarkom" menjadi tindakan konkret yang dapat diperiksa. Initial state: Owen belum memasang Packet Tracer dan belum mengisi tabel VLSM; Agas sudah memiliki draf topologi tetapi belum diuji; Naufal dapat menyediakan lab hanya sampai pukul 17.00.
+
+## Evidence
+
+### Barrier dan authority map
+
+| Person | Barrier utama | Authority | State awal |
+|---|---|---|---|
+| Owen | Belum paham VLSM dan belum memasang Packet Tracer | Memutuskan bagian subnetting yang ia kerjakan | Menghindar, khawatir menjadi beban |
+| Agas | Topologi belum diuji dan waktu integrasi sempit | Menyusun topologi, dokumentasi, dan agenda kerja | Ingin bergerak, tetapi tergoda mengambil alih tugas Owen |
+| Naufal | Lab hanya tersedia sampai pukul 17.00 | Menyetujui penggunaan lab dan memeriksa kesiapan topologi | Mendukung, tetapi terikat waktu |
+
+### Options dan trade-off
+
+| Opsi | Kelebihan | Kekurangan | Risiko |
+|---|---|---|---|
+| A. Lab bersama Jumat 15.00–16.30 | Bukti pengujian langsung; Owen belajar sambil mengerjakan | Waktu lab terbatas | Topologi belum selesai saat lab tutup |
+| B. Remote Sabtu | Waktu lebih longgar | Owen harus memasang Packet Tracer sendiri | Instalasi gagal dan waktu habis |
+| C. Bagi tugas lalu integrasi Minggu | Cepat | Bukti belajar Owen tipis | Kesalahan integrasi tidak terdeteksi |
+
+Owen awalnya memilih opsi C dengan alasan "biar cepat selesai". Saya tidak langsung menyetujui karena opsi itu menghapus bagian yang justru perlu ia kuasai. Kami membahas trade-off antara kecepatan dan bukti belajar, lalu memilih opsi A dengan rencana cadangan.
+
+### Percakapan dan negosiasi
+
+::: {.evidence-block}
+Agas: "Wen, tugas Jarkom dikumpulkan Minggu. Bagian mana yang paling menahan kamu?"
+
+Owen: "Aku belum install Packet Tracer dan tabel VLSM-ku masih kosong. Kalau aku belajar dari nol, kayaknya nggak selesai. Kamu kerjakan topologinya, aku bantu tulis laporan saja?"
+
+Agas: "Itu barrier keterampilan dan alat, bukan kurang niat. Tapi kalau kamu hanya menulis laporan tanpa mengisi VLSM, bukti belajarmu tipis dan kamu tetap bergantung pada orang lain saat ujian. Aku butuh kamu mengisi tabel VLSM sendiri, lalu kita cek bareng. Aku pegang topologi. Fair?"
+
+Owen: "Fair. Tapi aku butuh tempat dan waktu untuk mencoba."
+
+Naufal: "Lab Jarkom bisa dipakai Jumat 15.00–16.30. Aku bisa review topologi pukul 16.30, tapi setelah 17.00 lab ditutup."
+
+Agas: "Berarti kita kunci Jumat 15.00–16.30. Owen membawa tabel VLSM, aku membawa file topologi. Kalau ping belum jalan pukul 16.15, kita turunkan topologi ke dua router supaya tetap ada bukti. Naufal, apakah kamu bisa mencatat hasil review?"
+
+Naufal: "Bisa. Kirim file sebelum pukul 14.00 Jumat agar aku bisa cek awal."
+
+Owen: "Setuju. Aku akan pasang Packet Tracer Kamis malam dan mencoba tiga soal VLSM."
+
+*Kontribusi saya:* Memisahkan barrier keterampilan dari motivasi, menolak solusi yang menghapus tanggung jawab Owen, lalu mengubah negosiasi menjadi komitmen dengan owner, deadline, dan stop rule.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+### Agreement eksplisit
+
+| Elemen | Isi |
+|---|---|
+| Scope | Topologi tiga router dan dua switch, tabel VLSM, laporan pengujian |
+| Owner | Owen: tabel VLSM dan instalasi; Agas: topologi dan integrasi; Naufal: review kesiapan |
+| Deadline | File dikirim 30 Oktober pukul 14.00; lab 15.00–16.30; laporan final 1 November |
+| Evidence | Tabel VLSM Owen, file topologi, tangkapan layar ping, catatan review Naufal |
+| Stop rule | Jika ping belum berhasil pukul 16.15, topologi disederhanakan menjadi dua router |
+| Review | 1 November 2026 pukul 19.00 |
+
+### Bukti action dan review
+
+- Owen mengirim tangkapan layar tabel VLSM yang ia isi sendiri pada 30 Oktober pukul 13.40.
+- Sesi lab berjalan 15.05–16.25; ping berhasil pada 16.08 setelah koreksi gateway.
+- Naufal mencatat dua temuan: gateway VLAN salah dan kabel trunk belum diberi label.
+- Laporan final memuat pembagian tugas dan bukti koreksi, bukan hanya hasil akhir.
+
+**Perubahan state:** Owen bergerak dari menghindar dan menawarkan peran pinggiran menjadi pemilik bagian VLSM yang dapat diperiksa. Saya bergerak dari kecenderungan mengambil alih menjadi penjaga batas tanggung jawab.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Owen dibaca sebagai rekan yang cemas terlihat tidak kompeten, bukan sebagai pemalas. Saya menolak memperkuat identitas "tidak bisa" dengan mengambil alih tugasnya. |
+| Objective & state | Objective berubah dari "tugas selesai" menjadi "tugas selesai dengan bukti belajar Owen". State Owen berubah dari avoidance menjadi ownership setelah barrier dipisahkan dari kemampuan. |
+| Repertoire & language | Menggunakan pertanyaan diagnostik, I-statement kebutuhan ("aku butuh kamu mengisi VLSM sendiri"), dan bahasa kontrak yang konkret. Saya menghindari nasihat panjang yang akan menempatkan saya sebagai pengajar. |
+| Response & adaptation | Saat Owen menawarkan opsi C, saya tidak menolak mentah-mentah; saya menjelaskan konsekuensi bukti belajar dan membuka opsi A. Saat Naufal memberi batas 17.00, saya menambahkan timebox dan stop rule. |
+| Agreement/action | Agreement memuat scope, owner, deadline, evidence, stop rule, dan review. Bukti action tersedia dalam bentuk tabel, tangkapan layar, dan catatan review. |
+| Relationship outcome | Owen merasa dituntut secara adil, bukan direndahkan. Naufal melihat kesepakatan mudah dipantau karena setiap orang memiliki bagian yang jelas. |
+
+## Penggunaan AI
+
+Tidak menggunakan AI dalam negosiasi maupun penyusunan agreement. Pengecekan akhir dilakukan dengan membaca ulang catatan lab Naufal dan file topologi.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+1. Owen: "Tabel VLSM-ku akhirnya terisi karena kamu memecahnya jadi langkah kecil, bukan langsung mengambil alih."
+2. Naufal: "Timebox pukul 16.15 menyelamatkan sesi. Kalau tidak, kita akan memaksakan topologi penuh sampai lab tutup."
+
+**Adaptation/replay:** Saya mempertahankan kebiasaan menawarkan stop rule sebelum sesi dimulai agar keputusan tidak diambil saat waktu sudah habis.
+
+**Next practice:** Menulis owner dan bukti action di awal negosiasi, bukan setelah tugas selesai.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Barrier Owen dipisahkan dari identitas dan kemampuan belajarnya |
+| Objective & State | 4 | Desire–action gap dan state avoidance diidentifikasi secara konkret |
+| Repertoire, Language & AI | 4 | Opsi, trade-off, dan I-statement kebutuhan dipakai tanpa menggurui |
+| Response & Adaptation | 4 | Batas waktu Naufal dan tawaran Owen diubah menjadi timebox serta stop rule |
+| Agreement, Action & Relationship | 3 | Agreement lengkap dan bukti action tersedia; review final masih menunggu laporan |
+
+**Total:** 19 / 20

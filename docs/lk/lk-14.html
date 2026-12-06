@@ -162,6 +162,15 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#panduan-operasional-prompt-berpusat-pada-manusia" id="toc-panduan-operasional-prompt-berpusat-pada-manusia" class="nav-link" data-scroll-target="#panduan-operasional-prompt-berpusat-pada-manusia">4. Panduan Operasional: Prompt Berpusat pada Manusia</a></li>
   <li><a href="#daftar-periksa-etika-the-final-gate" id="toc-daftar-periksa-etika-the-final-gate" class="nav-link" data-scroll-target="#daftar-periksa-etika-the-final-gate">5. Daftar Periksa Etika (The Final Gate)</a></li>
   <li><a href="#pernyataan-transparansi-sesuai-lampiran-e.7" id="toc-pernyataan-transparansi-sesuai-lampiran-e.7" class="nav-link" data-scroll-target="#pernyataan-transparansi-sesuai-lampiran-e.7">6. Pernyataan Transparansi (Sesuai Lampiran E.7)</a></li>
+  <li><a href="#isian-penerapan-spesifikasi-kopilot-untuk-laporan-normalisasi-erd" id="toc-isian-penerapan-spesifikasi-kopilot-untuk-laporan-normalisasi-erd" class="nav-link" data-scroll-target="#isian-penerapan-spesifikasi-kopilot-untuk-laporan-normalisasi-erd">7. Isian Penerapan: Spesifikasi Kopilot untuk Laporan Normalisasi ERD</a>
+  <ul class="collapse">
+  <li><a href="#identitas-pengguna-dan-konteks-komunikasi-1" id="toc-identitas-pengguna-dan-konteks-komunikasi-1" class="nav-link" data-scroll-target="#identitas-pengguna-dan-konteks-komunikasi-1">7.1 Identitas Pengguna dan Konteks Komunikasi</a></li>
+  <li><a href="#penerapan-matriks-lampu-lalu-lintas-risiko" id="toc-penerapan-matriks-lampu-lalu-lintas-risiko" class="nav-link" data-scroll-target="#penerapan-matriks-lampu-lalu-lintas-risiko">7.2 Penerapan Matriks Lampu Lalu Lintas Risiko</a></li>
+  <li><a href="#format-spesifikasi-kopilot-komunikasi" id="toc-format-spesifikasi-kopilot-komunikasi" class="nav-link" data-scroll-target="#format-spesifikasi-kopilot-komunikasi">7.3 Format Spesifikasi Kopilot Komunikasi</a></li>
+  <li><a href="#catatan-prompt-keluaran-dan-revisi-manusia" id="toc-catatan-prompt-keluaran-dan-revisi-manusia" class="nav-link" data-scroll-target="#catatan-prompt-keluaran-dan-revisi-manusia">7.4 Catatan Prompt, Keluaran, dan Revisi Manusia</a></li>
+  <li><a href="#daftar-periksa-etika-the-final-gate-1" id="toc-daftar-periksa-etika-the-final-gate-1" class="nav-link" data-scroll-target="#daftar-periksa-etika-the-final-gate-1">7.5 Daftar Periksa Etika (The Final Gate)</a></li>
+  <li><a href="#pernyataan-transparansi" id="toc-pernyataan-transparansi" class="nav-link" data-scroll-target="#pernyataan-transparansi">7.6 Pernyataan Transparansi</a></li>
+  </ul></li>
   </ul></li>
   </ul>
 </nav>
@@ -196,21 +205,21 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="identitas-pengguna-dan-konteks-komunikasi">1. Identitas Pengguna dan Konteks Komunikasi</h2>
 <p>Sebelum melibatkan AI, Anda harus memetakan tiga lapis keberadaan manusia (Source 1.7) untuk memastikan komunikasi tidak tereduksi menjadi sekadar data teknis.</p>
 <ul>
-<li><strong>Nama Pengguna:</strong> ________________________________________________</li>
-<li><strong>Nama Pribadi (Target):</strong> ________________________________________</li>
+<li><strong>Nama Pengguna:</strong> Agastya Tristan Dhaniswara (Agas), mahasiswa Semester 3 STI.</li>
+<li><strong>Nama Pribadi (Target):</strong> Naufal, asisten Lab Pemodelan Basis Data.</li>
 <li><strong>Domain Komunikasi (Source 1.9):</strong> (Pilih salah satu)
 <ul class="task-list">
 <li><label><input type="checkbox"><strong>Diri Sendiri (Intrapribadi):</strong> Percakapan batin dan refleksi.</label></li>
 <li><label><input type="checkbox"><strong>Keluarga dan Sahabat (Relasi Dekat):</strong> Kehadiran dan dukungan emosional.</label></li>
-<li><label><input type="checkbox"><strong>Rekan Kerja dan Pelanggan (Profesional):</strong> Penciptaan nilai dan koordinasi.</label></li>
+<li><label><input type="checkbox" checked=""><strong>Rekan Kerja dan Pelanggan (Profesional):</strong> Penciptaan nilai dan koordinasi.</label></li>
 <li><label><input type="checkbox"><strong>Tetangga dan Komunitas (Sosial/Kolektif):</strong> Deliberasi dan tindakan bersama.</label></li>
 <li><label><input type="checkbox"><strong>Dunia (Publik):</strong> Kontribusi gagasan dan dampak luas.</label></li>
 </ul></li>
 <li><strong>Analisis Tiga Lapis Komunikasi:</strong>
 <ul>
-<li><strong>Pribadi (Dignity &amp; History):</strong> Siapa target Anda sebagai manusia yang bernilai? Apa sejarah relasi atau janji sebelumnya (Source 3.5) yang harus tetap dihormati?</li>
-<li><strong>Kepribadian (Trends):</strong> Apa kecenderungan target (misal: analitis, ekspresif, atau reflektif) yang perlu Anda pertimbangkan dalam nada pesan?</li>
-<li><strong>Peran Naratif Anda:</strong> Tentukan peran Anda dalam situasi ini (misal: sebagai pemimpin tim yang tegas namun adil, atau sahabat yang mendengarkan tanpa menghakimi). <em>Tanggung jawab peran ini tidak dapat didelegasikan kepada AI.</em></li>
+<li><strong>Pribadi (Dignity &amp; History):</strong> Naufal adalah asisten yang sudah dua sesi mendampingi pilot <code>pg-session-guard</code>. Ia pernah menegaskan bahwa setiap klaim normalisasi harus punya functional dependency yang jelas. Sejarah relasi ini menuntut saya tidak menyerahkan keputusan teknis kepada AI dan tidak menyembunyikan bagian yang belum saya pahami.</li>
+<li><strong>Kepribadian (Trends):</strong> Naufal analitis, singkat, dan skeptis terhadap klaim tanpa bukti. Ia lebih menghargai pertanyaan yang tepat daripada penjelasan panjang.</li>
+<li><strong>Peran Naratif Anda:</strong> Saya berperan sebagai penyusun laporan yang harus menunjukkan kompetensi sendiri, bukan sebagai operator yang menyalin keluaran AI. <em>Tanggung jawab peran ini tidak dapat didelegasikan kepada AI.</em></li>
 </ul></li>
 </ul>
 <hr>
@@ -253,7 +262,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="instrumen-ii-format-spesifikasi-kopilot-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="instrumen-ii-format-spesifikasi-kopilot-komunikasi">3. Instrumen II: Format Spesifikasi Kopilot Komunikasi</h2>
-<p>Rancang penggunaan AI sebagai asisten (kopilot) dengan batasan yang tegas untuk melindungi integritas relasi.</p>
+<p>Rancang penggunaan AI sebagai asisten (kopilot) dengan batasan yang tegas untuk melindungi integritas relasi. <em>Isian lengkap untuk kasus laporan normalisasi ERD ada pada Bagian 7.3; butir di bawah dipertahankan sebagai kerangka instrumen.</em></p>
 <ul>
 <li><strong>Memori Relasi &amp; Shared History:</strong> Sebutkan poin-poin penting dari sejarah relasi atau janji sebelumnya (Source 14.12) yang tidak diketahui AI namun harus tetap tercermin dalam pesan.</li>
 <li><strong>Tujuan Transisi (TAIDA):</strong> Perubahan keadaan apa yang diinginkan?
@@ -266,14 +275,18 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 <li><strong>Peran AI (Pilih satu - Source 14.7):</strong>
 <ul class="task-list">
-<li><label><input type="checkbox">Cermin (Refleksi diri) | [ ] Pelatih (Latihan respons) | [ ] Penerjemah (Alih ragam bahasa)</label></li>
-<li><label><input type="checkbox">Kopilot (Penyusun draf) | [ ] Mediator (Pencari titik temu) | [ ] Agen Terdelegasi (Tugas terbatas)</label></li>
+<li><label><input type="checkbox" checked="">Cermin (Refleksi diri)</label></li>
+<li><label><input type="checkbox">Pelatih (Latihan respons)</label></li>
+<li><label><input type="checkbox">Penerjemah (Alih ragam bahasa)</label></li>
+<li><label><input type="checkbox">Kopilot (Penyusun draf)</label></li>
+<li><label><input type="checkbox">Mediator (Pencari titik temu)</label></li>
+<li><label><input type="checkbox">Agen Terdelegasi (Tugas terbatas)</label></li>
 </ul></li>
 <li><strong>Data Minimum:</strong> Informasi apa yang diberikan ke AI? <em>(Peringatan: Dilarang memasukkan data pribadi atau rahasia tanpa dasar sah sesuai Source E.7).</em></li>
 <li><strong>Kewenangan Keterlibatan AI:</strong>
 <ul class="task-list">
-<li><label><input type="checkbox">Hanya membantu struktur/kerangka berpikir.</label></li>
-<li><label><input type="checkbox">Memperluas kosakata/repertoar bahasa.</label></li>
+<li><label><input type="checkbox" checked="">Hanya membantu struktur/kerangka berpikir.</label></li>
+<li><label><input type="checkbox" checked="">Memperluas kosakata/repertoar bahasa.</label></li>
 <li><label><input type="checkbox">Menyusun draf sintesis pesan secara utuh.</label></li>
 </ul></li>
 <li><strong>Larangan (Prohibitions):</strong> AI dilarang menggunakan nada agresif, dilarang membuat janji palsu, dan dilarang memberikan penilaian karakter. <em>Ingat: AI tidak memikul tanggung jawab relasional—beban tanggung jawab tetap pada Anda (Source 14.14).</em></li>
@@ -297,20 +310,175 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="daftar-periksa-etika-the-final-gate">5. Daftar Periksa Etika (The Final Gate)</h2>
 <p>Gunakan daftar ini sebagai verifikasi akhir sebelum tombol “Kirim” ditekan.</p>
 <ul class="task-list">
-<li><label><input type="checkbox">Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? (Source E.1)</label></li>
-<li><label><input type="checkbox">Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada?</label></li>
-<li><label><input type="checkbox">Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori?</label></li>
-<li><label><input type="checkbox">Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)?</label></li>
-<li><label><input type="checkbox">Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI?</label></li>
+<li><label><input type="checkbox" checked="">Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? (Source E.1)</label></li>
+<li><label><input type="checkbox" checked="">Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada?</label></li>
+<li><label><input type="checkbox" checked="">Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori?</label></li>
+<li><label><input type="checkbox" checked="">Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)?</label></li>
+<li><label><input type="checkbox" checked="">Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI?</label></li>
 </ul>
 <hr>
 </section>
 <section id="pernyataan-transparansi-sesuai-lampiran-e.7" class="level2">
 <h2 class="anchored" data-anchor-id="pernyataan-transparansi-sesuai-lampiran-e.7">6. Pernyataan Transparansi (Sesuai Lampiran E.7)</h2>
 <p>Jika konteks profesional atau akademik menuntut transparansi, gunakan format standar berikut:</p>
-<p><em>“Draf pesan ini disusun dengan bantuan AI sebagai [Sebutkan Peran AI, misal: pelatih/penerjemah], namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada [Nama Pengguna].”</em></p>
+<p><em>“Draf pesan ini disusun dengan bantuan AI sebagai cermin reflektif, namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada Agastya Tristan Dhaniswara.”</em></p>
+<hr>
+</section>
+<section id="isian-penerapan-spesifikasi-kopilot-untuk-laporan-normalisasi-erd" class="level2">
+<h2 class="anchored" data-anchor-id="isian-penerapan-spesifikasi-kopilot-untuk-laporan-normalisasi-erd">7. Isian Penerapan: Spesifikasi Kopilot untuk Laporan Normalisasi ERD</h2>
+<p>Bagian ini menerapkan instrumen di atas pada satu konteks nyata: persiapan laporan normalisasi ERD mata kuliah Pemodelan Basis Data, 26 November 2026.</p>
+<section id="identitas-pengguna-dan-konteks-komunikasi-1" class="level3">
+<h3 class="anchored" data-anchor-id="identitas-pengguna-dan-konteks-komunikasi-1">7.1 Identitas Pengguna dan Konteks Komunikasi</h3>
+<ul>
+<li><strong>Nama Pengguna:</strong> Agastya Tristan Dhaniswara (Agas), mahasiswa Semester 3 STI.</li>
+<li><strong>Nama Pribadi (Target):</strong> Naufal, asisten Lab Pemodelan Basis Data yang memegang otoritas verifikasi query dan klarifikasi rubrik.</li>
+<li><strong>Domain Komunikasi (Source 1.9):</strong>
+<ul class="task-list">
+<li><label><input type="checkbox">Diri Sendiri (Intrapribadi)</label></li>
+<li><label><input type="checkbox">Keluarga dan Sahabat (Relasi Dekat)</label></li>
+<li><label><input type="checkbox" checked=""><strong>Rekan Kerja dan Pelanggan (Profesional):</strong> Penciptaan nilai dan koordinasi.</label></li>
+<li><label><input type="checkbox">Tetangga dan Komunitas (Sosial/Kolektif)</label></li>
+<li><label><input type="checkbox">Dunia (Publik)</label></li>
+</ul></li>
+<li><strong>Analisis Tiga Lapis Komunikasi:</strong>
+<ul>
+<li><strong>Pribadi (Dignity &amp; History):</strong> Naufal adalah asisten yang sudah dua sesi mendampingi pilot <code>pg-session-guard</code>. Ia pernah menegaskan bahwa setiap klaim normalisasi harus punya functional dependency yang jelas. Sejarah relasi ini menuntut saya tidak menyerahkan keputusan teknis kepada AI dan tidak menyembunyikan bagian yang belum saya pahami.</li>
+<li><strong>Kepribadian (Trends):</strong> Naufal analitis, singkat, dan skeptis terhadap klaim tanpa bukti. Ia lebih menghargai pertanyaan yang tepat daripada penjelasan panjang.</li>
+<li><strong>Peran Naratif Anda:</strong> Saya berperan sebagai penyusun laporan yang harus menunjukkan kompetensi sendiri, bukan sebagai operator yang menyalin keluaran AI. Tanggung jawab ini tidak dapat didelegasikan kepada AI.</li>
+</ul></li>
+</ul>
+</section>
+<section id="penerapan-matriks-lampu-lalu-lintas-risiko" class="level3">
+<h3 class="anchored" data-anchor-id="penerapan-matriks-lampu-lalu-lintas-risiko">7.2 Penerapan Matriks Lampu Lalu Lintas Risiko</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Warna/Tingkat Risiko</th>
+<th>Contoh Tugas pada Laporan Ini</th>
+<th>Tindakan yang Saya Ambil</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Hijau (Risiko Rendah)</strong></td>
+<td>Memeriksa tata bahasa, merapikan format tabel, merangkum ulang definisi 3NF dari catatan kuliah, atau membuat daftar pertanyaan belajar.</td>
+<td>AI boleh dipakai. Saya tetap membaca ulang hasilnya dan mencocokkannya dengan modul serta catatan kuliah sebelum masuk ke laporan.</td>
+</tr>
+<tr class="even">
+<td><strong>Kuning (Risiko Sedang)</strong></td>
+<td>Memeriksa apakah relasi <code>R(X, MK, D, RU)</code> memenuhi 3NF, meminta AI mengajukan pertanyaan tentang functional dependency, atau menyarankan pemecahan tabel.</td>
+<td>Saya menyamarkan nama dan NIM, hanya memberi skema dan FD, lalu memverifikasi setiap saran dengan modul serta meminta Naufal memeriksa. AI tidak boleh menjadi penentu akhir.</td>
+</tr>
+<tr class="odd">
+<td><strong>Merah (Risiko Tinggi)</strong></td>
+<td>Menilai benar/salah laporan, menulis query final tanpa pemeriksaan, memutuskan nilai, atau menengahi konflik dengan Randy/Naufal.</td>
+<td>AI tidak dipakai. Keputusan, query final, dan komunikasi relasional saya lakukan sendiri bersama Naufal.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="format-spesifikasi-kopilot-komunikasi" class="level3">
+<h3 class="anchored" data-anchor-id="format-spesifikasi-kopilot-komunikasi">7.3 Format Spesifikasi Kopilot Komunikasi</h3>
+<ul>
+<li><strong>Memori Relasi &amp; Shared History:</strong> Naufal pernah menolak klaim “sudah 3NF” yang tidak disertai FD. Randy pernah tergoda menempel keluaran AI langsung ke laporan. Saya berjanji menulis query final sendiri dan menjelaskan setiap klausa. Poin-poin ini tidak diketahui AI dan harus tercermin dalam pesan saya.</li>
+<li><strong>Tujuan Transisi (TAIDA):</strong>
+<ul>
+<li><strong>Target:</strong> Naufal, asisten Lab Pemodelan Basis Data.</li>
+<li><strong>Attention:</strong> Ia sudah sadar AI dapat menghasilkan teks cepat, tetapi belum melihat apakah saya benar-benar memahami normalisasi.</li>
+<li><strong>Interest:</strong> Saya menunjukkan bahwa AI dipakai sebagai <em>Socratic reviewer</em> yang mengajukan pertanyaan, bukan sebagai penulis jawaban.</li>
+<li><strong>Desire:</strong> Naufal menginginkan laporan yang dapat dipertanggungjawabkan dan query yang dapat ia uji, bukan teks yang terlihat rapi tetapi tidak jelas asalnya.</li>
+<li><strong>Action:</strong> Kami menyepakati satu sesi review 15 menit: saya menunjukkan FD, pemecahan tabel, dan query final; ia memeriksa dan mencatat koreksi.</li>
+</ul></li>
+<li><strong>Peran AI (Pilih satu - Source 14.7):</strong>
+<ul class="task-list">
+<li><label><input type="checkbox" checked=""><strong>Cermin (Refleksi diri):</strong> mengajukan pertanyaan tentang FD dan asumsi saya.</label></li>
+<li><label><input type="checkbox"><strong>Pelatih (Latihan respons):</strong> melatih saya menjawab keberatan tentang normalisasi.</label></li>
+<li><label><input type="checkbox">Penerjemah (Alih ragam bahasa)</label></li>
+<li><label><input type="checkbox">Kopilot (Penyusun draf)</label></li>
+<li><label><input type="checkbox">Mediator (Pencari titik temu)</label></li>
+<li><label><input type="checkbox">Agen Terdelegasi (Tugas terbatas)</label></li>
+</ul></li>
+<li><strong>Data Minimum:</strong> Saya hanya memberikan skema anonim <code>R(X, MK, D, RU)</code>, daftar FD (<code>MK → D</code>, <code>MK → RU</code>), dan pertanyaan. Saya tidak memberikan nama, NIM, email, nilai, atau isi laporan lengkap. Data pribadi tidak diperlukan untuk menguji logika normalisasi.</li>
+<li><strong>Kewenangan Keterlibatan AI:</strong>
+<ul class="task-list">
+<li><label><input type="checkbox" checked="">Hanya membantu struktur/kerangka berpikir.</label></li>
+<li><label><input type="checkbox" checked="">Memperluas kosakata/repertoar bahasa.</label></li>
+<li><label><input type="checkbox">Menyusun draf sintesis pesan secara utuh.</label></li>
+</ul></li>
+<li><strong>Larangan (Prohibitions):</strong> AI dilarang memberi nada agresif, membuat janji palsu, mengarang sitasi, menilai karakter Naufal atau Randy, menulis query final tanpa verifikasi, dan mengambil keputusan nilai.</li>
+<li><strong>Mitigasi Risiko:</strong> Setiap keluaran AI saya cocokkan dengan modul normalisasi dan catatan kuliah. Saya menjalankan query pada data contoh lokal, memeriksa hasilnya, lalu meminta Naufal menguji. Jika AI mengarang istilah atau FD, saya menolak dan mencatat alasannya.</li>
+<li><strong>Tinjauan Manusia:</strong> Saya membaca ulang laporan dengan suara keras, memeriksa setiap FD, dan menyerahkan query final kepada Naufal untuk diuji. Naufal memegang keputusan akhir untuk verifikasi query; AI tidak menandatangani atau mengirim apa pun.</li>
+</ul>
+</section>
+<section id="catatan-prompt-keluaran-dan-revisi-manusia" class="level3">
+<h3 class="anchored" data-anchor-id="catatan-prompt-keluaran-dan-revisi-manusia">7.4 Catatan Prompt, Keluaran, dan Revisi Manusia</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tujuan</th>
+<th>Prompt Kunci</th>
+<th>Keluaran AI yang Dipakai</th>
+<th>Keluaran yang Ditolak</th>
+<th>Pemeriksaan Manusia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Menguji apakah <code>R(X, MK, D, RU)</code> sudah 3NF</td>
+<td>“Bertindak sebagai <em>Socratic reviewer</em>. Jangan beri jawaban akhir. Ajukan satu pertanyaan setiap kali tentang FD berikut: <code>MK → D</code>, <code>MK → RU</code>. Data sudah dianonimkan.”</td>
+<td>AI bertanya apakah <code>D</code> dan <code>RU</code> bergantung pada seluruh key <code>(X, MK)</code> atau hanya pada <code>MK</code>. Pertanyaan ini membuat saya memeriksa ulang dependensi parsial.</td>
+<td>AI sempat menyarankan menambah kolom <code>id_laporan</code> sebagai solusi cepat. Saya tolak karena kolom itu tidak menyelesaikan dependensi dan tidak ada di ERD.</td>
+<td>Saya mencocokkan FD dengan modul, menyimpulkan <code>R</code> belum memenuhi 2NF karena <code>D</code> dan <code>RU</code> hanya bergantung pada <code>MK</code> (sehingga belum 3NF), lalu memecah menjadi <code>MK(MK, D, RU)</code> dan <code>KRS(X, MK)</code>. Naufal memeriksa hasilnya.</td>
+</tr>
+<tr class="even">
+<td>Menguji batas peran AI</td>
+<td>“Beri tiga alasan mengapa AI tidak boleh menulis query final laporan ini. Saya akan memverifikasi setiap alasan.”</td>
+<td>Tiga alasan: risiko sintaks halusinatif, hilangnya authorship, dan ketidakmampuan saya mempertahankan query saat ditanya.</td>
+<td>Saran agar AI “sekaligus membuat query final agar hemat waktu” saya tolak.</td>
+<td>Saya menulis query final sendiri, menjelaskan setiap klausa, dan menjalankannya pada data contoh. Naufal menguji query itu sebelum masuk laporan.</td>
+</tr>
+<tr class="odd">
+<td>Menguji keberatan</td>
+<td>“Bertindak sebagai cermin. Jangan beri jawaban. Ajukan tiga pertanyaan yang menguji keberatan: ‘AI bisa lebih cepat, kenapa tidak dipakai untuk seluruh laporan?’”</td>
+<td>Tiga pertanyaan yang membuat saya menyiapkan alasan batas tanggung jawab.</td>
+<td>Jawaban yang menggambarkan AI sebagai “pengganti asisten” saya tolak karena melanggar otoritas Naufal.</td>
+<td>Saya menulis jawaban sendiri: AI mempercepat pemeriksaan, tetapi keputusan dan tanggung jawab tetap pada saya dan Naufal.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Revisi manusia yang paling penting:</strong> AI awalnya menyarankan agar relasi dipecah berdasarkan <code>D</code> (dosen), bukan <code>MK</code> (mata kuliah). Saya menolak karena FD yang benar adalah <code>MK → D</code> dan <code>MK → RU</code>; memecah berdasarkan <code>D</code> akan menghasilkan tabel yang tidak sesuai dengan data. Saya memecah berdasarkan <code>MK</code>, lalu meminta Naufal memeriksa apakah pemecahan itu menghilangkan informasi. Ia menyatakan hasilnya dapat diuji, dan saya mencatat koreksi ini di laporan.</p>
+</section>
+<section id="daftar-periksa-etika-the-final-gate-1" class="level3">
+<h3 class="anchored" data-anchor-id="daftar-periksa-etika-the-final-gate-1">7.5 Daftar Periksa Etika (The Final Gate)</h3>
+<ul class="task-list">
+<li><label><input type="checkbox" checked="">Saya memegang tanggung jawab penuh atas dampak relasional dari laporan dan pesan ini.</label></li>
+<li><label><input type="checkbox" checked="">Saya memeriksa keluaran AI secara manual terhadap fakta, asumsi bias, dan ketepatan nada.</label></li>
+<li><label><input type="checkbox" checked="">Pesan ini menghormati Naufal sebagai pribadi dan pemegang otoritas, bukan sekadar kategori “asisten”.</label></li>
+<li><label><input type="checkbox" checked="">Saya tidak memakai AI untuk konflik personal, penilaian karakter, atau keputusan nilai.</label></li>
+<li><label><input type="checkbox" checked="">Saya menyamarkan nama, NIM, dan data sensitif sebelum memproses skema dengan AI.</label></li>
+</ul>
+</section>
+<section id="pernyataan-transparansi" class="level3">
+<h3 class="anchored" data-anchor-id="pernyataan-transparansi">7.6 Pernyataan Transparansi</h3>
+<blockquote class="blockquote">
+<p><em>“Draf pesan dan daftar pertanyaan ini disusun dengan bantuan AI sebagai cermin reflektif, namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada Agastya Tristan Dhaniswara. AI tidak menulis query final dan tidak menggantikan verifikasi Naufal sebagai asisten lab.”</em></p>
+</blockquote>
+<p><strong>Catatan verifikasi:</strong> Tidak ada data pribadi yang dimasukkan ke AI. Seluruh klaim normalisasi diperiksa terhadap modul, catatan kuliah, dan review Naufal. AI tidak dipakai untuk menilai kebenaran laporan atau mengambil keputusan nilai.</p>
 
 
+</section>
 </section>
 </section>
 

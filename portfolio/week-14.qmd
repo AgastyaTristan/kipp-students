@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -18,8 +18,114 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 26 November 2026, 15.00–16.15, Lab Pemodelan Basis Data, persiapan laporan normalisasi ERD.
+
+**Persons dan relationship:** Agas (penyusun ERD dan laporan), Naufal (asisten lab Basdat yang memegang otoritas penilaian), dan Randy (rekan kelompok yang membantu pengumpulan data). Hubungan kolaboratif dengan batas peran yang jelas.
+
+**Objective dan initial state:** Menggunakan AI sebagai *Socratic reviewer* untuk memeriksa apakah relasi `R(nim, nama_mk, dosen, ruang)` sudah 3NF, tanpa menyerahkan penulisan query final atau keputusan penilaian kepada AI. Initial state: Agas sudah memiliki tabel functional dependency sendiri, tetapi tergoda memakai AI untuk mempercepat; Randy ingin menempel output AI langsung ke laporan; Naufal waspada terhadap query yang tidak dapat dipertanggungjawabkan.
+
+## Evidence
+
+### Communication design
+
+| Tugas | AI role | Human responsibility |
+|---|---|---|
+| Menjelaskan ulang konsep normalisasi | Tutor | Memeriksa penjelasan dengan modul dan catatan kuliah |
+| Memeriksa ERD yang sudah saya buat | Reviewer | Membandingkan setiap asumsi dengan tabel functional dependency |
+| Menulis query final | Tidak digunakan | Agas menulis query dan menjelaskan setiap klausa |
+| Menilai kebenaran laporan | Tidak digunakan | Naufal memegang otoritas penilaian |
+| Menggantikan penjelasan ke Randy | Tidak digunakan | Agas menjelaskan alasan dan menjaga hubungan |
+
+### Prompt dan output
+
+::: {.evidence-block}
+**Prompt yang digunakan:**  
+"Bertindak sebagai reviewer, bukan penjawab. Jangan menulis query final. Ajukan maksimal tiga pertanyaan untuk menguji apakah relasi R(nim, nama_mk, dosen, ruang) sudah 3NF. Daftarkan functional dependency yang perlu saya periksa dan tandai asumsi yang tidak boleh kamu tambahkan."
+
+**Ringkasan output AI:**  
+AI menyatakan bahwa relasi tersebut belum 3NF karena ada transitive dependency `dosen → ruang`, lalu menyarankan dekomposisi menjadi `Dosen(dosen, ruang)` dan `Kuliah(nim, nama_mk, dosen)`. AI juga menuliskan contoh `CREATE TABLE` dengan `ON DELETE CASCADE` dan menyatakan, "struktur ini pasti sudah 3NF."
 :::
 
-{{< include ../includes/evidence-template.md >}}
+### Human revision
+
+| Output AI | Revisi manusia | Alasan |
+|---|---|---|
+| `dosen → ruang` | Ditolak sebagai asumsi | Tabel data tidak menunjukkan bahwa dosen selalu menempati ruang yang sama; ruang bergantung pada jadwal, bukan hanya dosen |
+| `Dosen(dosen, ruang)` | Tidak dipakai | Dekomposisi dibangun di atas asumsi yang tidak ada di data |
+| `ON DELETE CASCADE` | Diganti menjadi `ON DELETE RESTRICT` | Data laporan tidak boleh terhapus otomatis; integritas arsip lebih penting |
+| "Pasti sudah 3NF" | Diganti "kandidat 3NF, menunggu review Naufal" | AI tidak memiliki data lengkap dan tidak memegang otoritas penilaian |
+| Penjelasan transitive dependency | Diterima setelah dicek | Definisi sesuai modul dan dapat saya jelaskan ulang dengan kata sendiri |
+
+Saya lalu membuat tabel functional dependency sendiri:
+
+| Relasi | Functional dependency yang diperiksa | Keputusan |
+|---|---|---|
+| `R(nim, nama_mk, dosen, ruang)` | `nim, nama_mk → dosen, ruang` | Kandidat 3NF jika tidak ada dependensi lain |
+| `Dosen(dosen)` | Tidak ada atribut tambahan yang bergantung pada dosen | Tidak perlu dekomposisi baru |
+| `Jadwal(nama_mk, ruang, waktu)` | `nama_mk, waktu → ruang` | Perlu dipisahkan dari relasi utama |
+
+### Review Naufal dan respons Randy
+
+::: {.evidence-block}
+Naufal: "AI menambahkan dependensi yang tidak ada di datamu. Tabel FD-mu yang menjadi bukti. Dekomposisinya boleh dipakai, tetapi asumsi `dosen → ruang` harus dihapus."
+
+Agas: "Berarti saya salah kalau memakai output AI sebagai dasar dekomposisi tanpa mencocokkannya dengan data. Saya akan menulis ulang bagian normalisasi dan menandai setiap asumsi."
+
+Randy: "Aku hampir menempel query AI itu langsung ke laporan. Kalau tidak dicek, kita akan menjelaskan dependensi yang tidak ada saat presentasi."
+
+Agas: "Query final kita tulis sendiri. AI hanya boleh mengajukan pertanyaan; keputusan tetap di kita dan Naufal."
+
+*Kontribusi saya:* Menolak asumsi AI, mengubah query, dan menjaga agar Randy tidak menempel output tanpa verifikasi. Saya tidak menyalahkan Randy; saya menunjukkan akibatnya pada presentasi.
+:::
+
+### Privacy, authority, risk review
+
+| Elemen | Keputusan |
+|---|---|
+| Data yang dimasukkan | Hanya contoh anonim; tidak ada NIM, nama, nilai, atau data praktikan nyata |
+| Authority | Naufal memegang keputusan kelayakan laporan; AI tidak diberi authority |
+| Akurasi | Setiap functional dependency dicocokkan dengan tabel data dan modul |
+| Risiko utama | AI mengarang dependensi dan klaim "pasti 3NF" |
+| Mitigasi | Prompt melarang asumsi; tabel FD dibuat manual; review Naufal menjadi syarat |
+| Alasan tidak memakai AI lebih banyak | Volume data kecil, konteks akademik menuntut penalaran sendiri, dan kesalahan AI sulit terdeteksi jika tidak ada pembanding |
+
+**Perubahan state:** Randy bergerak dari "tempel saja output AI" menjadi "cek dulu dengan tabel FD". Naufal bergerak dari waspada terhadap penggunaan AI menjadi bersedia mereview hasil karena jejak revisinya tersedia.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | AI diposisikan sebagai alat bantu, bukan person atau pemegang authority. Naufal tetap asisten lab yang menilai; Randy tetap rekan yang perlu memahami alasan. |
+| Objective & state | Objective berubah dari "mempercepat laporan" menjadi "memverifikasi 3NF dengan bukti yang dapat dipertanggungjawabkan". State Randy dan Naufal berubah setelah human revision ditunjukkan. |
+| Repertoire & language | Prompt memakai batas peran eksplisit, larangan menulis query final, dan permintaan menandai asumsi. Bahasa ke Randy menjelaskan konsekuensi, bukan menyalahkan. |
+| Response & adaptation | Output AI yang salah tidak dihapus diam-diam; asumsi, query, dan klaim "pasti 3NF" direvisi serta dicatat. Review Naufal mengubah keputusan dekomposisi. |
+| Agreement/action | Randy setuju tidak menempel output AI; Naufal setuju mereview tabel FD; Agas menulis ulang laporan dengan jejak revisi. |
+| Relationship outcome | Kepercayaan Naufal meningkat karena Agas menunjukkan cara memeriksa, bukan hanya hasil. Randy merasa dilibatkan dalam verifikasi, bukan dipermalukan. |
+
+## Penggunaan AI
+
+AI digunakan sebagai *Socratic reviewer* dengan prompt yang membatasi peran. Output yang dipakai hanya pertanyaan dan penjelasan konsep yang sudah dicocokkan dengan modul. Output yang ditolak: asumsi `dosen → ruang`, dekomposisi turunannya, `ON DELETE CASCADE`, dan klaim "pasti 3NF". Tidak ada data pribadi yang dimasukkan. Keputusan akhir tetap pada Agas dan Naufal.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+1. Naufal: "Kamu tidak hanya menunjukkan output AI, tetapi juga asumsi yang kamu tolak. Itu yang membuat laporan bisa dipercaya."
+2. Randy: "Aku sekarang tahu kenapa query AI tidak bisa langsung ditempel. Presentasinya akan lebih aman."
+
+**Adaptation/replay:** Saya mempertahankan kebiasaan menulis tabel "output AI — revisi manusia — alasan" sebelum meminta review.
+
+**Next practice:** Menyatakan batas authority AI di awal prompt dan menandai setiap asumsi yang perlu diverifikasi manusia.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peran manusia dan AI dibedakan; Naufal tetap pemegang authority |
+| Objective & State | 4 | Tujuan verifikasi dan perubahan state Randy/Naufal jelas |
+| Repertoire, Language & AI | 4 | Prompt, output, revisi, privacy, dan alasan batas AI lengkap |
+| Response & Adaptation | 4 | Review Naufal dan kekhawatiran Randy mengubah laporan |
+| Agreement, Action & Relationship | 3 | Kesepakatan dan revisi tersedia; validasi akhir menunggu penilaian |
+
+**Total:** 19 / 20

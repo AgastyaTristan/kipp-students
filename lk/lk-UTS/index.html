@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ujian Tengah Semester (UTS) II-2100 Komunikasi Interpersonal dan Publik</title>
+<meta name="description" content="Ujian Tengah Semester (UTS) II-2100 Komunikasi Interpersonal dan Publik">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#ffffff; --panel:#ffffff; --fg:#1f2328; --muted:#59636e;
+  --border:#d1d9e0; --stripe:#f6f8fa; --code-bg:#eff1f3;
+  --link:#0969da; --accent:#8250df; --accent-bg:#fbefff;
+  --ok:#1a7f37; --ok-bg:#dafbe1; --warn:#9a6700; --warn-bg:#fff8c5;
+  --todo:#59636e; --todo-bg:#eaeef2;
+  --radius:8px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1117; --panel:#161b22; --fg:#e6edf3; --muted:#9198a1;
+    --border:#3d444d; --stripe:#161b22; --code-bg:#21262d;
+    --link:#4493f8; --accent:#d2a8ff; --accent-bg:#2d1b3d;
+    --ok:#3fb950; --ok-bg:#12261a; --warn:#d29922; --warn-bg:#2b2412;
+    --todo:#9198a1; --todo-bg:#21262d;
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+  font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.crumb{font-size:.8rem;color:var(--muted);margin-bottom:10px}
+.crumb span+span::before{content:"/";margin:0 8px;opacity:.6}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+.desc{color:var(--muted);margin:0 0 18px}
+
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.meta li{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);
+  background:var(--stripe);border:1px solid var(--border);border-radius:99px;padding:3px 11px}
+.meta b{color:var(--fg);font-weight:600}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 9px;
+  border-radius:99px;border:1px solid transparent;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--ok-bg);border-color:color-mix(in srgb,var(--ok) 30%,transparent)}
+.b-warn{color:var(--warn);background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
+.b-todo{color:var(--todo);background:var(--todo-bg);border-color:var(--border)}
+.b-accent{color:var(--accent);background:var(--accent-bg);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+
+nav.weeks{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:8px;margin:0 0 32px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.85rem}
+nav.weeks .lbl{color:var(--muted);padding:0 8px 0 6px;font-size:.75rem;
+  text-transform:uppercase;letter-spacing:.06em}
+nav.weeks a{padding:4px 10px;border-radius:6px;color:var(--fg);border:1px solid transparent}
+nav.weeks a:hover{background:var(--stripe);border-color:var(--border);text-decoration:none}
+nav.weeks a[aria-current]{background:var(--accent-bg);color:var(--accent);
+  border-color:color-mix(in srgb,var(--accent) 35%,transparent);font-weight:600}
+
+main h2{font-size:1.22rem;margin:34px 0 12px;padding-bottom:7px;
+  border-bottom:1px solid var(--border);letter-spacing:-.01em}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.03rem;margin:22px 0 8px}
+main p{margin:0 0 12px}
+main ul,main ol{margin:0 0 12px;padding-left:1.4em}
+main li{margin:3px 0}
+main strong{font-weight:650}
+main code{background:var(--code-bg);border-radius:5px;padding:.15em .38em;
+  font-size:.87em;font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
+
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);
+  margin:0 0 16px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:9px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+thead th{background:var(--stripe);font-weight:650;white-space:nowrap;color:var(--fg)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--stripe) 55%,transparent)}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.num{text-align:right}
+
+.evidence-block{border:1px solid var(--border);border-left:4px solid var(--accent);
+  background:var(--stripe);border-radius:var(--radius);padding:14px 18px;margin:0 0 16px}
+.evidence-block>p:first-child{margin-top:0}
+.evidence-block>p:last-child{margin-bottom:0}
+
+.callout{border:1px solid var(--border);border-left:4px solid var(--link);
+  background:var(--stripe);border-radius:var(--radius);padding:12px 18px;margin:0 0 18px}
+.callout .t{font-weight:650;display:block;margin-bottom:4px;color:var(--link)}
+
+.total{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:12px 18px;margin:20px 0 0;
+  font-size:1rem;font-weight:650;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.total span{color:var(--muted);font-weight:400;font-size:.85rem}
+.total em{font-style:normal;font-size:1.25rem;color:var(--accent)}
+
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+@media (max-width:600px){
+  .wrap{padding:24px 14px 48px}
+  h1{font-size:1.5rem}
+}
+@media print{
+  nav.weeks,.crumb,footer{display:none}
+  body{font-size:12px}
+  .wrap{max-width:none;padding:0}
+  .tw{overflow:visible}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><span>Lembar Kerja</span><span>UTS</span></nav>
+<nav class="weeks"><span class="lbl">Lembar Kerja</span><a href="../index.html">Indeks LK</a><a href="soal-uts.html">Soal UTS</a><a href="konsep-dan-strategi-uts-kipp-v2.html">Konsep dan strategi</a></nav>
+<h1>Ujian Tengah Semester (UTS) II-2100 Komunikasi Interpersonal dan Publik</h1>
+<main>
+<h2 id="pra-uts">Pra UTS</h2>
+<h3 id="mbti">MBTI</h3>
+<p>MBTI (Myers-Briggs Type Indicator) adalah <a href="https://id.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator">tes psikologi</a> yang digunakan untuk mengidentifikasi preferensi dasar manusia dalam melihat dunia dan mengambil keputusan. Tes ini membagi kepribadian ke dalam 16 tipe unik yang disimbolkan dengan kombinasi empat huruf. [1, 2] ### Empat Dimensi Utama MBTI Hasil empat huruf pada MBTI berasal dari kombinasi empat kategori sifat dasar berikut: [2]</p>
+<ul>
+<li>E (Extraversion) vs I (Introversion) — Cara Anda mendapatkan energi. Ekstrovert mendapat energi dari interaksi sosial, sedangkan introvert mendapat energi dari waktu sendiri. [1]</li>
+<li>S (Sensing) vs N (Intuition) — Cara Anda mengumpulkan informasi. Tipe sensing fokus pada fakta dan hal nyata, sedangkan intuition lebih suka pola dan kemungkinan abstrak. [1]</li>
+<li>T (Thinking) vs F (Feeling) — Cara Anda mengambil keputusan. Tipe thinking mengandalkan logika objektif, sedangkan feeling mempertimbangkan nilai dan perasaan orang lain. [1, 3]</li>
+<li>J (Judging) vs P (Perceiving) — Cara Anda merespons lingkungan luar. Tipe judging menyukai struktur dan rencana, sedangkan perceiving lebih fleksibel dan spontan. [1]</li>
+</ul>
+<h3 id="tipe-kepribadian">16 Tipe Kepribadian</h3>
+<p>Kombinasi dari empat skala di atas dikelompokkan ke dalam empat kelompok besar: [4]</p>
+<ul>
+<li>Analis: INTJ, INTP, ENTJ, ENTP</li>
+<li>Diplomat: INFJ, INFP, ENFJ, ENFP</li>
+<li>Pengawal / Sentinels: ISTJ, ISFJ, ESTJ, ESFJ</li>
+<li>Penjelajah / Explorers: ISTP, ISFP, ESTP, ESFP [4]</li>
+</ul>
+<p>Buat Makalah yang menjawab pertanyaan berikut ini.</p>
+<ol type="1">
+<li>Apa itu kategori personalitas MBTI dan apa pengaruh terhadap pola komunikasi yang efektif?</li>
+<li>Bagaimana cara efektif berkomunikasi dengan orang yang profil MBTI tertentu?</li>
+<li>Bagaimana cara mendeteksi profil MBTI lewat pola percakapan?</li>
+<li>Bagaimana Mendapat stimulasi atau event orang bertindak sesuai filter “SWOT Like” baik reflek, reaktif, responsif, atau apresiatif. SWOT ini ditentukan level persepsi, attitude, skill dan knowledge PASK. Bagaimana cara kita mengedukasi agar seseorang dengan profil tertentu bisa bertumbuh PASK</li>
+</ol>
+<p>Makalah dikumpulkan dalam bentuk file QMD di folder portfolio/UTS, dengan nama file: <code>paper.qmd</code>.</p>
+<h2 id="uts">UTS</h2>
+<div class="callout-note" title="Konsep dan Strategi UTS">
+<p>Untuk bisa mengerjakan UTS ini dengan hasil yang memuaskan, baca dokumen <a href="./konsep-dan-strategi-uts-kipp-v2.html">konsep UTS</a> sebelum mengerjakan UTS. Dokumen ini menjelaskan strategi dan konsep yang digunakan dalam UTS, termasuk bagaimana menilai evidence, adaptasi, dan feedback.</p>
+</div>
+<p>{{&lt; include “petunjuk-uts.md” &gt;}}</p>
+<p>{{&lt; include “soal-uts.qmd” &gt;}}</p>
+<p>{{&lt; include “../../includes/uts-penilaian.md” &gt;}}</p>
+</main>
+<footer>
+  <span>Agastya Tristan Dhaniswara &middot; 18225093 &middot; KIPP-2</span>
+  <span>Sumber: <code>lk/lk-UTS/index.qmd</code></span>
+</footer>
+</div>
+</body>
+</html>

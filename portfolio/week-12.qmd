@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -18,8 +18,142 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 12 November 2026, 16.30–17.30, Lab Jaringan Komputer, pertemuan komunitas praktikum Jaringan Komputer tentang jadwal perawatan perangkat lab.
+
+**Persons dan relationship:** Agas (fasilitator), Randy (praktikan kelompok pagi), Owen (praktikan kelompok sore), Naufal (asisten lab Jaringan Komputer), dan Jose (koordinator divisi akademik). Hubungan komunitas akademik dengan akses dan otoritas berbeda.
+
+**Objective dan initial state:** Menyepakati satu slot perawatan switch dan router yang tidak mengorbankan sesi praktikum, dengan pengumuman resmi dan mekanisme rollback. Initial state: Randy menolak perawatan pada jam praktikum karena konfigurasi pernah hilang; Owen menginginkan akses yang adil untuk kelompok sore; Naufal membutuhkan 90–120 menit; Jose menuntut kepastian jadwal dan komunikasi H-2.
+
+## Evidence
+
+### Community person map
+
+| Person | Fact yang dibawa | Story/value | Position awal |
+|---|---|---|---|
+| Randy (kelompok pagi) | Dua kali konfigurasi switch ter-reset saat sesi pagi | "Asisten sengaja mengulang dari awal" / praktikum tidak boleh terganggu | Tidak ada perawatan pada jam praktikum |
+| Owen (kelompok sore) | Lab hanya dapat dipakai setelah pukul 16.00 | "Lab Jarkom selalu rusak" / akses yang adil | Perawatan Jumat malam |
+| Naufal (asisten lab) | Perawatan membutuhkan 90–120 menit termasuk backup dan uji ulang | "Mahasiswa tidak membaca prosedur" / stabilitas dan keamanan | Butuh slot khusus tanpa praktikum |
+| Jose (koordinator akademik) | Jadwal praktikum sudah dipublikasikan | "Perubahan mendadak membuat panik" / kepastian dan komunikasi resmi | Pengumuman H-2 wajib |
+
+### Fact, story, value, dan position
+
+**Fact yang disepakati:** konfigurasi switch pernah ter-reset dua kali; lab memiliki sesi pagi dan sore; perawatan membutuhkan waktu; jadwal praktikum sudah diumumkan.
+
+**Story yang perlu dipisahkan dari fact:**
+- "Asisten sengaja mengulang dari awal" adalah tafsiran Randy, bukan fakta. Naufal menjelaskan bahwa reset terjadi karena konfigurasi tidak tersimpan setelah listrik padam.
+- "Lab Jarkom selalu rusak" adalah generalisasi Owen. Catatan lab menunjukkan dua insiden, bukan kerusakan permanen.
+
+**Value:** ketertiban jadwal, akses yang adil, keamanan perangkat, dan kepastian komunikasi.
+
+**Position:** Randy menginginkan larangan perawatan saat jam praktikum; Owen menginginkan slot Jumat malam; Naufal menginginkan waktu cukup; Jose menginginkan pengumuman resmi.
+
+### Tiga frames
+
+| Frame | Cara membingkai masalah | Efek pada percakapan |
+|---|---|---|
+| Keamanan | Perawatan mencegah konfigurasi hilang dan mempercepat pemulihan | Menyatukan semua pihak pada risiko teknis |
+| Keadilan akses | Setiap kelompok membutuhkan lab pada jam yang berbeda | Membuka pengalaman kelompok sore |
+| Kebersamaan belajar | Semua pihak ingin praktikum berjalan tanpa saling menyalahkan | Menurunkan nada tuduhan |
+
+Frame yang dipilih: **keadilan akses yang disertai kepastian jadwal**. Frame ini tidak menjadikan salah satu kelompok sebagai penyebab masalah.
+
+### Lima options
+
+| Opsi | Slot | Kelebihan | Kekurangan |
+|---|---|---|---|
+| A | Sabtu 08.00–10.00 | Tidak bentrok dengan jadwal kelas | Randy kehilangan waktu belajar pagi |
+| B | Jumat 17.00–19.00 | Setelah sesi terakhir; Naufal tersedia | Owen harus menunggu; risiko lelah |
+| C | Minggu 09.00–11.00 | Tidak ada praktikum | Akses lab terbatas; pengumuman mendadak |
+| D | Rolling per kelompok | Fleksibel | Sulit dikoordinasikan; beban asisten tinggi |
+| E | On-call tanpa jadwal | Tidak ada slot tetap | Tidak ada kepastian; risiko konfigurasi hilang lagi |
+
+### Deliberation evidence
+
+::: {.evidence-block}
+Agas: "Kita punya dua fakta: konfigurasi pernah hilang saat sesi pagi, dan lab hanya bisa dipakai sampai pukul 17.00. Saya ingin kita memilih slot yang tidak mengorbankan salah satu kelompok."
+
+Randy: "Pokoknya jangan jam praktikum. Kalau bisa Sabtu pagi."
+
+Owen: "Sabtu pagi aku kerja. Jumat malam lebih aman buat aku karena aku baru selesai kelas sore."
+
+Naufal: "Jumat 17.00–19.00 saya bisa, tapi harus ada backup konfigurasi sebelum perubahan dan uji koneksi setelahnya."
+
+Jose: "Jumat malam boleh, asal diumumkan H-2 dan tidak ada perubahan jam praktikum."
+
+Agas: "Berarti Jumat 17.00–19.00. Randy, kelompokmu tidak memakai lab Jumat malam, benar?"
+
+Randy: "Benar, kelompokku pagi. Tapi kalau perawatan molor, Sabtu pagi bisa terganggu."
+
+Agas: "Kita pasang stop rule: pukul 18.45 harus rollback jika uji koneksi belum stabil. Backup konfigurasi disimpan Naufal. Jose mengumumkan H-2. Apakah semua bisa menerima?"
+
+Owen: "Bisa."
+
+Naufal: "Bisa, dengan catatan aku mengirim status selesai ke grup."
+
+Jose: "Bisa. Aku akan menulis pengumuman dan menyebutkan kontak darurat."
+
+Randy: "Aku tetap lebih suka Sabtu pagi, tapi aku bisa menerima Jumat malam asal rollback-nya jelas."
+
+*Kontribusi saya:* Memisahkan fakta dari tuduhan, mengubah pilihan dari "siapa yang menang" menjadi "slot mana yang paling sedikit merugikan", dan menutup dengan safeguard yang dapat diperiksa.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+### Sufficient agreement dan dissent
+
+**Sufficient agreement:** empat dari empat peserta menyetujui pilot Jumat 17.00–19.00. Randy menyatakan **specific dissent**: ia tetap menganggap Sabtu pagi lebih aman untuk kelompoknya, tetapi menerima pilot dengan syarat rollback pukul 18.45. Dissent dicatat dalam pengumuman, bukan dihapus.
+
+**Safeguard:**
+- Backup konfigurasi sebelum perubahan, disimpan dengan nama tanggal.
+- Rollback maksimal 10 menit jika uji koneksi gagal.
+- Tidak ada data pribadi mahasiswa yang dibuka saat perawatan.
+- Pengumuman H-2 melalui Jose dan grup praktikum.
+- Kontak darurat Naufal aktif selama 17.00–19.00.
+- Review terbuka setelah dua sesi, 26 November 2026.
+
+### Collective action dan review plan
+
+| Action | Owner | Deadline | Evidence |
+|---|---|---|---|
+| Pengumuman H-2 | Jose | 18 November 2026 | Tangkapan layar pengumuman |
+| Backup konfigurasi | Naufal | 20 November pukul 17.00 | Nama file backup |
+| Pilot perawatan | Naufal dan Agas | 20 November 17.00–19.00 | Log uji koneksi dan rollback |
+| Kumpulan keluhan | Randy dan Owen | 24 November 2026 | Catatan anonim |
+| Review | Agas | 26 November 2026 | Ringkasan dan keputusan lanjut |
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Randy dibaca sebagai pihak yang pernah dirugikan dan protektif terhadap jam praktikum; Owen sebagai pihak dengan akses terbatas; Naufal sebagai operator yang menanggung risiko teknis; Jose sebagai penjaga kepastian komunikasi. |
+| Objective & state | Objective bergeser dari "memilih jadwal" menjadi "menyepakati jadwal, safeguard, dan review". State Randy bergerak dari penolakan menjadi dissent yang tercatat; Owen dari generalisasi menjadi usulan konkret; Naufal dari waspada menjadi pemilik prosedur rollback. |
+| Repertoire & language | Menggunakan pemisahan fact–story, tiga frames, round-robin, dan bahasa safeguard. Saya tidak memakai voting di awal karena pengalaman kelompok sore belum terdengar. |
+| Response & adaptation | Saat Randy menolak Jumat, saya tidak memaksakan consensus; saya menanyakan dampaknya dan menambahkan rollback. Saat Naufal menyebut risiko listrik, saya mengubah solusi dari "jadwal saja" menjadi "backup dan rollback". |
+| Agreement/action | Empat peserta menyetujui pilot, dissent dicatat, safeguard dan owner jelas, review dua minggu kemudian. |
+| Relationship outcome | Komunitas memiliki keputusan yang dapat diperiksa tanpa menjadikan salah satu kelompok sebagai pihak yang kalah. Randy dan Owen tetap dapat menyampaikan keberatan mereka. |
+
+## Penggunaan AI
+
+Tidak menggunakan AI dalam fasilitasi maupun penyusunan pengumuman. Ringkasan rapat diperiksa ulang bersama Jose sebelum dipublikasikan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:**
+1. Jose: "Pengumuman yang menyebut dissent dan rollback membuat orang lebih percaya, bukan merasa dipaksa."
+2. Naufal: "Backup dan rollback adalah bagian yang paling penting, bukan jamnya. Kamu menangkap itu."
+
+**Adaptation/replay:** Saya mempertahankan kebiasaan menulis safeguard dan dissent di pengumuman, bukan hanya keputusan akhir.
+
+**Next practice:** Menyediakan catatan anonim sebelum deliberation agar pihak yang paling terdampak tidak harus berbicara paling awal.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Empat person dengan akses dan pengalaman berbeda dipetakan |
+| Objective & State | 4 | Fact, story, value, position, dan perubahan state dibedakan |
+| Repertoire, Language & AI | 3 | Tiga frames dan lima opsi dipakai; masih perlu memperkuat peran pihak yang diam |
+| Response & Adaptation | 4 | Penolakan Randy dan risiko Naufal mengubah desain safeguard |
+| Agreement, Action & Relationship | 3 | Agreement dan action jelas; review masih menunggu pelaksanaan |
+
+**Total:** 18 / 20

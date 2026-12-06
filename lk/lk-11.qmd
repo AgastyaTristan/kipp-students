@@ -9,20 +9,21 @@ title: "Lembar Kerja Bab 11"
 ---
 
 ## 👥 Identitas Simulasi & Kelompok
-* **Nama Projek/Skenario Kasus:** [Contoh: Modernisasi Sistem Layanan Kantin Kampus]
-* **Nama Kelompok / Kelas:** ________________________ / __________
+* **Nama Projek/Skenario Kasus:** Penentuan scope tugas besar OOP: core, file I/O, dan peran demo
+* **Nama Kelompok / Kelas:** Kelompok OOP Semester 3 / KIPP-2
+* **Tanggal Simulasi:** 5 November 2026, 13.00–14.00, Lab OOP
 * **Anggota Kelompok & Peran yang Dimainkan:**
-  1. ________________________ (Peran: Fasilitator / Moderator Meja Bundar)
-  2. ________________________ (Peran: Pemangku Kepentingan A - ________________________)
-  3. ________________________ (Peran: Pemangku Kepentingan B - ________________________)
-  4. ________________________ (Peran: Pemangku Kepentingan C - ________________________)
-  5. ________________________ (Peran: Pemangku Kepentingan D - ________________________)
-  6. ________________________ (Peran: Pemangku Kepentingan E - ________________________)
+  1. Agas (Peran: Fasilitator / Moderator Meja Bundar)
+  2. Ariya (Peran: Pemangku Kepentingan A — pemegang class diagram dan core OOP)
+  3. Owen (Peran: Pemangku Kepentingan B — pemegang modul file I/O)
+  4. Randy (Peran: Pemangku Kepentingan C — pemegang test case dan demo)
+  5. Naufal (Peran: Pemangku Kepentingan D — asisten lab OOP dan pemegang batas rubrik)
+  6. Jose (Peran: Pemangku Kepentingan E — koordinator akademik yang menjaga tenggat; diperankan dalam simulasi)
 
 ---
 
 ## 🎯 Esensi Pembelajaran Bab 11
-Di dunia kerja nyata, keputusan besar tidak pernah terjadi dalam ruang hampa satu-lawan-satu. Anda akan berhadapan dengan **jaring pemangku kepentingan (stakeholders)** yang memiliki posisi, batasan wewenang, kendala, dan nilai batin yang saling bertabrakan. 
+Di dunia kerja nyata, keputusan besar tidak pernah terjadi dalam ruang hampa satu-lawan-satu. Anda akan berhadapan dengan **jaring pemangku kepentingan (stakeholders)** yang memiliki posisi, batasan wewenang, kendala, dan nilai batin yang saling bertabrakan.
 
 Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliberasi**—sebuah proses komunikasi kolaboratif untuk mencari tindakan bersama secara jujur, bertanggung jawab, dan bermartabat, alih-alih melakukan debat kusir demi mencari siapa yang menang atau kalah.
 
@@ -35,11 +36,11 @@ Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliber
 
 | Pemangku Kepentingan | 🛑 POSISI (Tuntutan Kaku/Solusi Sepihak yang Disuarakan) | 🔑 KEPENTINGAN (Kebutuhan Batin, Rasa Aman, atau Harapan Nyata) | ⚠️ KENDALA & BATASAN (Wewenang, Anggaran, Waktu, Aturan) | 💎 NILAI (Mengapa masa depan ini berharga bagi perannya?) | 📈 Keadaan TAIDA Awal (T / A / I / D / A)* |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **A: Pengguna** *(Contoh: Mahasiswa)* | "Semua pemesanan harus digital, cepat, dan ada diskon promo lewat aplikasi." | Kecepatan antrean pada jam makan siang; kepastian mendapatkan porsi makanan. | Uang saku harian terbatas; kuota internet tidak stabil di area kantin bawah. | Kepastian waktu agar tidak terlambat masuk kuliah berikutnya. | **Interest (I)** *(Sangat tertarik solusi digital tapi belum berkomitmen)* |
-| **B: Pelaksana** *(Contoh: Pemilik Warung)* | "Tetap pakai sistem tunai biasa. Jangan pakai sistem baru yang bikin pusing." | Beban kerja harian tetap terkendali; tidak kehilangan pelanggan karena gaptek. | Harus memasak sekaligus melayani kasir; modal harian harus cair tunai hari itu juga. | Ketenangan kerja dan kelangsungan pendapatan harian warung. | **Attention (A)** *(Sadar antrean adalah masalah, tapi skeptis pada solusi digital)* |
-| **C: Tim Teknis** *(Contoh: Developer Sistem)* | "Aplikasi harus rilis penuh minggu depan dengan database terpusat." | Sistem berjalan andal, tanpa bug, dan arsitektur data aman terkendali. | Waktu pengembangan sangat mepet; keterbatasan server lokal kampus. | Reputasi profesional dan keandalan sistem yang mereka rancang. | **Desire (D)** *(Sangat ingin sistem segera dipakai penuh)* |
-| **D: Pengelola** *(Contoh: Manajemen Kampus)* | "Sistem baru wajib memotong biaya sewa kantin 5% sebagai retribusi." | Laporan keuangan kantin transparan dan akuntabel; ketertiban area kampus terjaga. | Terikat aturan birokrasi kampus; harus menjaga stabilitas sosial kantin. | Transparansi tata kelola dan reputasi kampus yang modern. | **Attention (A)** *(Sadar perlunya efisiensi, tapi hati-hati pada gejolak sosial)* |
-| **E: Pihak Terdampak** *(Contoh: Kasir Manual)* | "Batalkan sistem otomatisasi pemesanan." | Keamanan pekerjaan; rasa dihargai oleh lingkungan tempat bekerja selama bertahun-tahun. | Kurang memiliki keahlian teknis komputerisasi; usia produktif terbatas. | Jaminan mata pencaharian untuk menghidupi keluarga. | **Target (T)** *(Defensif; merasa terancam dan tidak dilibatkan sejak awal)* |
+| **A: Ariya** *(pemegang core OOP)* | "Core OOP saja, jangan tambah file I/O. Kita tidak punya waktu untuk fitur tambahan." | Ingin core selesai dan ia benar-benar memahami setiap baris kode; takut ditinggal sendirian menyelesaikan bagian yang belum jadi. | Waktu empat hari, beban tugas Basdat, dan class diagram yang masih memiliki method belum diimplementasikan. | Rasa aman karena kompetensi inti dikuasai dan hasil karyanya dapat dipertanggungjawabkan. | **Desire (D)** *(ingin selesai, tetapi perlu jaminan core tidak melebar)* |
+| **B: Owen** *(pemegang file I/O)* | "Harus ada file I/O supaya presentasi tidak membosankan dan nilainya kuat." | Ingin hasil yang terlihat berbeda dan peran yang diakui; khawatir presentasi core saja terasa datar. | Belum pernah memakai file I/O di C++ dan waktu belajar terbatas. | Pengakuan atas kontribusi dan kesempatan belajar yang terlihat oleh penilai. | **Interest (I)** *(tertarik pada gagasan, belum melihat jalur belajar yang aman)* |
+| **C: Randy** *(pemegang test case dan demo)* | "Aku mau bagian login atau menu, jangan cuma jadi tester." | Ingin peran yang bermakna dan bukti kontribusi yang terlihat, bukan pekerjaan pinggiran. | Belum menguasai pointer dan struktur class; waktu terbatas karena tugas Jarkom. | Rasa dihargai sebagai anggota kelompok dan bukti bahwa perannya penting. | **Attention (A)** *(sadar ingin berkontribusi, tetapi belum melihat peran yang cocok)* |
+| **D: Naufal** *(asisten lab/rubrik)* | "Core wajib; file I/O bonus terbatas. Login tidak diminta rubrik." | Ingin penilaian yang dapat diverifikasi, lab yang siap, dan mahasiswa tidak mengejar fitur di luar rubrik. | Waktu review terbatas dan aturan penggunaan lab. | Keadilan penilaian dan standar akademik yang dapat dipertanggungjawabkan. | **Desire (D)** *(ingin scope jelas dan dapat diperiksa)* |
+| **E: Jose** *(koordinator akademik)* | "Tenggat tetap. Jangan ada perubahan scope yang membuat pengumpulan mundur." | Ingin jadwal yang dapat diprediksi dan tidak ada permintaan perpanjangan mendadak. | Kalender akademik resmi dan komunikasi ke kelas. | Akuntabilitas dan kepercayaan bahwa tenggat dihargai. | **Attention (A)** *(sadar scope perlu dibatasi, tetapi belum melihat mekanisme keputusannya)* |
 
 *\*Keterangan Keadaan TAIDA Awal:*
 * **Target (T):** Belum tahu atau menolak berkomunikasi.
@@ -59,10 +60,11 @@ Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliber
 3. *"Adakah kekhawatiran mengenai risiko, biaya, atau usaha ekstra yang belum sempat Anda suarakan kepada kami?"*
 
 ### **Catatan Temuan Kepentingan Tersembunyi (Diisi oleh Fasilitator):**
-* **Temuan pada Pemilik Warung:** Keberatan mereka bukan pada digitalisasinya, melainkan ketakutan jika uang hasil penjualan ditahan sistem selama berminggu-minggu, padahal mereka butuh modal tunai setiap pagi untuk membeli bahan masakan segar di pasar.
-* **Temuan pada Kasir Manual:** Ketakutan batin terdalam mereka adalah di-PHK (kehilangan pekerjaan) akibat digantikan oleh mesin otomatis, bukan karena mereka menolak teknologi.
-* **Temuan lainnya:** __________________________________________________________________________________________
-  __________________________________________________________________________________________
+* **Temuan pada Ariya:** Tuntutan "core saja" bukan penolakan terhadap file I/O. Ia takut ditinggal sendirian menyelesaikan core yang belum lulus test, lalu file I/O menambah beban tanpa ada yang membantu. Kebutuhannya adalah **kepastian bahwa core dibekukan dan diselesaikan lebih dulu**.
+* **Temuan pada Owen:** Ia tidak sekadar ingin fitur tambahan. Ia takut perannya tidak terlihat dan presentasi dinilai datar. Kebutuhannya adalah **jalur belajar file I/O yang aman dan peran yang diakui**, bukan memenangkan fitur.
+* **Temuan pada Randy:** Ia menolak label "tester" karena merasa pekerjaan itu tidak terlihat. Kebutuhannya adalah **deliverable yang memiliki nama dan panggung**, misalnya test case dan segmen demo.
+* **Temuan pada Naufal:** Kekhawatirannya bukan sekadar aturan, tetapi **bukti penilaian yang tidak bisa diverifikasi**. Ia ingin setiap klaim dipetakan ke rubrik dan lab tidak dipakai di luar kesepakatan.
+* **Temuan pada Jose:** Ia tidak menentang ide, tetapi takut **perubahan scope mendadak** merusak jadwal kelas. Kebutuhannya adalah tanggal keputusan yang pasti dan komunikasi resmi.
 
 ---
 
@@ -70,15 +72,16 @@ Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliber
 *Petunjuk: Di tahap ini, seluruh anggota kelompok dilarang keras mengkritik, memotong, atau menilai kelayakan ide yang masuk. Tuliskan sebanyak mungkin alternatif solusi kreatif yang mampu mempertemukan kepentingan-kepentingan yang tampaknya bertolak belakang di atas.*
 
 ### **Kotak Pasir Ide (Ideation Sandbox)**
-* **Ide Alternatif 1 (Menjembatani Pemilik Warung & Mahasiswa):** 
-  Sistem pembayaran digital dikonfigurasi agar melakukan transfer otomatis (*auto-settlement*) langsung ke rekening pemilik warung setiap pukul 17.00 WIB, sehingga mereka tetap memiliki modal tunai untuk pasar esok pagi.
-* **Ide Alternatif 2 (Menjembatani Kasir Manual & Otomatisasi):**
-  Kasir manual tidak diberhentikan, melainkan dialihfungsikan menjadi *Duta Layanan Kantin* yang bertugas memandu mahasiswa senior atau tamu yang belum terbiasa menggunakan aplikasi mandiri, sekaligus mengelola titik bantuan fisik (*helpdesk*).
-* **Ide Alternatif 3 (Menjembatani Developer & Keterbatasan Server):**
-  Rilis sistem dilakukan secara bertahap (*phased roll-out*). Minggu pertama diuji coba hanya pada 2 warung makan terbesar, sembari tim teknis menstabilkan server sebelum diterapkan ke seluruh kantin kampus.
-* **Ide Alternatif 4 (Tulis Ide Orisinal Kelompok Anda):**
-  __________________________________________________________________________________________
-  __________________________________________________________________________________________
+* **Ide Alternatif 1 (Menjembatani Ariya & Owen):**
+  Scope bersyarat: core wajib lulus test pada Rabu pukul 22.00; file I/O hanya dikerjakan pada Kamis jika core sudah lulus. Dengan begitu Ariya mendapat kepastian core, dan Owen tetap punya jalur belajar file I/O tanpa mengorbankan syarat penilaian.
+* **Ide Alternatif 2 (Menjembatani Randy & Kebutuhan Peran Terlihat):**
+  Randy tidak mengerjakan login, tetapi memegang **test case dan skrip demo**. Ia tampil membawakan segmen demo selama tiga menit, sehingga perannya terlihat tanpa menambah fitur di luar rubrik.
+* **Ide Alternatif 3 (Menjembatani Naufal & Keterbatasan Review):**
+  Setiap artefak dipetakan ke empat pilar OOP (inheritance, polymorphism, encapsulation, dan program yang dapat didemokan). Naufal hanya me-review peta rubrik selama 15 menit, bukan membaca seluruh kode.
+* **Ide Alternatif 4 (Menjembatani Jose & Kepastian Tenggat):**
+  Tetapkan satu tanggal keputusan scope (Kamis pukul 12.00) dan satu stop rule: jika core belum lulus pada Rabu pukul 22.00, file I/O dibatalkan tanpa perpanjangan tenggat. Jose mendapat kepastian jadwal, kelompok mendapat batas yang jelas.
+* **Ide Alternatif 5 (Menjembatani Demo & Risiko Integrasi):**
+  File I/O dikerjakan di branch terpisah dan hanya di-merge jika core lulus. Demo utama tetap berjalan dari branch core, sehingga risiko fitur tambahan tidak menjatuhkan program yang dinilai.
 
 ---
 
@@ -89,11 +92,12 @@ Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliber
 
 | SIAPA (Penanggung Jawab Utama) | MELAKUKAN APA (Tindakan Spesifik & Jelas) | KAPAN (Tenggat Waktu Konkret) | PRASYARAT & SYARAT (Sumber daya/kondisi yang harus ada) | UKURAN SELESAI (Kapan tugas ini dinyatakan 100% tuntas?) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Pihak A (Mahasiswa)** | Melakukan kampanye sosialisasi penggunaan aplikasi mandiri di kalangan mahasiswa. | Minggu ke-12 s.d. Minggu ke-13 | Disediakan materi infografis siap sebar oleh tim teknis. | 80% mahasiswa aktif mengetahui tata cara memesan lewat aplikasi. |
-| **Pihak B (Pemilik Warung)** | Memasang QR-Code pembayaran di meja saji dan mengikuti pelatihan operasional 1 jam. | Hari Jumat, Minggu ke-12 | Didampingi oleh asisten mahasiswa saat transaksi pertama. | Berhasil melayani 5 transaksi digital berturut-turut tanpa kendala. |
-| **Pihak C (Tim Teknis)** | Mengonfigurasi modul transfer harian otomatis (*auto-disbursement*) pukul 17.00 WIB. | Hari Rabu, Minggu ke-12 | Rekening bank seluruh pemilik warung telah terverifikasi. | Transfer uji coba senilai Rp10.000 sukses mendarat di rekening semua warung. |
-| **Pihak D (Manajemen)** | Menerbitkan surat keputusan pengalihan peran kasir manual menjadi Duta Layanan Kantin. | Hari Senin, Minggu ke-12 | Draf peran baru telah disetujui oleh perwakilan staf kantin. | Dokumen keputusan ditandatangani oleh Rektorat/Dekanat. |
-| **Pihak E (Staf/Kasir)** | Mengikuti pelatihan kepanduan sistem dan mengelola meja bantuan fisik (*helpdesk*). | Hari Sabtu, Minggu ke-12 | Disediakan modul panduan bergambar yang sederhana oleh tim teknis. | Kasir siap bertugas di pos bantuan fisik sejak hari pertama peluncuran. |
+| **A: Ariya** | Menyelesaikan class diagram dan implementasi core OOP, lalu menjalankan test empat pilar. | Rabu, 11 November 2026, pukul 22.00. | Class diagram final dan branch core yang dapat dikompilasi. | Empat pilar OOP lulus test; log test dan riwayat commit tersedia. |
+| **B: Owen** | Mengerjakan branch file I/O hanya jika core lulus; menyiapkan satu alur baca-tulis sederhana untuk demo. | Kamis, 12 November 2026, pukul 12.00 (keputusan lanjut/batal). | Core lulus test Rabu pukul 22.00; branch core sudah stabil. | Branch file I/O dapat dikompilasi dan dijalankan; jika core tidak lulus, branch tidak di-merge dan keputusan dicatat. |
+| **C: Randy** | Menyusun lima test case dan skrip demo tiga menit untuk segmen presentasi. | Rabu, 11 November 2026, pukul 22.00. | API/core dari Ariya dan skenario demo dari Agas. | Lima test case berjalan; skrip demo diuji sekali di depan kelompok. |
+| **D: Naufal** | Memeriksa peta rubrik dan kesiapan lab untuk demo. | Kamis, 12 November 2026, pukul 13.00. | Artefak Ariya, Owen, dan Randy dikirim sebelum pukul 12.00. | Catatan review tertulis: setiap artefak dipetakan ke empat pilar OOP; lab siap dipakai. |
+| **E: Jose** | Mengumumkan tanggal keputusan scope dan menegaskan tidak ada perpanjangan tenggat kecuali force majeure. | Kamis, 12 November 2026, pukul 10.00. | Keputusan scope dari fasilitator dan kesepakatan kelompok. | Pengumuman terkirim ke kelas dan tercatat di grup; tidak ada permintaan perpanjangan setelahnya. |
+| **Fasilitator: Agas** | Mengintegrasikan branch, menyusun dokumentasi, dan memimpin review keputusan. | Kamis, 12 November 2026, pukul 12.30. | Semua branch dan catatan review tersedia. | Program utama dapat dibangun; dokumentasi memuat pembagian tugas, dissent, dan bukti test. |
 
 ---
 
@@ -101,27 +105,28 @@ Lembar kerja ini dirancang untuk melatih kemampuan Anda dalam memimpin **Deliber
 *Petunjuk: Negosiasi yang bertanggung jawab dan ksatria diukur melalui dua jalur yang seimbang. Setiap anggota kelompok memberikan penilaian mandiri (Skala 1 - 5) setelah simulasi berakhir.*
 
 ### **1. JALUR TUGAS (Apakah target tindakan tercapai secara efektif?)**
-*   **Skor Kelompok (1 s.d. 5):** _____ / 5
-*   *Bukti Nyata:* Apakah kesepakatan yang tertulis di Bagian 4 benar-benar operasional, realistis, dan menyelesaikan masalah nyata di lapangan secara objektif? Jelaskan buktinya:
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
+*   **Skor Kelompok (1 s.d. 5):** **4** / 5
+*   *Bukti Nyata:* Kesepakatan di Bagian 4 operasional: setiap pihak memiliki owner, tenggat, prasyarat, dan ukuran selesai. Core dilindungi sebagai syarat penilaian, file I/O memiliki jalur bersyarat, dan Randy memperoleh peran demo yang terlihat. Skor belum 5 karena hasil file I/O masih bergantung pada test core dan demo belum dijalankan saat simulasi berakhir; keberhasilan tindakan baru dapat dinilai setelah bukti test dan demo tersedia.
 
 ### **2. JALUR RELASI (Apakah rasa hormat, martabat batin, dan kerja sama terpelihara?)**
-*   **Skor Kelompok (1 s.d. 5):** _____ / 5
-*   *Bukti Nyata:* Apakah ada pihak yang merasa terancam, terpaksa, atau dibungkam suaranya selama perundingan? Bagaimana fasilitator memastikan pihak yang paling sunyi tetap memiliki ruang aman untuk menyuarakan pendapat? Jelaskan buktinya:
-    __________________________________________________________________________________________
-    __________________________________________________________________________________________
+*   **Skor Kelompok (1 s.d. 5):** **5** / 5
+*   *Bukti Nyata:* Tidak ada pihak yang merasa terancam, terpaksa, atau dibungkam. Ariya tidak dipaksa menerima file I/O; Owen tetap menyatakan dissent dan mendapat jalur bersyarat; Randy memperoleh peran yang bermakna; Naufal memegang otoritas rubrik; Jose mendapat kepastian tenggat. Fasilitator memastikan pihak paling sunyi, Randy, berbicara lebih awal pada babak kedua dengan pertanyaan langsung tentang peran yang ia inginkan. Setiap peserta diminta menyatakan apakah keputusan tercatat akurat, dan semua menyatakan posisinya terwakili.
 
 ---
 
 ## 🖋️ Lembar Refleksi Akhir Fasilitator (300 kata)
 *(Diisi secara mandiri oleh Fasilitator Kelompok setelah simulasi selesai)*
+
 > *"Komunikasi profesional yang bertanggung jawab adalah komunikasi lingkar tertutup yang menghargai kebebasan memilih orang lain tanpa manipulasi. Refleksikan bagaimana Anda membaca kejutan di lapangan, menangkap makna nonverbal dari pihak-pihak yang defensif, serta bagaimana Anda mengelola ego kelompok agar tidak terjebak dalam perangkap debat kusir."*
 >
 > **Tuliskan refleksi Anda di bawah ini:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+
+Simulasi ini mengajarkan saya bahwa fasilitator bukan penengah yang mencari kompromi tercepat, melainkan penjaga proses agar setiap kepentingan terlihat. Di awal diskusi, Ariya mendominasi dengan bicara cepat sambil menunjuk class diagram; Owen bersandar dan beberapa kali membetulkan posisi duduk; Randy menunduk dan hanya berbicara ketika ditanya; Jose melihat jam dan menyebut tenggat. Saya hampir langsung menawarkan solusi "core dulu, file I/O belakangan", tetapi saya menahan diri dan lebih dulu bertanya apa yang masing-masing khawatirkan kehilangan.
+
+Kejutan terbesar adalah Owen, yang tampak defensif, ternyata bukan ingin menang soal fitur. Ia takut perannya tidak terlihat. Randy, yang paling diam, ternyata menyimpan kemarahan karena merasa selalu ditempatkan sebagai penguji. Ariya, yang paling vokal, sebenarnya takut ditinggal menyelesaikan core. Setelah saya memparafrasa ketiga kekhawatiran itu, nada ruangan berubah: Owen berhenti membela file I/O sebagai tuntutan dan mulai membicarakannya sebagai jalur belajar; Randy mengusulkan test case dan demo; Ariya bersedia membekukan core lebih dulu.
+
+Saya juga harus mengelola ego saya. Sebagai orang yang paling memahami teknis, saya tergoda menjelaskan solusi dan mengambil alih integrasi. Saya menahannya dengan menulis pertanyaan di kertas dan menyerahkan keputusan teknis kepada Ariya serta keputusan rubrik kepada Naufal. Ketika Jose menekan tenggat, saya tidak menjadikannya alasan untuk memotong diskusi; saya memakai tenggat itu sebagai batas keputusan yang justru mempercepat kesepakatan.
+
+Kekurangan saya: saya belum cukup menggali kekhawatiran Jose tentang risiko akademik, dan saya masih berbicara lebih banyak daripada Randy pada sepuluh menit pertama. Ke depan, saya akan membuka dengan pertanyaan kepada pihak yang paling sunyi, menuliskan posisi dan kepentingan di papan agar tidak ada yang hilang, dan menutup dengan meminta setiap orang menyatakan apakah keputusan tercatat akurat. Saya juga belajar bahwa kesepakatan yang baik harus menyebut apa yang tidak disepakati, bukan hanya apa yang disetujui. Deliberasi yang baik tidak menghasilkan semua orang setuju; ia menghasilkan keputusan yang dapat diperiksa dan hubungan yang tetap utuh.
+
+---
