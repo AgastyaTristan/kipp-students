@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAS — Belajar Konsep Sulit dengan AI Tanpa Kehilangan Pemahaman: Pesan TAIDA untuk Mahasiswa</title>
+<meta name="description" content="Portfolio KIPP-2 — UAS Triune: Belajar Konsep Sulit dengan AI Tanpa Kehilangan Pemahaman: Pesan TAIDA untuk Mahasiswa">
+<meta name="generator" content="qmd + quarto pandoc">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#ffffff; --panel:#ffffff; --fg:#1f2328; --muted:#59636e;
+  --border:#d1d9e0; --stripe:#f6f8fa; --code-bg:#eff1f3;
+  --link:#0969da; --accent:#8250df; --accent-bg:#fbefff;
+  --ok:#1a7f37; --ok-bg:#dafbe1; --warn:#9a6700; --warn-bg:#fff8c5;
+  --todo:#59636e; --todo-bg:#eaeef2;
+  --radius:8px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1117; --panel:#161b22; --fg:#e6edf3; --muted:#9198a1;
+    --border:#3d444d; --stripe:#161b22; --code-bg:#21262d;
+    --link:#4493f8; --accent:#d2a8ff; --accent-bg:#2d1b3d;
+    --ok:#3fb950; --ok-bg:#12261a; --warn:#d29922; --warn-bg:#2b2412;
+    --todo:#9198a1; --todo-bg:#21262d;
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
+  font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* header */
+.crumb{font-size:.8rem;color:var(--muted);margin-bottom:10px}
+.crumb span+span::before{content:"/";margin:0 8px;opacity:.6}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
+.desc{color:var(--muted);margin:0 0 18px}
+
+/* meta */
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.meta li{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);
+  background:var(--stripe);border:1px solid var(--border);border-radius:99px;padding:3px 11px}
+.meta b{color:var(--fg);font-weight:600}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 9px;
+  border-radius:99px;border:1px solid transparent;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--ok-bg);border-color:color-mix(in srgb,var(--ok) 30%,transparent)}
+.b-warn{color:var(--warn);background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
+.b-todo{color:var(--todo);background:var(--todo-bg);border-color:var(--border)}
+.b-accent{color:var(--accent);background:var(--accent-bg);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+
+/* week nav */
+nav.weeks{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:8px;margin:0 0 32px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.85rem}
+nav.weeks .lbl{color:var(--muted);padding:0 8px 0 6px;font-size:.75rem;
+  text-transform:uppercase;letter-spacing:.06em}
+nav.weeks a{padding:4px 10px;border-radius:6px;color:var(--fg);border:1px solid transparent}
+nav.weeks a:hover{background:var(--stripe);border-color:var(--border);text-decoration:none}
+nav.weeks a[aria-current]{background:var(--accent-bg);color:var(--accent);
+  border-color:color-mix(in srgb,var(--accent) 35%,transparent);font-weight:600}
+
+/* content */
+main h2{font-size:1.22rem;margin:34px 0 12px;padding-bottom:7px;
+  border-bottom:1px solid var(--border);letter-spacing:-.01em}
+main h2:first-child{margin-top:0}
+main h3{font-size:1.03rem;margin:22px 0 8px}
+main p{margin:0 0 12px}
+main ul,main ol{margin:0 0 12px;padding-left:1.4em}
+main li{margin:3px 0}
+main strong{font-weight:650}
+main code{background:var(--code-bg);border-radius:5px;padding:.15em .38em;
+  font-size:.87em;font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
+
+/* tables */
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);
+  margin:0 0 16px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:9px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+thead th{background:var(--stripe);font-weight:650;white-space:nowrap;color:var(--fg)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--stripe) 55%,transparent)}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.num{text-align:right}
+
+/* index listing */
+td.t-week{white-space:nowrap;font-weight:600}
+td.t-score{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* evidence block */
+.evidence-block{border:1px solid var(--border);border-left:4px solid var(--accent);
+  background:var(--stripe);border-radius:var(--radius);padding:14px 18px;margin:0 0 16px}
+.evidence-block>p:first-child{margin-top:0}
+.evidence-block>p:last-child{margin-bottom:0}
+.evidence-block p,li{white-space:pre-line}
+
+/* callout */
+.callout{border:1px solid var(--border);border-left:4px solid var(--link);
+  background:var(--stripe);border-radius:var(--radius);padding:12px 18px;margin:0 0 18px}
+.callout .t{font-weight:650;display:block;margin-bottom:4px;color:var(--link)}
+
+/* total */
+.total{border:1px solid var(--border);border-radius:var(--radius);
+  background:var(--panel);padding:12px 18px;margin:20px 0 0;
+  font-size:1rem;font-weight:650;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.total span{color:var(--muted);font-weight:400;font-size:.85rem}
+.total em{font-style:normal;font-size:1.25rem;color:var(--accent)}
+
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+@media (max-width:600px){
+  .wrap{padding:24px 14px 48px}
+  h1{font-size:1.5rem}
+}
+@media print{
+  nav.weeks,.crumb,footer{display:none}
+  body{font-size:12px}
+  .wrap{max-width:none;padding:0}
+  .tw{overflow:visible}
+}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+<nav class="crumb"><span>Portfolio</span><span>UAS</span><span>Paper TAIDA</span></nav>
+<nav class="weeks"><span class="lbl">UAS</span><a href="index.html">Indeks</a><a href="01-penugasan-kontribusi.html">Penugasan</a><a href="02-review-dan-uji.html">Review dan Uji</a><a href="03-showcase.html">Showcase</a><a href="04-refleksi-individual.html">Refleksi</a><a href="paper-taida.html" aria-current="page">Paper TAIDA</a><a href="slides-preview.html">Pratinjau Slide</a><a href="../index.html">Portfolio</a></nav>
+<h1>Belajar Konsep Sulit dengan AI Tanpa Kehilangan Pemahaman: Pesan TAIDA untuk Mahasiswa</h1><ul class="meta"><li>Status <span class="badge b-ok">Siap dinilai</span></li><li><span class="badge b-accent">UAS</span> <span class="badge b-accent">Tim 01 · AI for Learning</span></li></ul>
+<main>
+<p><a href="index.html">Indeks</a> · <a href="slides-preview.html">Slide presentasi</a> · <a href="paper-taida.pdf">Unduh PDF paper</a> · <a href="slides-taida.pdf">Unduh PDF slide</a></p>
+<p><strong>Penulis:</strong> Agastya Tristan Dhaniswara (18225093), Tim 01 — AI for Learning. <strong>Artefak:</strong> S-L01, <em>Belajar satu konsep sulit dengan bantuan AI</em>, <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/46">PR #46</a>.</p>
+<h2 id="abstrak">Abstrak</h2>
+<p>Mahasiswa kini mudah memperoleh jawaban dari chatbot, tetapi jawaban yang cepat belum berarti pemahaman. Paper ini menyampaikan satu pesan, yaitu AI paling berguna sebagai tutor yang bertanya, bukan sebagai pemberi jawaban, dengan kerangka TAIDA (<em>Trust, Attention, Interest, Desire, Action</em>). Pesan ini bertumpu pada kontribusi saya di portal KIPP Triune Academic Commons: tutorial S-L01 beserta hasil ujinya. Dalam sesi uji C-L01 terhadap empat peserta yang belum belajar probabilitas, skor rata-rata naik dari 3 menjadi 7,5 dari 10 (<em>normalized gain</em> rata-rata 0,64). Kemampuan mengenali kesalahan jawaban chatbot tetap rendah, sehingga tutorial perlu diperkuat di bagian itu.</p>
+<h2 id="masalah-yang-penting">1. Masalah yang penting</h2>
+<p>Masalah akademik yang saya angkat sederhana. Ketika mahasiswa macet pada konsep sulit, godaan terbesar adalah menempelkan soal ke chatbot dan menyalin jawabannya. Hasilnya tampak benar, tetapi pemahaman belum terbentuk. Hal ini terlihat jelas pada konsep peluang bersyarat. Soal contoh yang dipakai tutorial berbunyi: suatu penyakit diderita 2% populasi, tes mendeteksi 95% orang sakit dan keliru positif pada 5% orang sehat; berapa peluang seseorang benar-benar sakit jika hasilnya positif? Kesalahan umum adalah menjawab 95%. Angka itu adalah peluang positif jika sakit, bukan peluang sakit jika positif. Jawaban yang benar adalah 19 dari 68 orang positif, atau sekitar 27,9%.</p>
+<p>Masalah ini penting bagi kontribusi portal karena pembaca portal adalah mahasiswa lain. Sumber belajar yang hanya berisi jawaban tidak menolong mereka belajar. Yang dibutuhkan adalah prosedur yang dapat diulang dan dapat diperiksa.</p>
+<h2 id="pesan-dalam-kerangka-taida">2. Pesan dalam kerangka TAIDA</h2>
+<h3 id="trust-dasar-kepercayaan">Trust: dasar kepercayaan</h3>
+<p>Pesan ini layak dipercaya karena setiap klaim punya jejak. Cara menyusun tabel dari jumlah orang (frekuensi natural) mengikuti Gigerenzer dan Hoffrage (1995) di <em>Psychological Review</em>; metadata rujukannya saya cocokkan dengan Crossref. Angka acuan dihitung ulang dengan skrip dan dengan kalkulator, dan transkrip uji coba saya salin tanpa diubah, termasuk bagian yang memperlihatkan kelemahan tutor. Tutor pada giliran pertama membocorkan dua isian tabel dan pada giliran ketiga salah mengutip hitungan saya. Kelemahan itu saya catat dalam artefak, bukan disembunyikan, karena kepercayaan lebih kuat bila batas metode ikut diakui.</p>
+<h3 id="attention-menarik-perhatian">Attention: menarik perhatian</h3>
+<p>Perhatian dibuka dengan kejutan yang mudah diuji sendiri: tes yang mendeteksi 95% orang sakit ternyata hanya memberi peluang sekitar 28% bahwa orang yang positif benar-benar sakit. Pembaca diajak menebak dulu sebelum melihat hitungan. Langkah pertama tutorial memang meminta pengguna menulis jawaban awal dan satu kalimat “aku macet di bagian …”, sehingga perhatian lahir dari kebingungan yang jujur, bukan dari ceramah.</p>
+<h3 id="interest-membangun-minat">Interest: membangun minat</h3>
+<p>Minat tumbuh ketika pembaca melihat bahwa soal yang tampak rumit bisa dipecah menjadi tabel 1.000 orang. Dari 1.000 orang, 20 sakit dan 980 sehat; dari yang sakit 19 positif, dari yang sehat 49 positif palsu. Penyebutnya bukan 20 orang yang sakit, melainkan 68 orang yang positif. Contoh berikutnya mengubah prevalensi menjadi 10% dan 1%, sehingga peluang bergerak dari 27,9% ke 50% dan 8,3%. Perubahan itu menunjukkan bahwa kelangkaan penyakit lebih menentukan daripada akurasi tes, dan di sinilah pembaca mulai ingin tahu mengapa.</p>
+<h3 id="desire-membangun-keinginan">Desire: membangun keinginan</h3>
+<p>Keinginan yang ingin dibangun adalah keinginan untuk benar-benar paham, bukan sekadar benar. Tutorial menjanjikan hal yang konkret: setelah enam langkah, pengguna dapat menyusun tabel dari soal cerita, menunjuk penyebut yang tepat, mengerjakan ulang soal tanpa catatan dan tanpa AI, serta menemukan satu kesalahan pada jawaban AI. Bukti dari sesi uji C-L01 mendukung janji ini: skor naik dari 3 ke 7,5 dari 10 pada empat peserta di luar Tim 01 dan Tim 02. Dua dari empat peserta memenuhi semua kriteria keberhasilan. Hasil ini kecil dan belum dapat digeneralisasi, dan saya menuliskannya demikian.</p>
+<h3 id="action-ajakan-bertindak">Action: ajakan bertindak</h3>
+<p>Ajakan tindakannya spesifik. Pertama, coba soal sendiri selama lima menit. Kedua, ubah persen menjadi jumlah orang dalam tabel. Ketiga, minta bantuan tutor AI dengan prompt P-L01 hanya saat macet, dan jawab pertanyaannya satu per satu. Keempat, tutup semua catatan dan kerjakan ulang tanpa AI. Kelima, periksa jawaban, termasuk jawaban AI, dan tulis satu hal yang dicek beserta hasilnya. Keenam, jelaskan dengan kata sendiri mengapa jawabannya jauh di bawah 95%. Batas berhasilnya jelas: minimal 3 dari 4 pada latihan mandiri yang dikerjakan tanpa AI.</p>
+<h2 id="peran-ii-ci-dan-ai">3. Peran II, CI, dan AI</h2>
+<p><strong>Kecerdasan individu (II).</strong> Saya menulis prosedur, menghitung ulang angka acuan dengan kalkulator (19/68 ≈ 0,279; 60/106 ≈ 0,566; 45/83 ≈ 0,542), dan memutuskan isi revisi. <strong>Kecerdasan kolektif (CI).</strong> Tim 02 mereview artefak ini lewat tiga komentar substantif: tabel troubleshooting perlu memuat masalah nyata, langkah memeriksa jawaban AI perlu eksplisit, dan perlu ada batas berhasil keseluruhan. Ketiganya saya tindak lanjuti. Sesi uji C-L01 yang dikerjakan Tim 01 dan Tim 02 memberi bukti dari pengguna di luar tim. <strong>Kecerdasan artifisial (AI).</strong> AI dipakai sebagai tutor pada langkah 3 dan sebagai alat bantu penyusunan draf serta pengecekan, selalu dengan pemeriksaan manusia.</p>
+<h2 id="keterbatasan-dan-langkah-berikutnya">4. Keterbatasan dan langkah berikutnya</h2>
+<p>Ada empat keterbatasan. Sesi uji hanya melibatkan empat peserta dan satu konsep. Satu sesi uji coba tutor tidak cukup untuk menilai perilakunya secara umum. Soal S4, yaitu mengenali kesalahan jawaban chatbot, tetap rendah setelah uji, dan temuan pilot soal itu belum sempat ditindaklanjuti sebelum sesi uji. Terakhir, PR #46 masih terbuka dan artefaknya berstatus draf. Langkah berikutnya adalah menambah latihan pemeriksaan jawaban AI pada langkah 5, lalu mengujinya pada satu atau dua peserta baru.</p>
+<h2 id="penutup">5. Penutup</h2>
+<p>Pesan yang ingin saya bawa kepada teman sekelas dapat dirangkum dalam satu kalimat: gunakan AI untuk bertanya lebih baik, lalu buktikan sendiri bahwa Anda paham. Pesan itu saya wujudkan sebagai kontribusi yang dapat diperiksa di portal, lengkap dengan bukti uji dan keterbatasannya.</p>
+<h2 id="catatan-penggunaan-ai">Catatan penggunaan AI</h2>
+<p>Claude (Anthropic) membantu menghitung ulang angka dan mencocokkan DOI. Isi pesan, angka acuan, hasil uji, dan keputusan revisi berasal dari kerja dan bukti saya di repositori Triune; angka acuan saya periksa ulang dengan kalkulator.</p>
+<h2 id="rujukan">Rujukan</h2>
+<ul>
+<li>Gigerenzer, G., &amp; Hoffrage, U. (1995). How to improve Bayesian reasoning without instruction: Frequency formats. <em>Psychological Review, 102</em>(4), 684–704. <a href="https://doi.org/10.1037/0033-295X.102.4.684" class="uri">https://doi.org/10.1037/0033-295X.102.4.684</a></li>
+<li>Artefak S-L01 dan hasil uji C-L01: <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/46">PR #46</a> dan <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/61">PR #61</a>, repositori KIPP Triune Academic Commons.</li>
+</ul>
+</main>
+<footer>
+  <span>Agastya Tristan Dhaniswara &middot; 18225093 &middot; KIPP-2</span>
+  <span>Sumber: <code>paper-taida.qmd</code></span>
+</footer>
+</div>
+</body>
+</html>
