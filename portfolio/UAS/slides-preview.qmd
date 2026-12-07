@@ -1,0 +1,16 @@
+---
+title: "Slide Presentasi 5 Menit — Pratinjau"
+status: "Siap dinilai"
+---
+
+[Indeks](index.qmd) · [Paper TAIDA](paper-taida.qmd)
+
+Slide berjudul **Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman** (8 slide, sekitar 5 menit, dengan catatan pembicara).
+
+- [Buka PDF di tab baru](slides-taida.pdf)
+- [Unduh PDF](slides-taida.pdf){download="slides-taida.pdf"}
+- [Buka slide interaktif](slides-taida.html) (tekan `S` untuk tampilan pembicara, `F` untuk layar penuh)
+
+<iframe src="slides-taida.pdf" title="Pratinjau PDF slide" style="width:100%;height:560px;border:1px solid #d0d7de;border-radius:8px" loading="lazy"></iframe>
+
+Jika pratinjau tidak tampil di peramban Anda, gunakan tautan "Buka PDF di tab baru" di atas.

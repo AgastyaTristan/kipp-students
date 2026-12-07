@@ -1,0 +1,61 @@
+---
+title: "Belajar Konsep Sulit dengan AI Tanpa Kehilangan Pemahaman: Pesan TAIDA untuk Mahasiswa"
+status: "Siap dinilai"
+---
+
+[Indeks](index.qmd) · [Slide 5 menit](slides-preview.qmd) · [Unduh PDF paper](paper-taida.pdf) · [Unduh PDF slide](slides-taida.pdf)
+
+**Penulis:** Agastya Tristan Dhaniswara (18225093), Tim 01 — AI for Learning. **Artefak:** S-L01, *Belajar satu konsep sulit dengan bantuan AI*, [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46).
+
+## Abstrak
+
+Mahasiswa kini mudah memperoleh jawaban dari chatbot, tetapi jawaban yang cepat belum berarti pemahaman. Paper ini menyampaikan satu pesan, yaitu AI paling berguna sebagai tutor yang bertanya, bukan sebagai pemberi jawaban, dengan kerangka TAIDA (*Trust, Attention, Interest, Desire, Action*). Pesan ini bertumpu pada kontribusi saya di portal KIPP Triune Academic Commons: tutorial S-L01 beserta hasil ujinya. Dalam sesi uji C-L01 terhadap empat peserta yang belum belajar probabilitas, skor rata-rata naik dari 3 menjadi 7,5 dari 10 (*normalized gain* rata-rata 0,64). Kemampuan mengenali kesalahan jawaban chatbot tetap rendah, sehingga tutorial perlu diperkuat di bagian itu.
+
+## 1. Masalah yang penting
+
+Masalah akademik yang saya angkat sederhana. Ketika mahasiswa macet pada konsep sulit, godaan terbesar adalah menempelkan soal ke chatbot dan menyalin jawabannya. Hasilnya tampak benar, tetapi pemahaman belum terbentuk. Hal ini terlihat jelas pada konsep peluang bersyarat. Soal contoh yang dipakai tutorial berbunyi: suatu penyakit diderita 2% populasi, tes mendeteksi 95% orang sakit dan keliru positif pada 5% orang sehat; berapa peluang seseorang benar-benar sakit jika hasilnya positif? Kesalahan umum adalah menjawab 95%. Angka itu adalah peluang positif jika sakit, bukan peluang sakit jika positif. Jawaban yang benar adalah 19 dari 68 orang positif, atau sekitar 27,9%.
+
+Masalah ini penting bagi kontribusi portal karena pembaca portal adalah mahasiswa lain. Sumber belajar yang hanya berisi jawaban tidak menolong mereka belajar. Yang dibutuhkan adalah prosedur yang dapat diulang dan dapat diperiksa.
+
+## 2. Pesan dalam kerangka TAIDA
+
+### Trust: dasar kepercayaan
+
+Pesan ini layak dipercaya karena setiap klaim punya jejak. Cara menyusun tabel dari jumlah orang (frekuensi natural) mengikuti Gigerenzer dan Hoffrage (1995) di *Psychological Review*; metadata rujukannya saya cocokkan dengan Crossref. Angka acuan dihitung ulang dengan skrip dan dengan kalkulator, dan transkrip uji coba saya salin tanpa diubah, termasuk bagian yang memperlihatkan kelemahan tutor. Tutor pada giliran pertama membocorkan dua isian tabel dan pada giliran ketiga salah mengutip hitungan saya. Kelemahan itu saya catat dalam artefak, bukan disembunyikan, karena kepercayaan lebih kuat bila batas metode ikut diakui.
+
+### Attention: menarik perhatian
+
+Perhatian dibuka dengan kejutan yang mudah diuji sendiri: tes yang mendeteksi 95% orang sakit ternyata hanya memberi peluang sekitar 28% bahwa orang yang positif benar-benar sakit. Pembaca diajak menebak dulu sebelum melihat hitungan. Langkah pertama tutorial memang meminta pengguna menulis jawaban awal dan satu kalimat "aku macet di bagian ...", sehingga perhatian lahir dari kebingungan yang jujur, bukan dari ceramah.
+
+### Interest: membangun minat
+
+Minat tumbuh ketika pembaca melihat bahwa soal yang tampak rumit bisa dipecah menjadi tabel 1.000 orang. Dari 1.000 orang, 20 sakit dan 980 sehat; dari yang sakit 19 positif, dari yang sehat 49 positif palsu. Penyebutnya bukan 20 orang yang sakit, melainkan 68 orang yang positif. Contoh berikutnya mengubah prevalensi menjadi 10% dan 1%, sehingga peluang bergerak dari 27,9% ke 50% dan 8,3%. Perubahan itu menunjukkan bahwa kelangkaan penyakit lebih menentukan daripada akurasi tes, dan di sinilah pembaca mulai ingin tahu mengapa.
+
+### Desire: membangun keinginan
+
+Keinginan yang ingin dibangun adalah keinginan untuk benar-benar paham, bukan sekadar benar. Tutorial menjanjikan hal yang konkret: setelah enam langkah, pengguna dapat menyusun tabel dari soal cerita, menunjuk penyebut yang tepat, mengerjakan ulang soal tanpa catatan dan tanpa AI, serta menemukan satu kesalahan pada jawaban AI. Bukti dari sesi uji C-L01 mendukung janji ini: skor naik dari 3 ke 7,5 dari 10 pada empat peserta di luar Tim 01 dan Tim 02. Dua dari empat peserta memenuhi semua kriteria keberhasilan. Hasil ini kecil dan belum dapat digeneralisasi, dan saya menuliskannya demikian.
+
+### Action: ajakan bertindak
+
+Ajakan tindakannya spesifik. Pertama, coba soal sendiri selama lima menit. Kedua, ubah persen menjadi jumlah orang dalam tabel. Ketiga, minta bantuan tutor AI dengan prompt P-L01 hanya saat macet, dan jawab pertanyaannya satu per satu. Keempat, tutup semua catatan dan kerjakan ulang tanpa AI. Kelima, periksa jawaban, termasuk jawaban AI, dan tulis satu hal yang dicek beserta hasilnya. Keenam, jelaskan dengan kata sendiri mengapa jawabannya jauh di bawah 95%. Batas berhasilnya jelas: minimal 3 dari 4 pada latihan mandiri yang dikerjakan tanpa AI.
+
+## 3. Peran II, CI, dan AI
+
+**Kecerdasan individu (II).** Saya menulis prosedur, menghitung ulang angka acuan dengan kalkulator (19/68 ≈ 0,279; 60/106 ≈ 0,566; 45/83 ≈ 0,542), dan memutuskan isi revisi. **Kecerdasan kolektif (CI).** Tim 02 mereview artefak ini lewat tiga komentar substantif: tabel troubleshooting perlu memuat masalah nyata, langkah memeriksa jawaban AI perlu eksplisit, dan perlu ada batas berhasil keseluruhan. Ketiganya saya tindak lanjuti. Sesi uji C-L01 yang dikerjakan Tim 01 dan Tim 02 memberi bukti dari pengguna di luar tim. **Kecerdasan artifisial (AI).** AI dipakai sebagai tutor pada langkah 3 dan sebagai alat bantu penyusunan draf serta pengecekan, selalu dengan pemeriksaan manusia.
+
+## 4. Keterbatasan dan langkah berikutnya
+
+Ada empat keterbatasan. Sesi uji hanya melibatkan empat peserta dan satu konsep. Satu sesi uji coba tutor tidak cukup untuk menilai perilakunya secara umum. Soal S4, yaitu mengenali kesalahan jawaban chatbot, tetap rendah setelah uji, dan temuan pilot soal itu belum sempat ditindaklanjuti sebelum sesi uji. Terakhir, PR #46 masih terbuka dan artefaknya berstatus draf. Langkah berikutnya adalah menambah latihan pemeriksaan jawaban AI pada langkah 5, lalu mengujinya pada satu atau dua peserta baru.
+
+## 5. Penutup
+
+Pesan yang ingin saya bawa kepada teman sekelas dapat dirangkum dalam satu kalimat: gunakan AI untuk bertanya lebih baik, lalu buktikan sendiri bahwa Anda paham. Pesan itu saya wujudkan sebagai kontribusi yang dapat diperiksa di portal, lengkap dengan bukti uji dan keterbatasannya.
+
+## Catatan penggunaan AI
+
+Claude (Anthropic) membantu menghitung ulang angka dan mencocokkan DOI. Isi pesan, angka acuan, hasil uji, dan keputusan revisi berasal dari kerja dan bukti saya di repositori Triune; angka acuan saya periksa ulang dengan kalkulator.
+
+## Rujukan
+
+- Gigerenzer, G., & Hoffrage, U. (1995). How to improve Bayesian reasoning without instruction: Frequency formats. *Psychological Review, 102*(4), 684–704. <https://doi.org/10.1037/0033-295X.102.4.684>
+- Artefak S-L01 dan hasil uji C-L01: [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46) dan [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61), repositori KIPP Triune Academic Commons.

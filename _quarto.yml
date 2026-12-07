@@ -4,6 +4,7 @@ project:
   resources:
     - "assets/**"
     - "portfolio/UAS/bukti/**"
+    - "portfolio/UAS/*.pdf"
     - "lk/lk-UTS/peserta/**/*.zip"
     - "assessment/llm-assessment-prompts.md"
     - "slides-pdf/*.pdf"

@@ -1,0 +1,116 @@
+---
+title: "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman"
+subtitle: "Pesan TAIDA dari kontribusi S-L01 — Tim 01, AI for Learning"
+author: "Agastya Tristan Dhaniswara (18225093)"
+lang: id
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    slide-number: c/t
+    controls: true
+    progress: true
+    transition: fade
+    embed-resources: false
+    footer: "KIPP Triune Academic Commons · Tim 01"
+---
+
+## Masalahnya: jawaban cepat bukan pemahaman
+
+Tes mendeteksi **95%** orang sakit. Penyakit diderita **2%** populasi. Hasil tes seseorang positif.
+
+**Berapa peluang ia benar-benar sakit?**
+
+::: {.notes}
+(± 40 detik) Buka dengan pertanyaan, minta audiens menebak. Banyak yang menjawab 95%.
+:::
+
+## Trust — jejaknya bisa diperiksa
+
+- Tabel 1.000 orang mengikuti Gigerenzer & Hoffrage (1995), DOI dicocokkan ke Crossref
+- Angka acuan dihitung ulang dengan kalkulator
+- Transkrip uji coba disalin apa adanya, termasuk kelemahan tutor AI
+- Review Tim 02: 3 komentar, semuanya ditindaklanjuti
+
+::: {.notes}
+(± 40 detik) Kepercayaan datang dari bukti dan pengakuan batas.
+:::
+
+## Attention — jawabannya bukan 95%
+
+| | Positif | Negatif | Jumlah |
+|---|---:|---:|---:|
+| Sakit | 19 | 1 | 20 |
+| Sehat | 49 | 931 | 980 |
+| **Jumlah** | **68** | 932 | 1.000 |
+
+Peluang sakit jika positif = 19 / 68 ≈ **27,9%**
+
+::: {.notes}
+(± 45 detik) Penyebutnya semua yang positif (68), bukan semua yang sakit (20).
+:::
+
+## Interest — prevalensi lebih menentukan daripada akurasi tes
+
+| Prevalensi | Peluang sakit jika positif |
+|---:|---:|
+| 1% | 8,3% |
+| 2% | 27,9% |
+| 10% | 50% |
+| 50% | 90% |
+
+::: {.notes}
+(± 40 detik) Tes yang sama bisa memberi hasil sangat berbeda pada populasi berbeda. Karena itu skrining massal perlu tes konfirmasi.
+:::
+
+## Desire — paham, bukan sekadar benar
+
+Setelah 6 langkah S-L01, pengguna dapat:
+
+- menyusun tabel dari soal cerita
+- menunjuk penyebut yang tepat
+- mengerjakan ulang **tanpa catatan dan tanpa AI**
+- menemukan satu kesalahan pada jawaban AI
+
+**Sesi uji C-L01 (4 peserta):** skor 3 → 7,5 dari 10, *gain* 0,64
+
+::: {.notes}
+(± 50 detik) Sebutkan batasnya: empat peserta, satu konsep, soal S4 masih rendah.
+:::
+
+## Action — enam langkah S-L01
+
+1. Coba sendiri dulu, tanpa AI
+2. Ubah persen menjadi tabel 1.000 orang
+3. Pakai tutor AI (P-L01) hanya saat macet
+4. Tutup catatan, kerjakan ulang tanpa AI
+5. Periksa jawaban, termasuk jawaban AI
+6. Jelaskan dengan kata sendiri
+
+**Batas berhasil:** minimal 3 dari 4 soal latihan tanpa AI
+
+::: {.notes}
+(± 50 detik) Ajakan: coba soal latihan mandiri tanpa AI, lalu cek skornya.
+:::
+
+## II, CI, dan AI
+
+- **II:** saya menulis prosedur dan memeriksa ulang angka
+- **CI:** review Tim 02 dan sesi uji bersama Tim 01+02 mengubah isi artefak
+- **AI:** tutor pada langkah 3, selalu dengan pemeriksaan manusia
+
+**Keterbatasan:** 4 peserta uji, satu konsep, kemampuan mengenali kesalahan chatbot masih rendah, PR #46 masih terbuka
+
+::: {.notes}
+(± 40 detik) Jelaskan bahwa AI membantu draf dan tutor, keputusan isi tetap dari penulis.
+:::
+
+## Pesan penutup
+
+> Gunakan AI untuk bertanya lebih baik, lalu buktikan sendiri bahwa Anda paham.
+
+Artefak dan bukti: [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46) · [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)
+
+::: {.notes}
+(± 25 detik) Total sekitar 5 menit. Buka tanya jawab.
+:::

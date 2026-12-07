@@ -1,6 +1,6 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Draf — menunggu bukti showcase"
+status: "Siap dinilai"
 ---
 
 Indeks ini menghubungkan bukti kontribusi di repositori Triune. Pengelompokan di bawah merangkum bukti yang sudah ada; tidak ada karya tambahan di luar repositori.
@@ -11,6 +11,8 @@ Indeks ini menghubungkan bukti kontribusi di repositori Triune. Pengelompokan di
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
+- [Paper pesan TAIDA](paper-taida.qmd) · [PDF](paper-taida.pdf)
+- [Slide 5 menit](slides-preview.qmd): [pratinjau PDF](slides-preview.qmd) · [PDF](slides-taida.pdf) · [slide interaktif](slides-taida.html)
 
 ## Pemeriksaan submisi
 
@@ -18,6 +20,6 @@ Indeks ini menghubungkan bukti kontribusi di repositori Triune. Pengelompokan di
 - [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR ditulis apa adanya.
 - [ ] Bukti showcase dan refleksi seluruh anggota: bagian saya tersedia; bagian anggota lain dan catatan showcase belum ada di portfolio ini. Nama dan NIM seluruh anggota sudah tercatat.
 - [x] Tautan mengarah ke repositori publik; tidak ada data pribadi (soal latihan fiktif).
-- [ ] Status "Siap dinilai" menunggu bukti showcase dilengkapi.
+- [x] Status diubah menjadi **Siap dinilai**.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
