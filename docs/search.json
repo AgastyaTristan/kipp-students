@@ -2042,67 +2042,137 @@
     "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2b\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3b\n18%\nJumlah enam skor / 24 × 100\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.\nNilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia.\nRata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.\nRubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen."
   },
   {
+    "objectID": "portfolio/UAS/slides-taida.html#peta-presentasi",
+    "href": "portfolio/UAS/slides-taida.html#peta-presentasi",
+    "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
+    "section": "Peta presentasi",
+    "text": "Peta presentasi\nPesan disusun dengan kerangka TAIDA:\n\n\n\nTahap\nPertanyaan yang dijawab\n\n\n\n\nTrust\nMengapa pesan ini layak dipercaya?\n\n\nAttention\nApa yang mengejutkan dari konsep ini?\n\n\nInterest\nBagaimana soal rumit menjadi mudah diikuti?\n\n\nDesire\nApa yang akan dimiliki pengguna setelahnya?\n\n\nAction\nApa langkah konkret berikutnya?\n\n\n\n\nPerkenalkan diri dan artefak yang dikerjakan: S-L01, tutorial belajar satu konsep sulit dengan bantuan AI, bagian dari tema AI for Learning yang dikerjakan Tim 01. Jelaskan bahwa presentasi mengikuti lima tahap TAIDA dan setiap tahap didukung bukti dari repositori. Sekitar 45 detik."
+  },
+  {
     "objectID": "portfolio/UAS/slides-taida.html#masalahnya-jawaban-cepat-bukan-pemahaman",
     "href": "portfolio/UAS/slides-taida.html#masalahnya-jawaban-cepat-bukan-pemahaman",
     "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
     "section": "Masalahnya: jawaban cepat bukan pemahaman",
-    "text": "Masalahnya: jawaban cepat bukan pemahaman\nTes mendeteksi 95% orang sakit. Penyakit diderita 2% populasi. Hasil tes seseorang positif.\nBerapa peluang ia benar-benar sakit?\n\n(± 40 detik) Buka dengan pertanyaan, minta audiens menebak. Banyak yang menjawab 95%."
+    "text": "Masalahnya: jawaban cepat bukan pemahaman\nTes mendeteksi 95% orang sakit. Penyakit diderita 2% populasi. Hasil tes seseorang positif.\nBerapa peluang ia benar-benar sakit?\n\nMinta audiens menebak dulu dengan mengangkat tangan. Biasanya banyak yang menjawab 95%. Katakan bahwa jawabannya akan terungkap sebentar lagi, dan bahwa kesalahan ini justru yang menjadi pintu masuk ke seluruh tutorial. Sekitar 45 detik."
   },
   {
-    "objectID": "portfolio/UAS/slides-taida.html#trust-jejaknya-bisa-diperiksa",
-    "href": "portfolio/UAS/slides-taida.html#trust-jejaknya-bisa-diperiksa",
+    "objectID": "portfolio/UAS/slides-taida.html#mengapa-ini-penting-bagi-portal",
+    "href": "portfolio/UAS/slides-taida.html#mengapa-ini-penting-bagi-portal",
     "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
-    "section": "Trust — jejaknya bisa diperiksa",
-    "text": "Trust — jejaknya bisa diperiksa\n\nTabel 1.000 orang mengikuti Gigerenzer & Hoffrage (1995), DOI dicocokkan ke Crossref\nAngka acuan dihitung ulang dengan kalkulator\nTranskrip uji coba disalin apa adanya, termasuk kelemahan tutor AI\nReview Tim 02: 3 komentar, semuanya ditindaklanjuti\n\n\n(± 40 detik) Kepercayaan datang dari bukti dan pengakuan batas."
+    "section": "Mengapa ini penting bagi portal",
+    "text": "Mengapa ini penting bagi portal\n\nPembaca portal adalah mahasiswa lain yang sedang macet pada konsep sulit\nGodaan terbesar: tempel soal ke chatbot, salin jawabannya\nHasilnya tampak benar, tetapi pemahaman belum terbentuk\nSumber belajar yang hanya berisi jawaban tidak menolong mereka belajar\nYang dibutuhkan: prosedur yang dapat diulang dan diperiksa\n\n\nHubungkan masalah dengan tugas kontribusi. Artefak di portal bukan kumpulan jawaban, melainkan prosedur belajar. Karena itu S-L01 dirancang sebagai tutorial dengan bukti kompetensi yang bisa diperiksa teman. Sekitar 45 detik."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida.html#trust-setiap-klaim-punya-jejak",
+    "href": "portfolio/UAS/slides-taida.html#trust-setiap-klaim-punya-jejak",
+    "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
+    "section": "Trust — setiap klaim punya jejak",
+    "text": "Trust — setiap klaim punya jejak\n\nTabel 1.000 orang mengikuti Gigerenzer & Hoffrage (1995), Psychological Review 102(4), 684–704\nDOI dan metadata rujukan dicocokkan ke Crossref\nAngka acuan dihitung ulang dengan skrip dan kalkulator: 19/68 ≈ 0,279; 60/106 ≈ 0,566; 45/83 ≈ 0,542\nSoal latihan fiktif, tidak ada data pribadi\n\n\nTekankan bahwa kepercayaan dibangun dari hal yang bisa dicek orang lain. Rujukan diperiksa ke sumber metadata, angka dihitung ulang dengan dua cara, dan data yang dipakai fiktif sehingga aman dibagikan. Sekitar 45 detik."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida.html#trust-kelemahan-tutor-ai-dicatat-bukan-disembunyikan",
+    "href": "portfolio/UAS/slides-taida.html#trust-kelemahan-tutor-ai-dicatat-bukan-disembunyikan",
+    "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
+    "section": "Trust — kelemahan tutor AI dicatat, bukan disembunyikan",
+    "text": "Trust — kelemahan tutor AI dicatat, bukan disembunyikan\nDari transkrip uji coba 14 giliran:\n\nGiliran 1: tutor membocorkan dua isian tabel (19 orang sakit positif, 980 orang sehat)\nGiliran 3: tutor salah mengutip hitungan saya\nGiliran 3–14: soal utama sudah selesai, tetapi tutor terus memberi soal lanjutan\n\nKetiganya masuk tabel troubleshooting dan aturan kapan boleh berhenti.\n\nIni bagian penting untuk kepercayaan. Transkrip disalin tanpa diubah dan kelemahan tutor ditulis di catatan. Jelaskan bahwa pengakuan batas metode membuat pembaca lebih percaya pada bagian lain. Sekitar 50 detik."
   },
   {
     "objectID": "portfolio/UAS/slides-taida.html#attention-jawabannya-bukan-95",
     "href": "portfolio/UAS/slides-taida.html#attention-jawabannya-bukan-95",
     "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
     "section": "Attention — jawabannya bukan 95%",
-    "text": "Attention — jawabannya bukan 95%\n\n\n\n\nPositif\nNegatif\nJumlah\n\n\n\n\nSakit\n19\n1\n20\n\n\nSehat\n49\n931\n980\n\n\nJumlah\n68\n932\n1.000\n\n\n\nPeluang sakit jika positif = 19 / 68 ≈ 27,9%\n\n(± 45 detik) Penyebutnya semua yang positif (68), bukan semua yang sakit (20)."
+    "text": "Attention — jawabannya bukan 95%\n\n\n\n\nPositif\nNegatif\nJumlah\n\n\n\n\nSakit\n19\n1\n20\n\n\nSehat\n49\n931\n980\n\n\nJumlah\n68\n932\n1.000\n\n\n\nPeluang sakit jika positif = 19 / 68 ≈ 27,9%\n\nUngkap jawaban. Dari 1.000 orang, 20 sakit dan 19 di antaranya positif. Dari 980 orang sehat, 5 persen atau 49 orang positif palsu. Penyebutnya adalah semua yang positif, yaitu 68, bukan 20 orang yang sakit. Angka 95 persen adalah peluang positif jika sakit, bukan sebaliknya. Sekitar 60 detik."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida.html#interest-dari-persen-ke-jumlah-orang",
+    "href": "portfolio/UAS/slides-taida.html#interest-dari-persen-ke-jumlah-orang",
+    "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
+    "section": "Interest — dari persen ke jumlah orang",
+    "text": "Interest — dari persen ke jumlah orang\nUrutan mengisi tabel:\n\nBerapa yang sakit dan sehat dari 1.000 orang?\nDari yang sakit, berapa yang positif?\nDari yang sehat, berapa yang keliru positif?\nJumlahkan kolom Positif — itu penyebutnya\n\n\nMengubah persen menjadi jumlah orang membuat peluang bersyarat terlihat, bukan sekadar dihafal.\n\n\nJelaskan alasan memakai frekuensi natural: orang lebih mudah bernalar dengan jumlah orang daripada dengan persen bertingkat. Inilah inti dari rujukan Gigerenzer dan Hoffrage. Sekitar 45 detik."
   },
   {
     "objectID": "portfolio/UAS/slides-taida.html#interest-prevalensi-lebih-menentukan-daripada-akurasi-tes",
     "href": "portfolio/UAS/slides-taida.html#interest-prevalensi-lebih-menentukan-daripada-akurasi-tes",
     "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
     "section": "Interest — prevalensi lebih menentukan daripada akurasi tes",
-    "text": "Interest — prevalensi lebih menentukan daripada akurasi tes\n\n\n\nPrevalensi\nPeluang sakit jika positif\n\n\n\n\n1%\n8,3%\n\n\n2%\n27,9%\n\n\n10%\n50%\n\n\n50%\n90%\n\n\n\n\n(± 40 detik) Tes yang sama bisa memberi hasil sangat berbeda pada populasi berbeda. Karena itu skrining massal perlu tes konfirmasi."
+    "text": "Interest — prevalensi lebih menentukan daripada akurasi tes\n\n\n\nContoh\nPrevalensi\nPeluang sakit jika positif\n\n\n\n\nPopulasi dengan gejala\n50%\n90%\n\n\nContoh transkrip ke-2\n10%\n50%\n\n\nSoal utama\n2%\n27,9%\n\n\nPenyakit langka\n1%\n8,3%\n\n\n\nTes pada contoh ke-2 justru lebih buruk, tetapi peluangnya lebih tinggi.\n\nDari transkrip: contoh ke-2 memakai tes dengan deteksi 90 persen dan positif palsu 10 persen, lebih buruk dari soal utama, namun peluangnya naik ke 50 persen karena prevalensi lebih tinggi. Pada penyakit langka, positif palsu dari kelompok sehat yang besar mendominasi penyebut. Sekitar 60 detik."
   },
   {
-    "objectID": "portfolio/UAS/slides-taida.html#desire-paham-bukan-sekadar-benar",
-    "href": "portfolio/UAS/slides-taida.html#desire-paham-bukan-sekadar-benar",
+    "objectID": "portfolio/UAS/slides-taida.html#interest-mengapa-skrining-massal-perlu-tes-konfirmasi",
+    "href": "portfolio/UAS/slides-taida.html#interest-mengapa-skrining-massal-perlu-tes-konfirmasi",
     "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
-    "section": "Desire — paham, bukan sekadar benar",
-    "text": "Desire — paham, bukan sekadar benar\nSetelah 6 langkah S-L01, pengguna dapat:\n\nmenyusun tabel dari soal cerita\nmenunjuk penyebut yang tepat\nmengerjakan ulang tanpa catatan dan tanpa AI\nmenemukan satu kesalahan pada jawaban AI\n\nSesi uji C-L01 (4 peserta): skor 3 → 7,5 dari 10, gain 0,64\n\n(± 50 detik) Sebutkan batasnya: empat peserta, satu konsep, soal S4 masih rendah."
+    "section": "Interest — mengapa skrining massal perlu tes konfirmasi",
+    "text": "Interest — mengapa skrining massal perlu tes konfirmasi\n\nPada populasi yang hampir semuanya sehat, sebagian besar hasil positif adalah positif palsu\nPeluang sakit di balik hasil positif pertama masih rendah\nTes konfirmasi bekerja pada kelompok positif yang prevalensinya sudah lebih tinggi\nHasilnya: tidak ada salah diagnosis atau pengobatan yang tidak perlu\n\n\nIni jawaban mahasiswa pada giliran 11 transkrip yang dinilai tutor lengkap. Gunakan untuk menunjukkan bahwa konsep ini punya konsekuensi nyata, bukan hanya soal hitungan. Sekitar 40 detik."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida.html#desire-empat-bukti-kompetensi",
+    "href": "portfolio/UAS/slides-taida.html#desire-empat-bukti-kompetensi",
+    "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
+    "section": "Desire — empat bukti kompetensi",
+    "text": "Desire — empat bukti kompetensi\nSetelah menjalankan S-L01, pengguna dapat:\n\nMenyusun tabel 1.000 orang dari soal cerita\nMenunjukkan penyebut yang tepat\nMengerjakan ulang soal tanpa catatan dan tanpa AI\nMenemukan satu kesalahan pada jawaban AI, atau menjelaskan mengapa jawabannya sudah benar\n\nSetiap bukti dapat diperiksa oleh teman.\n\nKeinginan yang dibangun adalah ingin benar-benar paham, bukan sekadar benar. Keempat bukti ini adalah janji tutorial dan sekaligus ukuran keberhasilannya. Sekitar 45 detik."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida.html#desire-hasil-uji-pada-pengguna-di-luar-tim",
+    "href": "portfolio/UAS/slides-taida.html#desire-hasil-uji-pada-pengguna-di-luar-tim",
+    "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
+    "section": "Desire — hasil uji pada pengguna di luar tim",
+    "text": "Desire — hasil uji pada pengguna di luar tim\nSesi uji C-L01: 4 peserta di luar Tim 01–02, belum belajar probabilitas\n\n\n\nUkuran\nHasil\n\n\n\n\nSkor rata-rata sebelum\n3 dari 10\n\n\nSkor rata-rata sesudah\n7,5 dari 10\n\n\nNormalized gain rata-rata\n0,64\n\n\nMemenuhi semua kriteria\n2 dari 4 peserta\n\n\nSoal S4 (mengenali kesalahan chatbot)\ntetap rendah\n\n\n\n\nSebutkan bahwa sesi uji dikerjakan Tim 01 dan Tim 02 pada 6 Desember 2026 dengan prompt P-L01 versi 0.4 di Gemini versi web, dan data per peserta ada di PR 61. Jujur soal batasnya: hanya empat peserta dan satu konsep, jadi belum bisa digeneralisasi. Soal S4 yang tetap rendah menjadi temuan utama untuk revisi berikutnya. Sekitar 60 detik."
   },
   {
     "objectID": "portfolio/UAS/slides-taida.html#action-enam-langkah-s-l01",
     "href": "portfolio/UAS/slides-taida.html#action-enam-langkah-s-l01",
     "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
     "section": "Action — enam langkah S-L01",
-    "text": "Action — enam langkah S-L01\n\nCoba sendiri dulu, tanpa AI\nUbah persen menjadi tabel 1.000 orang\nPakai tutor AI (P-L01) hanya saat macet\nTutup catatan, kerjakan ulang tanpa AI\nPeriksa jawaban, termasuk jawaban AI\nJelaskan dengan kata sendiri\n\nBatas berhasil: minimal 3 dari 4 soal latihan tanpa AI\n\n(± 50 detik) Ajakan: coba soal latihan mandiri tanpa AI, lalu cek skornya."
+    "text": "Action — enam langkah S-L01\n\n\n\n\n\n\n\n\n#\nLangkah\nWaktu\n\n\n\n\n1\nCoba sendiri dulu, tanpa AI; tulis “aku macet di bagian …”\n5 mnt\n\n\n2\nUbah persen menjadi tabel 1.000 orang\n5 mnt\n\n\n3\nPakai tutor AI (P-L01) hanya saat macet\n10–15 mnt\n\n\n4\nTutup catatan, kerjakan ulang tanpa AI\n5 mnt\n\n\n5\nPeriksa jawaban, termasuk jawaban AI\n5 mnt\n\n\n6\nJelaskan dengan kata sendiri\n3 mnt\n\n\n\n\nTotal sekitar 30 sampai 40 menit. Tekankan dua hal: AI baru dipakai setelah mencoba sendiri, dan langkah 4 wajib karena paham semu mudah terjadi saat hanya membaca jawaban AI. Sekitar 50 detik."
   },
   {
-    "objectID": "portfolio/UAS/slides-taida.html#ii-ci-dan-ai",
-    "href": "portfolio/UAS/slides-taida.html#ii-ci-dan-ai",
+    "objectID": "portfolio/UAS/slides-taida.html#action-seperti-apa-tutor-yang-baik-bertanya",
+    "href": "portfolio/UAS/slides-taida.html#action-seperti-apa-tutor-yang-baik-bertanya",
     "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
-    "section": "II, CI, dan AI",
-    "text": "II, CI, dan AI\n\nII: saya menulis prosedur dan memeriksa ulang angka\nCI: review Tim 02 dan sesi uji bersama Tim 01+02 mengubah isi artefak\nAI: tutor pada langkah 3, selalu dengan pemeriksaan manusia\n\nKeterbatasan: 4 peserta uji, satu konsep, kemampuan mengenali kesalahan chatbot masih rendah, PR #46 masih terbuka\n\n(± 40 detik) Jelaskan bahwa AI membantu draf dan tutor, keputusan isi tetap dari penulis."
+    "section": "Action — seperti apa tutor yang baik bertanya",
+    "text": "Action — seperti apa tutor yang baik bertanya\n\nMahasiswa: Upaya saya: sekitar 20%… saya bingung menggunakan cara apa\nTutor: …95% × 2% itu sekitar 19 dari setiap 1.000 orang sakit dan positif. Dari 980 orang sehat, berapa yang hasil tesnya positif?\nTutor (giliran 3): Dengan kata-katamu sendiri, kenapa penyebutnya 68 orang yang hasilnya positif, bukan 20 orang yang sakit?\n\nTutor bertanya; mahasiswa yang menghitung.\n\nKutipan dari transkrip uji coba. Pertanyaan giliran 1 paling membantu, tetapi juga membocorkan sebagian langkah, itulah sebabnya ada baris troubleshooting. Pertanyaan giliran 3 adalah contoh pertanyaan yang memaksa mahasiswa menjelaskan sendiri. Sekitar 50 detik."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida.html#action-latihan-mandiri-dan-batas-berhasil",
+    "href": "portfolio/UAS/slides-taida.html#action-latihan-mandiri-dan-batas-berhasil",
+    "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
+    "section": "Action — latihan mandiri dan batas berhasil",
+    "text": "Action — latihan mandiri dan batas berhasil\n\nPenyakit 8%, tes mendeteksi 75%, positif palsu 5% → 60 / 106 ≈ 56,6%\nEmail penipuan 5%, ditandai 90%, email biasa keliru ditandai 4% → 45 / 83 ≈ 54,2%\n\n\n\n\nSkor tiap soal\nKriteria\n\n\n\n\n2\nTabel benar, penyebut seluruh yang positif, jawaban benar\n\n\n1\nTabel benar tetapi salah hitung, atau jawaban tanpa tabel\n\n\n0\nMemakai angka deteksi atau penyebut salah\n\n\n\nBatas berhasil: minimal 3 dari 4, tanpa AI dan tanpa catatan\n\nSoal kedua adalah soal transfer: konsep yang sama pada konteks berbeda. Batas berhasil muncul dari komentar review Tim 02. Sekitar 50 detik."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida.html#review-tim-02-mengubah-artefak",
+    "href": "portfolio/UAS/slides-taida.html#review-tim-02-mengubah-artefak",
+    "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
+    "section": "Review Tim 02 mengubah artefak",
+    "text": "Review Tim 02 mengubah artefak\n\n\n\n\n\n\n\nKomentar reviewer\nRevisi yang saya lakukan\n\n\n\n\nTroubleshooting belum memuat masalah nyata\nDitambah baris “AI membocorkan angka antara” dan “AI terus memberi soal lanjutan”\n\n\nBukti kompetensi nomor 4 belum punya langkah eksplisit\nLangkah 5: tulis satu hal dari jawaban AI yang dicek dan hasilnya\n\n\nBelum ada batas berhasil keseluruhan\nBatas minimal 3 dari 4 pada latihan mandiri\n\n\n\n\nIni contoh kecerdasan kolektif yang nyata: tiga komentar substantif dari tim lain, semuanya ditindaklanjuti dan dibalas di PR 46. Saran membuka isu untuk P-L01 belum dilakukan karena repositori menonaktifkan fitur Issue. Sekitar 50 detik."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida.html#peran-ii-ci-dan-ai",
+    "href": "portfolio/UAS/slides-taida.html#peran-ii-ci-dan-ai",
+    "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
+    "section": "Peran II, CI, dan AI",
+    "text": "Peran II, CI, dan AI\n\nII (individu): saya menulis prosedur, menghitung ulang angka dengan kalkulator, memutuskan isi revisi\nCI (kolektif): review Tim 02 dan sesi uji bersama Tim 01+02 mengubah isi artefak\nAI: tutor pada langkah 3 serta alat bantu draf dan pengecekan, selalu dengan pemeriksaan manusia\n\n\nJelaskan bahwa bantuan AI dideklarasikan di artefak: apa yang dipakai, untuk apa, dan bagaimana diperiksa. Keputusan isi tetap dari penulis. Sekitar 40 detik."
+  },
+  {
+    "objectID": "portfolio/UAS/slides-taida.html#keterbatasan-dan-langkah-berikutnya",
+    "href": "portfolio/UAS/slides-taida.html#keterbatasan-dan-langkah-berikutnya",
+    "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
+    "section": "Keterbatasan dan langkah berikutnya",
+    "text": "Keterbatasan dan langkah berikutnya\nKeterbatasan\n\nHanya 4 peserta uji dan satu konsep\nSatu sesi uji coba tutor tidak cukup untuk menilai perilakunya secara umum\nKemampuan mengenali kesalahan chatbot (S4) belum meningkat\nPR #46 masih terbuka; artefak berstatus draf\n\nLangkah berikutnya: tambah latihan pemeriksaan jawaban AI di langkah 5, lalu uji pada 1–2 peserta baru.\n\nSebutkan keterbatasan secara terbuka. Ini bagian dari pesan: bukti yang jujur lebih berguna daripada klaim yang besar. Sekitar 40 detik."
   },
   {
     "objectID": "portfolio/UAS/slides-taida.html#pesan-penutup",
     "href": "portfolio/UAS/slides-taida.html#pesan-penutup",
     "title": "Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman",
     "section": "Pesan penutup",
-    "text": "Pesan penutup\n\nGunakan AI untuk bertanya lebih baik, lalu buktikan sendiri bahwa Anda paham.\n\nArtefak dan bukti: PR #46 · PR #61\n\n(± 25 detik) Total sekitar 5 menit. Buka tanya jawab."
+    "text": "Pesan penutup\n\nGunakan AI untuk bertanya lebih baik, lalu buktikan sendiri bahwa Anda paham.\n\nCoba sekarang: kerjakan latihan mandiri tanpa AI, lalu cek skormu.\nArtefak dan bukti: PR #46 · PR #61\n\nRingkas dalam satu kalimat, ajak audiens mencoba latihan, lalu buka tanya jawab. Sekitar 30 detik."
   },
   {
     "objectID": "portfolio/UAS/paper-taida.html",
     "href": "portfolio/UAS/paper-taida.html",
     "title": "Belajar Konsep Sulit dengan AI Tanpa Kehilangan Pemahaman: Pesan TAIDA untuk Mahasiswa",
     "section": "",
-    "text": "Indeks · Slide 5 menit · Unduh PDF paper · Unduh PDF slide\nPenulis: Agastya Tristan Dhaniswara (18225093), Tim 01 — AI for Learning. Artefak: S-L01, Belajar satu konsep sulit dengan bantuan AI, PR #46."
+    "text": "Indeks · Slide presentasi · Unduh PDF paper · Unduh PDF slide\nPenulis: Agastya Tristan Dhaniswara (18225093), Tim 01 — AI for Learning. Artefak: S-L01, Belajar satu konsep sulit dengan bantuan AI, PR #46."
   },
   {
     "objectID": "portfolio/UAS/paper-taida.html#abstrak",
@@ -6209,9 +6279,9 @@
   {
     "objectID": "portfolio/UAS/slides-preview.html",
     "href": "portfolio/UAS/slides-preview.html",
-    "title": "Slide Presentasi 5 Menit — Pratinjau",
+    "title": "Slide Presentasi — Pratinjau",
     "section": "",
-    "text": "Indeks · Paper TAIDA\nSlide berjudul Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman (8 slide, sekitar 5 menit, dengan catatan pembicara).\n\nBuka PDF di tab baru\nUnduh PDF\nBuka slide interaktif (tekan S untuk tampilan pembicara, F untuk layar penuh)\n\n\n\nJika pratinjau tidak tampil di peramban Anda, gunakan tautan “Buka PDF di tab baru” di atas.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Paper TAIDA\nSlide berjudul Belajar Konsep Sulit dengan AI, Tanpa Kehilangan Pemahaman (18 slide, sekitar 14 menit, dengan catatan pembicara).\n\nBuka PDF di tab baru\nUnduh PDF\nBuka slide interaktif (tekan S untuk tampilan pembicara, F untuk layar penuh)\n\n\n\nJika pratinjau tidak tampil di peramban Anda, gunakan tautan “Buka PDF di tab baru” di atas.\n\n\n\n Kembali ke atas"
   },
   {
     "objectID": "portfolio/UTS/hasil_1.html",

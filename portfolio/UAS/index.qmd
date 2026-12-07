@@ -12,7 +12,7 @@ Indeks ini menghubungkan bukti kontribusi di repositori Triune. Pengelompokan di
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
 - [Paper pesan TAIDA](paper-taida.qmd) · [PDF](paper-taida.pdf)
-- [Slide 5 menit](slides-preview.qmd): [pratinjau PDF](slides-preview.qmd) · [PDF](slides-taida.pdf) · [slide interaktif](slides-taida.html)
+- [Slide presentasi](slides-preview.qmd): [pratinjau PDF](slides-preview.qmd) · [PDF](slides-taida.pdf) · [slide interaktif](slides-taida.html)
 
 ## Pemeriksaan submisi
 

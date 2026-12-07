@@ -15,6 +15,22 @@ format:
     footer: "KIPP Triune Academic Commons · Tim 01"
 ---
 
+## Peta presentasi
+
+Pesan disusun dengan kerangka **TAIDA**:
+
+| Tahap | Pertanyaan yang dijawab |
+|---|---|
+| **T**rust | Mengapa pesan ini layak dipercaya? |
+| **A**ttention | Apa yang mengejutkan dari konsep ini? |
+| **I**nterest | Bagaimana soal rumit menjadi mudah diikuti? |
+| **D**esire | Apa yang akan dimiliki pengguna setelahnya? |
+| **A**ction | Apa langkah konkret berikutnya? |
+
+::: {.notes}
+Perkenalkan diri dan artefak yang dikerjakan: S-L01, tutorial belajar satu konsep sulit dengan bantuan AI, bagian dari tema AI for Learning yang dikerjakan Tim 01. Jelaskan bahwa presentasi mengikuti lima tahap TAIDA dan setiap tahap didukung bukti dari repositori. Sekitar 45 detik.
+:::
+
 ## Masalahnya: jawaban cepat bukan pemahaman
 
 Tes mendeteksi **95%** orang sakit. Penyakit diderita **2%** populasi. Hasil tes seseorang positif.
@@ -22,18 +38,44 @@ Tes mendeteksi **95%** orang sakit. Penyakit diderita **2%** populasi. Hasil tes
 **Berapa peluang ia benar-benar sakit?**
 
 ::: {.notes}
-(± 40 detik) Buka dengan pertanyaan, minta audiens menebak. Banyak yang menjawab 95%.
+Minta audiens menebak dulu dengan mengangkat tangan. Biasanya banyak yang menjawab 95%. Katakan bahwa jawabannya akan terungkap sebentar lagi, dan bahwa kesalahan ini justru yang menjadi pintu masuk ke seluruh tutorial. Sekitar 45 detik.
 :::
 
-## Trust — jejaknya bisa diperiksa
+## Mengapa ini penting bagi portal
 
-- Tabel 1.000 orang mengikuti Gigerenzer & Hoffrage (1995), DOI dicocokkan ke Crossref
-- Angka acuan dihitung ulang dengan kalkulator
-- Transkrip uji coba disalin apa adanya, termasuk kelemahan tutor AI
-- Review Tim 02: 3 komentar, semuanya ditindaklanjuti
+- Pembaca portal adalah **mahasiswa lain** yang sedang macet pada konsep sulit
+- Godaan terbesar: tempel soal ke chatbot, **salin jawabannya**
+- Hasilnya tampak benar, tetapi **pemahaman belum terbentuk**
+- Sumber belajar yang hanya berisi jawaban tidak menolong mereka belajar
+- Yang dibutuhkan: **prosedur yang dapat diulang dan diperiksa**
 
 ::: {.notes}
-(± 40 detik) Kepercayaan datang dari bukti dan pengakuan batas.
+Hubungkan masalah dengan tugas kontribusi. Artefak di portal bukan kumpulan jawaban, melainkan prosedur belajar. Karena itu S-L01 dirancang sebagai tutorial dengan bukti kompetensi yang bisa diperiksa teman. Sekitar 45 detik.
+:::
+
+## Trust — setiap klaim punya jejak
+
+- Tabel 1.000 orang mengikuti **Gigerenzer & Hoffrage (1995)**, *Psychological Review* 102(4), 684–704
+- DOI dan metadata rujukan dicocokkan ke **Crossref**
+- Angka acuan dihitung ulang dengan skrip **dan** kalkulator: 19/68 ≈ 0,279; 60/106 ≈ 0,566; 45/83 ≈ 0,542
+- Soal latihan fiktif, tidak ada data pribadi
+
+::: {.notes}
+Tekankan bahwa kepercayaan dibangun dari hal yang bisa dicek orang lain. Rujukan diperiksa ke sumber metadata, angka dihitung ulang dengan dua cara, dan data yang dipakai fiktif sehingga aman dibagikan. Sekitar 45 detik.
+:::
+
+## Trust — kelemahan tutor AI dicatat, bukan disembunyikan
+
+Dari transkrip uji coba 14 giliran:
+
+1. **Giliran 1:** tutor membocorkan dua isian tabel (19 orang sakit positif, 980 orang sehat)
+2. **Giliran 3:** tutor salah mengutip hitungan saya
+3. **Giliran 3–14:** soal utama sudah selesai, tetapi tutor terus memberi soal lanjutan
+
+Ketiganya masuk tabel **troubleshooting** dan aturan **kapan boleh berhenti**.
+
+::: {.notes}
+Ini bagian penting untuk kepercayaan. Transkrip disalin tanpa diubah dan kelemahan tutor ditulis di catatan. Jelaskan bahwa pengakuan batas metode membuat pembaca lebih percaya pada bagian lain. Sekitar 50 detik.
 :::
 
 ## Attention — jawabannya bukan 95%
@@ -47,70 +89,172 @@ Tes mendeteksi **95%** orang sakit. Penyakit diderita **2%** populasi. Hasil tes
 Peluang sakit jika positif = 19 / 68 ≈ **27,9%**
 
 ::: {.notes}
-(± 45 detik) Penyebutnya semua yang positif (68), bukan semua yang sakit (20).
+Ungkap jawaban. Dari 1.000 orang, 20 sakit dan 19 di antaranya positif. Dari 980 orang sehat, 5 persen atau 49 orang positif palsu. Penyebutnya adalah semua yang positif, yaitu 68, bukan 20 orang yang sakit. Angka 95 persen adalah peluang positif jika sakit, bukan sebaliknya. Sekitar 60 detik.
+:::
+
+## Interest — dari persen ke jumlah orang
+
+Urutan mengisi tabel:
+
+1. Berapa yang **sakit** dan **sehat** dari 1.000 orang?
+2. Dari yang sakit, berapa yang **positif**?
+3. Dari yang sehat, berapa yang **keliru positif**?
+4. **Jumlahkan kolom Positif** — itu penyebutnya
+
+> Mengubah persen menjadi jumlah orang membuat peluang bersyarat terlihat, bukan sekadar dihafal.
+
+::: {.notes}
+Jelaskan alasan memakai frekuensi natural: orang lebih mudah bernalar dengan jumlah orang daripada dengan persen bertingkat. Inilah inti dari rujukan Gigerenzer dan Hoffrage. Sekitar 45 detik.
 :::
 
 ## Interest — prevalensi lebih menentukan daripada akurasi tes
 
-| Prevalensi | Peluang sakit jika positif |
-|---:|---:|
-| 1% | 8,3% |
-| 2% | 27,9% |
-| 10% | 50% |
-| 50% | 90% |
+| Contoh | Prevalensi | Peluang sakit jika positif |
+|---|---:|---:|
+| Populasi dengan gejala | 50% | 90% |
+| Contoh transkrip ke-2 | 10% | 50% |
+| Soal utama | 2% | 27,9% |
+| Penyakit langka | 1% | 8,3% |
+
+Tes pada contoh ke-2 justru **lebih buruk**, tetapi peluangnya **lebih tinggi**.
 
 ::: {.notes}
-(± 40 detik) Tes yang sama bisa memberi hasil sangat berbeda pada populasi berbeda. Karena itu skrining massal perlu tes konfirmasi.
+Dari transkrip: contoh ke-2 memakai tes dengan deteksi 90 persen dan positif palsu 10 persen, lebih buruk dari soal utama, namun peluangnya naik ke 50 persen karena prevalensi lebih tinggi. Pada penyakit langka, positif palsu dari kelompok sehat yang besar mendominasi penyebut. Sekitar 60 detik.
 :::
 
-## Desire — paham, bukan sekadar benar
+## Interest — mengapa skrining massal perlu tes konfirmasi
 
-Setelah 6 langkah S-L01, pengguna dapat:
-
-- menyusun tabel dari soal cerita
-- menunjuk penyebut yang tepat
-- mengerjakan ulang **tanpa catatan dan tanpa AI**
-- menemukan satu kesalahan pada jawaban AI
-
-**Sesi uji C-L01 (4 peserta):** skor 3 → 7,5 dari 10, *gain* 0,64
+- Pada populasi yang hampir semuanya sehat, sebagian besar hasil positif adalah **positif palsu**
+- Peluang sakit di balik hasil positif pertama masih rendah
+- Tes konfirmasi bekerja pada **kelompok positif** yang prevalensinya sudah lebih tinggi
+- Hasilnya: tidak ada salah diagnosis atau pengobatan yang tidak perlu
 
 ::: {.notes}
-(± 50 detik) Sebutkan batasnya: empat peserta, satu konsep, soal S4 masih rendah.
+Ini jawaban mahasiswa pada giliran 11 transkrip yang dinilai tutor lengkap. Gunakan untuk menunjukkan bahwa konsep ini punya konsekuensi nyata, bukan hanya soal hitungan. Sekitar 40 detik.
+:::
+
+## Desire — empat bukti kompetensi
+
+Setelah menjalankan S-L01, pengguna dapat:
+
+1. Menyusun **tabel 1.000 orang** dari soal cerita
+2. Menunjukkan **penyebut** yang tepat
+3. Mengerjakan ulang soal **tanpa catatan dan tanpa AI**
+4. Menemukan **satu kesalahan** pada jawaban AI, atau menjelaskan mengapa jawabannya sudah benar
+
+Setiap bukti dapat **diperiksa oleh teman**.
+
+::: {.notes}
+Keinginan yang dibangun adalah ingin benar-benar paham, bukan sekadar benar. Keempat bukti ini adalah janji tutorial dan sekaligus ukuran keberhasilannya. Sekitar 45 detik.
+:::
+
+## Desire — hasil uji pada pengguna di luar tim
+
+Sesi uji C-L01: **4 peserta** di luar Tim 01–02, belum belajar probabilitas
+
+| Ukuran | Hasil |
+|---|---|
+| Skor rata-rata sebelum | 3 dari 10 |
+| Skor rata-rata sesudah | **7,5 dari 10** |
+| *Normalized gain* rata-rata | **0,64** |
+| Memenuhi semua kriteria | 2 dari 4 peserta |
+| Soal S4 (mengenali kesalahan chatbot) | **tetap rendah** |
+
+::: {.notes}
+Sebutkan bahwa sesi uji dikerjakan Tim 01 dan Tim 02 pada 6 Desember 2026 dengan prompt P-L01 versi 0.4 di Gemini versi web, dan data per peserta ada di PR 61. Jujur soal batasnya: hanya empat peserta dan satu konsep, jadi belum bisa digeneralisasi. Soal S4 yang tetap rendah menjadi temuan utama untuk revisi berikutnya. Sekitar 60 detik.
 :::
 
 ## Action — enam langkah S-L01
 
-1. Coba sendiri dulu, tanpa AI
-2. Ubah persen menjadi tabel 1.000 orang
-3. Pakai tutor AI (P-L01) hanya saat macet
-4. Tutup catatan, kerjakan ulang tanpa AI
-5. Periksa jawaban, termasuk jawaban AI
-6. Jelaskan dengan kata sendiri
-
-**Batas berhasil:** minimal 3 dari 4 soal latihan tanpa AI
+| # | Langkah | Waktu |
+|---|---|---|
+| 1 | Coba sendiri dulu, tanpa AI; tulis "aku macet di bagian ..." | 5 mnt |
+| 2 | Ubah persen menjadi tabel 1.000 orang | 5 mnt |
+| 3 | Pakai tutor AI (P-L01) **hanya saat macet** | 10–15 mnt |
+| 4 | Tutup catatan, kerjakan ulang tanpa AI | 5 mnt |
+| 5 | Periksa jawaban, termasuk jawaban AI | 5 mnt |
+| 6 | Jelaskan dengan kata sendiri | 3 mnt |
 
 ::: {.notes}
-(± 50 detik) Ajakan: coba soal latihan mandiri tanpa AI, lalu cek skornya.
+Total sekitar 30 sampai 40 menit. Tekankan dua hal: AI baru dipakai setelah mencoba sendiri, dan langkah 4 wajib karena paham semu mudah terjadi saat hanya membaca jawaban AI. Sekitar 50 detik.
 :::
 
-## II, CI, dan AI
+## Action — seperti apa tutor yang baik bertanya
 
-- **II:** saya menulis prosedur dan memeriksa ulang angka
-- **CI:** review Tim 02 dan sesi uji bersama Tim 01+02 mengubah isi artefak
-- **AI:** tutor pada langkah 3, selalu dengan pemeriksaan manusia
+> **Mahasiswa:** Upaya saya: sekitar 20%... saya bingung menggunakan cara apa
+>
+> **Tutor:** ...95% × 2% itu sekitar 19 dari setiap 1.000 orang sakit dan positif. Dari 980 orang sehat, berapa yang hasil tesnya positif?
+>
+> **Tutor (giliran 3):** Dengan kata-katamu sendiri, kenapa penyebutnya 68 orang yang hasilnya positif, bukan 20 orang yang sakit?
 
-**Keterbatasan:** 4 peserta uji, satu konsep, kemampuan mengenali kesalahan chatbot masih rendah, PR #46 masih terbuka
+Tutor bertanya; **mahasiswa yang menghitung**.
 
 ::: {.notes}
-(± 40 detik) Jelaskan bahwa AI membantu draf dan tutor, keputusan isi tetap dari penulis.
+Kutipan dari transkrip uji coba. Pertanyaan giliran 1 paling membantu, tetapi juga membocorkan sebagian langkah, itulah sebabnya ada baris troubleshooting. Pertanyaan giliran 3 adalah contoh pertanyaan yang memaksa mahasiswa menjelaskan sendiri. Sekitar 50 detik.
+:::
+
+## Action — latihan mandiri dan batas berhasil
+
+1. Penyakit 8%, tes mendeteksi 75%, positif palsu 5% → **60 / 106 ≈ 56,6%**
+2. Email penipuan 5%, ditandai 90%, email biasa keliru ditandai 4% → **45 / 83 ≈ 54,2%**
+
+| Skor tiap soal | Kriteria |
+|---|---|
+| 2 | Tabel benar, penyebut seluruh yang positif, jawaban benar |
+| 1 | Tabel benar tetapi salah hitung, atau jawaban tanpa tabel |
+| 0 | Memakai angka deteksi atau penyebut salah |
+
+**Batas berhasil: minimal 3 dari 4**, tanpa AI dan tanpa catatan
+
+::: {.notes}
+Soal kedua adalah soal transfer: konsep yang sama pada konteks berbeda. Batas berhasil muncul dari komentar review Tim 02. Sekitar 50 detik.
+:::
+
+## Review Tim 02 mengubah artefak
+
+| Komentar reviewer | Revisi yang saya lakukan |
+|---|---|
+| Troubleshooting belum memuat masalah nyata | Ditambah baris "AI membocorkan angka antara" dan "AI terus memberi soal lanjutan" |
+| Bukti kompetensi nomor 4 belum punya langkah eksplisit | Langkah 5: tulis satu hal dari jawaban AI yang dicek dan hasilnya |
+| Belum ada batas berhasil keseluruhan | Batas minimal 3 dari 4 pada latihan mandiri |
+
+::: {.notes}
+Ini contoh kecerdasan kolektif yang nyata: tiga komentar substantif dari tim lain, semuanya ditindaklanjuti dan dibalas di PR 46. Saran membuka isu untuk P-L01 belum dilakukan karena repositori menonaktifkan fitur Issue. Sekitar 50 detik.
+:::
+
+## Peran II, CI, dan AI
+
+- **II (individu):** saya menulis prosedur, menghitung ulang angka dengan kalkulator, memutuskan isi revisi
+- **CI (kolektif):** review Tim 02 dan sesi uji bersama Tim 01+02 mengubah isi artefak
+- **AI:** tutor pada langkah 3 serta alat bantu draf dan pengecekan, **selalu dengan pemeriksaan manusia**
+
+::: {.notes}
+Jelaskan bahwa bantuan AI dideklarasikan di artefak: apa yang dipakai, untuk apa, dan bagaimana diperiksa. Keputusan isi tetap dari penulis. Sekitar 40 detik.
+:::
+
+## Keterbatasan dan langkah berikutnya
+
+**Keterbatasan**
+
+- Hanya 4 peserta uji dan satu konsep
+- Satu sesi uji coba tutor tidak cukup untuk menilai perilakunya secara umum
+- Kemampuan mengenali kesalahan chatbot (S4) belum meningkat
+- PR #46 masih terbuka; artefak berstatus draf
+
+**Langkah berikutnya:** tambah latihan pemeriksaan jawaban AI di langkah 5, lalu uji pada 1–2 peserta baru.
+
+::: {.notes}
+Sebutkan keterbatasan secara terbuka. Ini bagian dari pesan: bukti yang jujur lebih berguna daripada klaim yang besar. Sekitar 40 detik.
 :::
 
 ## Pesan penutup
 
 > Gunakan AI untuk bertanya lebih baik, lalu buktikan sendiri bahwa Anda paham.
 
+**Coba sekarang:** kerjakan latihan mandiri tanpa AI, lalu cek skormu.
+
 Artefak dan bukti: [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46) · [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)
 
 ::: {.notes}
-(± 25 detik) Total sekitar 5 menit. Buka tanya jawab.
+Ringkas dalam satu kalimat, ajak audiens mencoba latihan, lalu buka tanya jawab. Sekitar 30 detik.
 :::

@@ -3,7 +3,7 @@ title: "Belajar Konsep Sulit dengan AI Tanpa Kehilangan Pemahaman: Pesan TAIDA u
 status: "Siap dinilai"
 ---
 
-[Indeks](index.qmd) · [Slide 5 menit](slides-preview.qmd) · [Unduh PDF paper](paper-taida.pdf) · [Unduh PDF slide](slides-taida.pdf)
+[Indeks](index.qmd) · [Slide presentasi](slides-preview.qmd) · [Unduh PDF paper](paper-taida.pdf) · [Unduh PDF slide](slides-taida.pdf)
 
 **Penulis:** Agastya Tristan Dhaniswara (18225093), Tim 01 — AI for Learning. **Artefak:** S-L01, *Belajar satu konsep sulit dengan bantuan AI*, [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46).
 
