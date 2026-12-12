@@ -1,217 +1,796 @@
 <!DOCTYPE html>
-<html lang="id">
-<head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
+
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lembar Kerja Bab 05 — Wawancara Penemuan Kebutuhan</title>
-<meta name="description" content="Lembar Kerja Bab 5: Rekan Kerja dan Pelanggan: Menciptakan Nilai Bersama — Wawancara Penemuan Kebutuhan & Customer Problem Statement">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Lembar Kerja Bab 05 – Portfolio KIPP-2</title>
 <style>
-*,*::before,*::after{box-sizing:border-box}
-:root{
-  --bg:#ffffff; --panel:#ffffff; --fg:#1f2328; --muted:#59636e;
-  --border:#d1d9e0; --stripe:#f6f8fa; --code-bg:#eff1f3;
-  --link:#0969da; --accent:#8250df; --accent-bg:#fbefff;
-  --ok:#1a7f37; --ok-bg:#dafbe1; --warn:#9a6700; --warn-bg:#fff8c5;
-  --todo:#59636e; --todo-bg:#eaeef2;
-  --radius:8px;
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
 }
-@media (prefers-color-scheme:dark){
-  :root{
-    --bg:#0d1117; --panel:#161b22; --fg:#e6edf3; --muted:#9198a1;
-    --border:#3d444d; --stripe:#161b22; --code-bg:#21262d;
-    --link:#4493f8; --accent:#d2a8ff; --accent-bg:#2d1b3d;
-    --ok:#3fb950; --ok-bg:#12261a; --warn:#d29922; --warn-bg:#2b2412;
-    --todo:#9198a1; --todo-bg:#21262d;
-  }
-}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);line-height:1.65;
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;
-  font-size:16px}
-.wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
-a{color:var(--link);text-decoration:none}
-a:hover{text-decoration:underline}
-
-.crumb{font-size:.8rem;color:var(--muted);margin-bottom:10px}
-.crumb span+span::before{content:"/";margin:0 8px;opacity:.6}
-h1{font-size:1.9rem;line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
-.desc{color:var(--muted);margin:0 0 18px}
-
-.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
-.meta li{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);
-  background:var(--stripe);border:1px solid var(--border);border-radius:99px;padding:3px 11px}
-.meta b{color:var(--fg);font-weight:600}
-.badge{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 9px;
-  border-radius:99px;border:1px solid transparent;white-space:nowrap}
-.b-ok{color:var(--ok);background:var(--ok-bg);border-color:color-mix(in srgb,var(--ok) 30%,transparent)}
-.b-warn{color:var(--warn);background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
-.b-todo{color:var(--todo);background:var(--todo-bg);border-color:var(--border)}
-.b-accent{color:var(--accent);background:var(--accent-bg);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
-
-nav.weeks{border:1px solid var(--border);border-radius:var(--radius);
-  background:var(--panel);padding:8px;margin:0 0 32px;
-  display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:.85rem}
-nav.weeks .lbl{color:var(--muted);padding:0 8px 0 6px;font-size:.75rem;
-  text-transform:uppercase;letter-spacing:.06em}
-nav.weeks a{padding:4px 10px;border-radius:6px;color:var(--fg);border:1px solid transparent}
-nav.weeks a:hover{background:var(--stripe);border-color:var(--border);text-decoration:none}
-nav.weeks a[aria-current]{background:var(--accent-bg);color:var(--accent);
-  border-color:color-mix(in srgb,var(--accent) 35%,transparent);font-weight:600}
-
-main h2{font-size:1.22rem;margin:34px 0 12px;padding-bottom:7px;
-  border-bottom:1px solid var(--border);letter-spacing:-.01em}
-main h2:first-child{margin-top:0}
-main h3{font-size:1.03rem;margin:22px 0 8px}
-main p{margin:0 0 12px}
-main ul,main ol{margin:0 0 12px;padding-left:1.4em}
-main li{margin:3px 0}
-main strong{font-weight:650}
-main code{background:var(--code-bg);border-radius:5px;padding:.15em .38em;
-  font-size:.87em;font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
-
-.tw{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);
-  margin:0 0 16px;-webkit-overflow-scrolling:touch}
-table{border-collapse:collapse;width:100%;font-size:.9rem}
-th,td{padding:9px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
-thead th{background:var(--stripe);font-weight:650;white-space:nowrap;color:var(--fg)}
-tbody tr:last-child td{border-bottom:0}
-tbody tr:nth-child(even){background:color-mix(in srgb,var(--stripe) 55%,transparent)}
-td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-th.num{text-align:right}
-
-.evidence-block{border:1px solid var(--border);border-left:4px solid var(--accent);
-  background:var(--stripe);border-radius:var(--radius);padding:14px 18px;margin:0 0 16px}
-.evidence-block>p:first-child{margin-top:0}
-.evidence-block>p:last-child{margin-bottom:0}
-
-.callout{border:1px solid var(--border);border-left:4px solid var(--link);
-  background:var(--stripe);border-radius:var(--radius);padding:12px 18px;margin:0 0 18px}
-.callout .t{font-weight:650;display:block;margin-bottom:4px;color:var(--link)}
-
-.total{border:1px solid var(--border);border-radius:var(--radius);
-  background:var(--panel);padding:12px 18px;margin:20px 0 0;
-  font-size:1rem;font-weight:650;display:flex;justify-content:space-between;gap:12px;align-items:center}
-.total span{color:var(--muted);font-weight:400;font-size:.85rem}
-.total em{font-style:normal;font-size:1.25rem;color:var(--accent)}
-
-footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);
-  color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
-@media (max-width:600px){
-  .wrap{padding:24px 14px 48px}
-  h1{font-size:1.5rem}
-}
-@media print{
-  nav.weeks,.crumb,footer{display:none}
-  body{font-size:12px}
-  .wrap{max-width:none;padding:0}
-  .tw{overflow:visible}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
 }
 </style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../assets/logo.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-795ae1ca5c1dbc58ec319c3e1f3f461f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Tidak ada hasil",
+    "search-matching-documents-text": "dokumen cocok",
+    "search-copy-link-title": "Salin tautan untuk mencari",
+    "search-hide-matches-text": "Sembunyikan kecocokan lainnya",
+    "search-more-match-text": "kecocokan lainnya di dokumen ini",
+    "search-more-matches-text": "kecocokan lainnya di dokumen ini",
+    "search-clear-button-title": "Hapus",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Batal",
+    "search-submit-button-title": "Kirim",
+    "search-label": "Mencari"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
 </head>
-<body>
-<div class="wrap">
-<nav class="crumb"><span>Lembar Kerja</span><span>LK 05</span></nav>
-<nav class="weeks"><span class="lbl">Lembar Kerja</span><a href="lk-01.html">LK 01</a><a href="lk-02.html">LK 02</a><a href="lk-03.html">LK 03</a><a href="lk-04.html">LK 04</a><a href="lk-05.html" aria-current="page">LK 05</a><a href="lk-06.html">LK 06</a><a href="lk-07.html">LK 07</a><a href="lk-09.html">LK 09</a><a href="lk-10.html">LK 10</a><a href="lk-11.html">LK 11</a><a href="lk-12.html">LK 12</a><a href="lk-13.html">LK 13</a><a href="lk-14.html">LK 14</a><a href="index.html">Indeks</a></nav>
 
-<h1>Wawancara Penemuan Kebutuhan</h1>
-<p class="desc">Bahan Kajian: Bab 5 — Rekan Kerja dan Pelanggan: Menciptakan Nilai Bersama (Customer Problem Statement)</p>
-<ul class="meta">
-  <li>Bab <b>05</b></li>
-  <li>Status <span class="badge b-ok">Selesai</span></li>
-  <li>Pewawancara: <b>Agastya Tristan Dhaniswara (18225093)</b></li>
-  <li>Narasumber: <b>Ariya (Bendahara Kelas STI 2025)</b></li>
-  <li>Konteks: <b>Pengelolaan Kas Kelas &amp; Logistik Lab</b></li>
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../assets/logo.png" alt="" class="navbar-logo light-content">
+    <img src="../assets/logo.png" alt="" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Portfolio KIPP-2</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Mencari"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Beranda</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../course/index.html"> 
+<span class="menu-text">Perkuliahan</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../portfolio/index.html"> 
+<span class="menu-text">Portfolio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../examples/index.html"> 
+<span class="menu-text">Contoh</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../lk/index.html"> 
+<span class="menu-text">Lembar Kerja</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../slides.html"> 
+<span class="menu-text">Slide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../slides-pdf/index.html"> 
+<span class="menu-text">Slide PDF</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../assessment/index.html"> 
+<span class="menu-text">Assessment</span></a>
+  </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">Profil</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#lembar-kerja-praktis-wawancara-penemuan-kebutuhan-formula-pernyataan-masalah-pelanggan" id="toc-lembar-kerja-praktis-wawancara-penemuan-kebutuhan-formula-pernyataan-masalah-pelanggan" class="nav-link active" data-scroll-target="#lembar-kerja-praktis-wawancara-penemuan-kebutuhan-formula-pernyataan-masalah-pelanggan">LEMBAR KERJA PRAKTIS: WAWANCARA PENEMUAN KEBUTUHAN &amp; FORMULA PERNYATAAN MASALAH PELANGGAN</a>
+  <ul class="collapse">
+  <li><a href="#pengantar-nilai-ada-dalam-pengalaman-penerima" id="toc-pengantar-nilai-ada-dalam-pengalaman-penerima" class="nav-link" data-scroll-target="#pengantar-nilai-ada-dalam-pengalaman-penerima">📌 PENGANTAR: NILAI ADA DALAM PENGALAMAN PENERIMA</a></li>
+  <li><a href="#fase-1-persiapan-wawancara-5-pertanyaan-penemuan" id="toc-fase-1-persiapan-wawancara-5-pertanyaan-penemuan" class="nav-link" data-scroll-target="#fase-1-persiapan-wawancara-5-pertanyaan-penemuan">🛠️ FASE 1: PERSIAPAN &amp; WAWANCARA (5 PERTANYAAN PENEMUAN)</a>
+  <ul class="collapse">
+  <li><a href="#repertoar-pertanyaan-profesional-tambahan" id="toc-repertoar-pertanyaan-profesional-tambahan" class="nav-link" data-scroll-target="#repertoar-pertanyaan-profesional-tambahan">💡 Repertoar Pertanyaan Profesional Tambahan:</a></li>
+  </ul></li>
+  <li><a href="#fase-2-lembar-pengerjaan-mahasiswa" id="toc-fase-2-lembar-pengerjaan-mahasiswa" class="nav-link" data-scroll-target="#fase-2-lembar-pengerjaan-mahasiswa">📝 FASE 2: LEMBAR PENGERJAAN MAHASISWA</a>
+  <ul class="collapse">
+  <li><a href="#profil-narasumber-disamarkan-demi-privasi" id="toc-profil-narasumber-disamarkan-demi-privasi" class="nav-link" data-scroll-target="#profil-narasumber-disamarkan-demi-privasi">👥 1. Profil Narasumber (Disamarkan Demi Privasi)</a></li>
+  <li><a href="#profil-narasumber" id="toc-profil-narasumber" class="nav-link" data-scroll-target="#profil-narasumber">👥 1. Profil Narasumber</a></li>
+  <li><a href="#log-catatan-wawancara-gunakan-5-pertanyaan-penemuan" id="toc-log-catatan-wawancara-gunakan-5-pertanyaan-penemuan" class="nav-link" data-scroll-target="#log-catatan-wawancara-gunakan-5-pertanyaan-penemuan">📓 2. Log Catatan Wawancara (Gunakan 5 Pertanyaan Penemuan)</a></li>
+  </ul></li>
+  <li><a href="#fase-3-formulasi-pernyataan-masalah-pelanggan" id="toc-fase-3-formulasi-pernyataan-masalah-pelanggan" class="nav-link" data-scroll-target="#fase-3-formulasi-pernyataan-masalah-pelanggan">✒️ FASE 3: FORMULASI PERNYATAAN MASALAH PELANGGAN</a>
+  <ul class="collapse">
+  <li><a href="#formula-standar" id="toc-formula-standar" class="nav-link" data-scroll-target="#formula-standar">📐 Formula Standar:</a></li>
+  <li><a href="#draft-1-pernyataan-masalah-awal-sebelum-konfirmasi" id="toc-draft-1-pernyataan-masalah-awal-sebelum-konfirmasi" class="nav-link" data-scroll-target="#draft-1-pernyataan-masalah-awal-sebelum-konfirmasi">✍️ Draft 1: Pernyataan Masalah Awal (Sebelum Konfirmasi)</a></li>
+  <li><a href="#draft-2-pernyataan-masalah-terkonfirmasi-setelah-konfirmasi" id="toc-draft-2-pernyataan-masalah-terkonfirmasi-setelah-konfirmasi" class="nav-link" data-scroll-target="#draft-2-pernyataan-masalah-terkonfirmasi-setelah-konfirmasi">🔄 Draft 2: Pernyataan Masalah Terkonfirmasi (Setelah Konfirmasi)</a></li>
+  </ul></li>
+  <li><a href="#fase-4-refleksi-intrapribadi" id="toc-fase-4-refleksi-intrapribadi" class="nav-link" data-scroll-target="#fase-4-refleksi-intrapribadi">🎯 FASE 4: REFLEKSI INTRAPRIBADI</a></li>
+  <li><a href="#fase-5-rubrik-penilaian-mandiri-self-assessment" id="toc-fase-5-rubrik-penilaian-mandiri-self-assessment" class="nav-link" data-scroll-target="#fase-5-rubrik-penilaian-mandiri-self-assessment">📊 FASE 5: RUBRIK PENILAIAN MANDIRI (SELF-ASSESSMENT)</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
 
-<main>
-<div class="callout">
-  <span class="t">Kutipan Inspirasi:</span>
-  <p><em>“Produk yang canggih belum tentu bernilai. Nilai lahir ketika pengetahuan, pekerjaan, dan layanan sungguh-sungguh menjawab persoalan manusia.”</em></p>
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Lembar Kerja Bab 05</h1>
 </div>
 
-<h2>1. Fase 1: Log Catatan Wawancara (5 Pertanyaan Penemuan)</h2>
-<div class="evidence-block">
-  <p><strong>1. Kejadian Nyata &amp; Contoh Konkret:</strong><br>
-  <em>Agas:</em> "Ariya, boleh ceritakan satu kejadian nyata minggu lalu saat kamu merasa paling kewalahan mengelola catatan uang kas kelas?"<br>
-  <em>Ariya:</em> "Minggu lalu saat praktikum Basis Data, asisten lab minta kita mendadak fotokopi lembar kerja rangkuman 40 lembar seharga Rp20.000 dan beli dua spidol whiteboard Rp15.000. Karena buru-buru masuk lab, aku langsung bayar pakai uang kas fisik di dompetku. Tapi setelah itu ada kuliah lain, dan aku lupa mencatat pengeluaran itu. Pas akhir bulan pas rekapitulasi, uang fisik di tanganku kurang Rp35.000 dibanding catatan buku kas."</p>
 
-  <p><strong>2. Dampak Nyata &amp; Beban Masalah:</strong><br>
-  Ariya harus menyisir ulang riwayat chat WhatsApp kelas selama 2 jam untuk mencocokkan nota dan kuitansi, mengalami kecemasan (<em>anxiety</em>) karena takut dicurigai menyalahgunakan uang kelas, dan akhirnya sempat menutupi selisih Rp35.000 dari uang sakunya sendiri sebelum nota fotokopi ditemukan di tasnya.</p>
 
-  <p><strong>3. Pemetaan Pihak Terdampak:</strong><br>
-  1. Ariya (Bendahara): Terbebani mental dan waktu pribadinya terbuang menyisir transaksi manual.<br>
-  2. Seluruh Mahasiswa Kelas: Berisiko menerima laporan kas bulanan yang tertunda dan tidak akurat.<br>
-  3. Ketua Kelas (Randy): Ikut bertanggung jawab secara moral atas transparansi akuntabilitas kas angkatan.</p>
+<div class="quarto-title-meta">
 
-  <p><strong>4. Gambaran Keadaan yang Lebih Baik (Hasil Akhir, Bukan Fitur):</strong><br>
-  Ariya mampu mencatat setiap pengeluaran kas kecil dalam waktu kurang dari 10 detik langsung dari ponselnya seketika setelah transaksi terjadi, dengan saldo kas terbarui secara otomatis dan transparan tanpa ada selisih di akhir periode.</p>
+    
+  
+    
+  </div>
+  
 
-  <p><strong>5. Batasan &amp; Kendala Lapangan:</strong><br>
-  1. Waktu: Transaksi terjadi spontan saat jalan di lorong kampus atau pergantian kelas tanpa laptop.<br>
-  2. Kemampuan Teknis: Ariya masih dalam tahap awal belajar OOP dan belum terbiasa mengoperasikan CLI kompleks untuk rutinitas harian.<br>
-  3. Akses: Format pencatatan harus mobile dan mudah diekspor untuk audit perwakilan kelas.</p>
-</div>
 
-<h2>2. Fase 2: Formulasi Pernyataan Masalah Pelanggan (CPS)</h2>
+</header>
 
-<h3>Draft 1: Pernyataan Masalah Awal (Sebelum Konfirmasi)</h3>
-<div class="evidence-block">
-  <p><em>"Ariya selaku Bendahara Kelas mengalami kesulitan melacak pengeluaran kas operasional kecil yang terjadi spontan ketika jam pergantian praktikum di kampus, sehingga timbul selisih saldo fisik dan laporan pembukuan di akhir bulan. Ia membutuhkan cara mencatat pengeluaran secara cepat dan otomatis mengetahui saldo terkini, dengan mempertimbangkan mobilitas tinggi tanpa laptop dan kemampuan teknis operasional yang praktis."</em></p>
-</div>
 
-<h3>Draft 2: Pernyataan Masalah Terkonfirmasi (Setelah Konfirmasi Bersama Ariya)</h3>
-<div class="evidence-block" style="border-left-color: var(--ok);">
-  <p><em>"Ariya selaku Bendahara Kelas mengalami tercecernya pencatatan arus keluar belanja operasional mikro ketika menangani kebutuhan mendadak kelas di lorong kampus, sehingga saldo fisik dompet kas kerap berselisih dengan rekapitulasi akhir bulan dan memicu beban mental nombok uang pribadi. Ia membutuhkan kemampuan mencatat transaksi keluar seketika dalam hitungan detik langsung dari ponsel serta verifikasi saldo otomatis, dengan mempertimbangkan keterbatasan waktu antar-kuliah, kenyamanan antarmuka yang sederhana, dan tanpa menuntut eksekusi program koding yang rumit."</em></p>
-</div>
-
-<h2>3. Fase 3: Refleksi Intrapribadi</h2>
-<div class="evidence-block">
-  <p>Pada awal wawancara, ego teknis saya sebagai mahasiswa informatika sangat kuat menggoda untuk langsung menyodorkan solusi "aplikasi bot WhatsApp terintegrasi database PostgreSQL". Namun saya berusaha keras menahan diri dan memilih mendengarkan cerita konkret Ariya terlebih dahulu. Dari proses menyimak ini, asumsi awal saya bahwa masalahnya terletak pada "mahasiswa susah ditagih bayar kas" ternyata keliru total; masalah sebenarnya adalah arus keluar mikro yang tercecer karena antarmuka pencatatan yang terlalu kaku.</p>
-  <p>Langkah kecil nyata yang segera saya tepati untuk menjaga kepercayaan Ariya adalah membuatkan template formulir pencatatan mobile sederhana yang langsung terhubung ke spreadsheet tervalidasi dalam waktu 24 jam, sembari memodelkan problem riil ini ke dalam class diagram untuk laporan praktikum OOP saya tanpa membebani rutinitas harian Ariya.</p>
-</div>
-
-<h2>4. Fase 4: Rubrik Penilaian Mandiri</h2>
-<div class="tw">
-<table>
+<section id="lembar-kerja-praktis-wawancara-penemuan-kebutuhan-formula-pernyataan-masalah-pelanggan" class="level1">
+<h1>LEMBAR KERJA PRAKTIS: WAWANCARA PENEMUAN KEBUTUHAN &amp; FORMULA PERNYATAAN MASALAH PELANGGAN</h1>
+<p><em>Materi Pendamping Penugasan Bab 5: Rekan Kerja dan Pelanggan: Menciptakan Nilai Bersama</em></p>
+<hr>
+<blockquote class="blockquote">
+<p><strong>“Produk yang canggih belum tentu bernilai. Nilai lahir ketika pengetahuan, pekerjaan, dan layanan sungguh-sungguh menjawab persoalan manusia.”</strong> — <em>Komunikasi Interpersonal dan Publik</em>, Bab 5</p>
+</blockquote>
+<hr>
+<section id="pengantar-nilai-ada-dalam-pengalaman-penerima" class="level2">
+<h2 class="anchored" data-anchor-id="pengantar-nilai-ada-dalam-pengalaman-penerima">📌 PENGANTAR: NILAI ADA DALAM PENGALAMAN PENERIMA</h2>
+<p>Sebagai calon profesional, kesalahan terbesar yang sering kita lakukan adalah <strong>terlalu cepat menyodorkan solusi atau membuat fitur sebelum benar-benar memahami masalahnya</strong>. Permintaan awal dari rekan kerja atau pelanggan (seperti meminta dibuatkan “aplikasi baru”, “pemberitahuan SMS”, atau “sistem pencatatan otomatis”) sering kali bukanlah solusi terbaik. Kebutuhan nyata mereka mungkin hanyalah akses informasi yang lebih cepat, kejelasan pembagian tugas, atau pengurangan waktu tunggu.</p>
+<p>Lembar kerja ini dirancang untuk menuntun Anda melakukan <strong>Wawancara Penemuan Kebutuhan</strong> yang berempati, mendengarkan secara mendalam sebelum menjelaskan, serta merumuskan <strong>Pernyataan Masalah Pelanggan</strong> (<em>Customer Problem Statement</em>) secara presisi.</p>
+<hr>
+</section>
+<section id="fase-1-persiapan-wawancara-5-pertanyaan-penemuan" class="level2">
+<h2 class="anchored" data-anchor-id="fase-1-persiapan-wawancara-5-pertanyaan-penemuan">🛠️ FASE 1: PERSIAPAN &amp; WAWANCARA (5 PERTANYAAN PENEMUAN)</h2>
+<p>Sebelum melakukan wawancara selama 15–20 menit dengan narasumber (rekan kerja, mahasiswa, staf kampus, atau pemilik usaha mikro di sekitar Anda), pelajari <strong>5 Pertanyaan Penemuan</strong> berikut yang berfungsi sebagai kompas penelusuran Anda:</p>
+<ol type="1">
+<li><strong>Apa yang sedang terjadi?</strong> (Minta contoh peristiwa secara konkret, bukan penjelasan umum).</li>
+<li><strong>Mengapa hal itu menjadi masalah?</strong> (Temukan dampak nyata, beban, kerugian, atau hambatan emosionalnya).</li>
+<li><strong>Siapa yang terdampak?</strong> (Kenali pribadi dan peran spesifik mereka dalam sistem tersebut).</li>
+<li><strong>Keadaan yang lebih baik seperti apa?</strong> (Rumuskan hasil akhir yang diharapkan, bukan berupa fitur atau teknologi tertentu).</li>
+<li><strong>Apa kendalanya?</strong> (Periksa batas-batas nyata seperti waktu, biaya, kebijakan, kemampuan teknis, dan risiko).</li>
+</ol>
+<section id="repertoar-pertanyaan-profesional-tambahan" class="level3">
+<h3 class="anchored" data-anchor-id="repertoar-pertanyaan-profesional-tambahan">💡 Repertoar Pertanyaan Profesional Tambahan:</h3>
+<p>Jika narasumber mengalami kebuntuan selama wawancara, gunakan jenis pertanyaan berikut secara proporsional: * <strong>Pertanyaan Tertutup (Memastikan fakta):</strong> <em>“Apakah laporan ini dikirimkan setiap hari Senin?”</em> * <strong>Pertanyaan Klarifikasi (Memeriksa istilah):</strong> <em>“Apa yang Ibu maksud dengan sistem yang ‘siap digunakan’?”</em> * <strong>Pertanyaan Dampak (Memahami akibat):</strong> <em>“Siapa saja yang akan terhambat jika data ini terlambat Anda terima?”</em> * <strong>Pertanyaan Masa Depan (Merumuskan hasil):</strong> <em>“Jika masalah ini selesai, seperti apa alur kerja ideal yang Anda bayangkan?”</em></p>
+<p><em>⚠️ <strong>Pemberitahuan Etis &amp; Privasi:</strong> Pastikan Anda mendapatkan persetujuan lisan/tertulis dari narasumber, jelaskan bahwa data sensitif mereka akan dilindungi/disamarkan, dan wawancara bersifat sukarela.</em></p>
+<hr>
+</section>
+</section>
+<section id="fase-2-lembar-pengerjaan-mahasiswa" class="level2">
+<h2 class="anchored" data-anchor-id="fase-2-lembar-pengerjaan-mahasiswa">📝 FASE 2: LEMBAR PENGERJAAN MAHASISWA</h2>
+<section id="profil-narasumber-disamarkan-demi-privasi" class="level3">
+<h3 class="anchored" data-anchor-id="profil-narasumber-disamarkan-demi-privasi">👥 1. Profil Narasumber (Disamarkan Demi Privasi)</h3>
+</section>
+<section id="profil-narasumber" class="level3">
+<h3 class="anchored" data-anchor-id="profil-narasumber">👥 1. Profil Narasumber</h3>
+<ul>
+<li><strong>Nama Narasumber:</strong> Ariya</li>
+<li><strong>Peran/Pekerjaan Nyata:</strong> Bendahara Kelas Mahasiswa STI 2025 (Semester 3)</li>
+<li><strong>Domain Hubungan:</strong> Rekan Mahasiswa / Rekan Kerja Operasional Kelas</li>
+<li><strong>Konteks Lingkungan:</strong> Pengelolaan Keuangan Kas Kelas dan Pengadaan Logistik Praktikum Lab Komputer STI ITB</li>
+</ul>
+<hr>
+</section>
+<section id="log-catatan-wawancara-gunakan-5-pertanyaan-penemuan" class="level3">
+<h3 class="anchored" data-anchor-id="log-catatan-wawancara-gunakan-5-pertanyaan-penemuan">📓 2. Log Catatan Wawancara (Gunakan 5 Pertanyaan Penemuan)</h3>
+<section id="pertanyaan-1-kejadian-nyata-contoh-konkret" class="level4">
+<h4 class="anchored" data-anchor-id="pertanyaan-1-kejadian-nyata-contoh-konkret"><strong>Pertanyaan 1: Kejadian Nyata &amp; Contoh Konkret</strong></h4>
+<ul>
+<li><em>Tuliskan pertanyaan Anda &amp; contoh kasus nyata yang diceritakan narasumber:</em><br>
+&gt; <strong>Pertanyaan Agas:</strong> “Ariya, boleh ceritakan satu kejadian nyata minggu lalu saat kamu merasa paling kewalahan mengelola catatan uang kas kelas?”<br>
+&gt; <strong>Jawaban Ariya:</strong> “Minggu lalu saat praktikum Basis Data, asisten lab minta kita mendadak fotokopi lembar kerja rangkuman 40 lembar seharga Rp20.000 dan beli dua spidol whiteboard Rp15.000. Karena buru-buru masuk lab, aku langsung bayar pakai uang kas fisik di dompetku. Tapi setelah itu ada kuliah lain, dan aku lupa mencatat pengeluaran itu. Pas akhir bulan pas rekapitulasi, uang fisik di tanganku kurang Rp35.000 dibanding catatan buku kas.”</li>
+</ul>
+</section>
+<section id="pertanyaan-2-dampak-nyata-beban-masalah" class="level4">
+<h4 class="anchored" data-anchor-id="pertanyaan-2-dampak-nyata-beban-masalah"><strong>Pertanyaan 2: Dampak Nyata &amp; Beban Masalah</strong></h4>
+<ul>
+<li><em>Tuliskan dampak langsung dari masalah tersebut terhadap pekerjaan, waktu, atau perasaan mereka:</em><br>
+&gt; <strong>Dampak:</strong> Ariya harus menyisir ulang riwayat chat WhatsApp kelas selama 2 jam untuk mencocokkan nota dan kuitansi, mengalami kecemasan (<em>anxiety</em>) karena takut dicurigai menyalahgunakan uang kelas, dan akhirnya sempat menutupi selisih Rp35.000 dari uang sakunya sendiri sebelum nota fotokopi ditemukan di tasnya.</li>
+</ul>
+</section>
+<section id="pertanyaan-3-pemetaan-pihak-terdampak" class="level4">
+<h4 class="anchored" data-anchor-id="pertanyaan-3-pemetaan-pihak-terdampak"><strong>Pertanyaan 3: Pemetaan Pihak Terdampak</strong></h4>
+<ul>
+<li><em>Siapa saja pribadi dan peran yang ikut terganggu oleh peristiwa ini?</em><br>
+&gt; 1. Ariya (Bendahara): Terbebani mental dan waktu pribadinya terbuang menyisir transaksi manual.<br>
+&gt; 2. Seluruh Mahasiswa Kelas: Berisiko menerima laporan kas bulanan yang tertunda dan tidak akurat.<br>
+&gt; 3. Ketua Kelas (Randy): Ikut bertanggung jawab secara moral atas transparansi akuntabilitas kas angkatan.</li>
+</ul>
+</section>
+<section id="pertanyaan-4-gambaran-keadaan-yang-lebih-baik-hasil-akhir-bukan-fitur" class="level4">
+<h4 class="anchored" data-anchor-id="pertanyaan-4-gambaran-keadaan-yang-lebih-baik-hasil-akhir-bukan-fitur"><strong>Pertanyaan 4: Gambaran Keadaan yang Lebih Baik (Hasil Akhir, Bukan Fitur)</strong></h4>
+<ul>
+<li><em>Bagaimana situasi ideal yang diharapkan? Ingat: Fokus pada KEMAMPUAN narasumber, bukan teknologi digitalnya.</em><br>
+&gt; Ariya mampu mencatat setiap pengeluaran kas kecil dalam waktu kurang dari 10 detik langsung dari ponselnya seketika setelah transaksi terjadi, dengan saldo kas terbarui secara otomatis dan transparan tanpa ada selisih di akhir periode.</li>
+</ul>
+</section>
+<section id="pertanyaan-5-batasan-kendala-lapangan" class="level4">
+<h4 class="anchored" data-anchor-id="pertanyaan-5-batasan-kendala-lapangan"><strong>Pertanyaan 5: Batasan &amp; Kendala Lapangan</strong></h4>
+<ul>
+<li><em>Apa saja kendala nyata dari segi waktu, biaya, kebijakan, atau kemampuan yang membatasi solusi mereka?</em><br>
+&gt; 1. Waktu: Transaksi operasional sering terjadi spontan saat jalan di lorong kampus atau pergantian kelas, sehingga tidak memungkinkan menyalakan laptop atau membuka terminal pemrograman.<br>
+&gt; 2. Kemampuan Teknis: Ariya masih dalam tahap awal belajar konsep OOP di perkuliahan dan belum terbiasa mengoperasikan program berbasis command-line kompleks untuk rutinitas harian.<br>
+&gt; 3. Akses: Format pencatatan harus bisa diakses secara mobile dan mudah diekspor sewaktu-waktu jika diaudit oleh perwakilan kelas.</li>
+</ul>
+<hr>
+</section>
+</section>
+</section>
+<section id="fase-3-formulasi-pernyataan-masalah-pelanggan" class="level2">
+<h2 class="anchored" data-anchor-id="fase-3-formulasi-pernyataan-masalah-pelanggan">✒️ FASE 3: FORMULASI PERNYATAAN MASALAH PELANGGAN</h2>
+<section id="formula-standar" class="level3">
+<h3 class="anchored" data-anchor-id="formula-standar">📐 Formula Standar:</h3>
+<blockquote class="blockquote">
+<p><strong><code>[Pribadi/Peran]</code> mengalami <code>[keadaan yang dapat diamati]</code> ketika <code>[konteks]</code>, sehingga <code>[dampak]</code>. Ia membutuhkan <code>[hasil/kemampuan]</code>, dengan mempertimbangkan <code>[kendala]</code>.</strong></p>
+</blockquote>
+<hr>
+</section>
+<section id="draft-1-pernyataan-masalah-awal-sebelum-konfirmasi" class="level3">
+<h3 class="anchored" data-anchor-id="draft-1-pernyataan-masalah-awal-sebelum-konfirmasi">✍️ Draft 1: Pernyataan Masalah Awal (Sebelum Konfirmasi)</h3>
+<p><em>Susun draf pertama Anda setelah selesai mewawancarai narasumber:</em><br>
+&gt; Ariya selaku Bendahara Kelas mengalami kesulitan melacak pengeluaran kas operasional kecil yang terjadi spontan ketika jam pergantian praktikum di kampus, sehingga timbul selisih saldo fisik dan laporan pembukuan di akhir bulan. Ia membutuhkan cara mencatat pengeluaran secara cepat dan otomatis mengetahui saldo terkini, dengan mempertimbangkan mobilitas tinggi tanpa laptop dan kemampuan teknis operasional yang praktis.</p>
+</section>
+<section id="draft-2-pernyataan-masalah-terkonfirmasi-setelah-konfirmasi" class="level3">
+<h3 class="anchored" data-anchor-id="draft-2-pernyataan-masalah-terkonfirmasi-setelah-konfirmasi">🔄 Draft 2: Pernyataan Masalah Terkonfirmasi (Setelah Konfirmasi)</h3>
+<p><em>Bacakan draf pertama Anda kepada narasumber, minta masukan mereka (“Apakah rumusan ini menggambarkan situasi Anda?”), dan tulis perbaikannya di bawah ini berdasarkan koreksi narasumber:</em><br>
+&gt; Ariya selaku Bendahara Kelas mengalami tercecernya pencatatan arus keluar belanja operasional mikro ketika menangani kebutuhan mendadak kelas di lorong kampus, sehingga saldo fisik dompet kas kerap berselisih dengan rekapitulasi akhir bulan dan memicu beban mental nombok uang pribadi. Ia membutuhkan kemampuan mencatat transaksi keluar seketika dalam hitungan detik langsung dari ponsel serta verifikasi saldo otomatis, dengan mempertimbangkan keterbatasan waktu antar-kuliah, kenyamanan antarmuka yang sederhana, dan tanpa menuntut eksekusi program koding yang rumit.</p>
+<hr>
+</section>
+</section>
+<section id="fase-4-refleksi-intrapribadi" class="level2">
+<h2 class="anchored" data-anchor-id="fase-4-refleksi-intrapribadi">🎯 FASE 4: REFLEKSI INTRAPRIBADI</h2>
+<p>Tuliskan refleksi singkat Anda (100–150 kata) mengenai proses wawancara ini:</p>
+<blockquote class="blockquote">
+<p><strong>Jurnal Refleksi:</strong><br>
+Pada awal wawancara, ego teknis saya sebagai mahasiswa informatika sangat kuat menggoda untuk langsung menyodorkan solusi “aplikasi bot WhatsApp terintegrasi database PostgreSQL”. Namun saya berusaha keras menahan diri dan memilih mendengarkan cerita konkret Ariya terlebih dahulu. Dari proses menyimak ini, asumsi awal saya bahwa masalahnya terletak pada “mahasiswa susah ditagih bayar kas” ternyata keliru total; masalah sebenarnya adalah arus keluar mikro yang tercecer karena antarmuka pencatatan yang terlalu kaku. Langkah kecil nyata yang segera saya tepati untuk menjaga kepercayaan Ariya adalah membuatkan template formulir pencatatan mobile sederhana yang langsung terhubung ke spreadsheet tervalidasi dalam waktu 24 jam, sembari memodelkan problem riil ini ke dalam class diagram untuk laporan praktikum OOP saya tanpa membebani rutinitas harian Ariya.</p>
+</blockquote>
+<hr>
+</section>
+<section id="fase-5-rubrik-penilaian-mandiri-self-assessment" class="level2">
+<h2 class="anchored" data-anchor-id="fase-5-rubrik-penilaian-mandiri-self-assessment">📊 FASE 5: RUBRIK PENILAIAN MANDIRI (SELF-ASSESSMENT)</h2>
+<p>Evaluasi lembar kerja Anda secara jujur menggunakan kriteria rubrik Bab 5 berikut sebelum dikumpulkan ke dalam portofolio Anda.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 27%">
+<col style="width: 22%">
+<col style="width: 27%">
+</colgroup>
 <thead>
-<tr>
-  <th>Kriteria Evaluasi</th>
-  <th>Bukti Perilaku Singkat</th>
-  <th class="num">Skor Mandiri</th>
+<tr class="header">
+<th style="text-align: left;">Kriteria Evaluasi</th>
+<th style="text-align: center;">Tingkat Capaian</th>
+<th style="text-align: left;">Bukti Perilaku Singkat</th>
+<th style="text-align: center;">Skor Mandiri</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-  <td><strong>Kualitas Mendengarkan</strong></td>
-  <td>Menangkap konteks lorong kampus, beban mental nombok uang pribadi, dan kendala koding tanpa menyela.</td>
-  <td class="num">95 / 100</td>
+<tr class="odd">
+<td style="text-align: left;"><strong>Kualitas Mendengarkan</strong></td>
+<td style="text-align: center;">⭐⭐⭐ Cakap / Unggul (80-100)</td>
+<td style="text-align: left;">Menangkap konteks lorong kampus, beban mental nombok uang pribadi, dan kendala koding tanpa menyela.</td>
+<td style="text-align: center;">95</td>
 </tr>
-<tr>
-  <td><strong>Ketepatan Rumusan Masalah</strong></td>
-  <td>Rumusan CPS murni berfokus pada kapabilitas manusia dan bebas dari sebutan perangkat lunak/solusi teknis.</td>
-  <td class="num">95 / 100</td>
+<tr class="even">
+<td style="text-align: left;"><strong>Ketepatan Rumusan Masalah</strong></td>
+<td style="text-align: center;">⭐⭐⭐ Cakap / Unggul (80-100)</td>
+<td style="text-align: left;">Rumusan CPS murni berfokus pada kapabilitas manusia dan bebas dari sebutan perangkat lunak/solusi teknis.</td>
+<td style="text-align: center;">95</td>
 </tr>
-<tr>
-  <td><strong>Etika &amp; Penjagaan Privasi</strong></td>
-  <td>Wawancara atas izin sukarela Ariya, menjaga martabat bendahara tanpa prasangka ketidakmampuan.</td>
-  <td class="num">90 / 100</td>
+<tr class="odd">
+<td style="text-align: left;"><strong>Etika &amp; Penjagaan Privasi</strong></td>
+<td style="text-align: center;">⭐⭐⭐ Cakap / Unggul (80-100)</td>
+<td style="text-align: left;">Wawancara atas izin sukarela Ariya, menjaga martabat bendahara tanpa prasangka ketidakmampuan.</td>
+<td style="text-align: center;">90</td>
 </tr>
-<tr>
-  <td><strong>Keandalan &amp; Hubungan</strong></td>
-  <td>Jujur mengakui batas, tidak menjanjikan aplikasi muluk-muluk, dan menetapkan langkah hibrida yang realistis.</td>
-  <td class="num">95 / 100</td>
+<tr class="even">
+<td style="text-align: left;"><strong>Keandalan &amp; Hubungan</strong></td>
+<td style="text-align: center;">⭐⭐⭐ Cakap / Unggul (80-100)</td>
+<td style="text-align: left;">Jujur mengakui batas, tidak menjanjikan aplikasi muluk-muluk, dan menetapkan langkah hibrida yang realistis.</td>
+<td style="text-align: center;">95</td>
 </tr>
 </tbody>
 </table>
+<p><em>Simpan lembar kerja ini, catatan log wawancara, dan rekaman (jika ada izin) sebagai <strong>Artefak Portofolio Bab 5</strong> Anda.</em></p>
+
+
+</section>
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Disalin!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Disalin!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Portfolio KIPP-2 · Agastya Tristan Dhaniswara</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Dibangun dengan Quarto</p>
 </div>
-</main>
-
-<div class="total">Rata-Rata Skor Evaluasi<em>93.8<span style="opacity:.5">/100 (Kategori Unggul)</span></em></div>
-
-<footer>
-  <span>Agastya Tristan Dhaniswara &middot; 18225093 &middot; KIPP-2</span>
-  <span>Sumber: <code>lk/lk-05.qmd</code></span>
+  </div>
 </footer>
-</div>
-</body>
-</html>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
