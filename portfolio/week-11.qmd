@@ -2,11 +2,15 @@
 title: "Multi-Person Negotiation Challenge"
 week: 11
 status: "Siap dinilai"
-self_score: "19"
+self_score: "16"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
+
+::: {.callout-note title="Revisi 13 Desember 2026"}
+Halaman ini ditambah **Penjelasan prinsip** dan analisis tentang peran fasilitator. Transkrip, kutipan, tanggal, dan kesepakatan yang tercatat tidak diubah. Bagian revisi disusun dengan bantuan AI (Claude) berdasarkan rubrik dan lembar kerja; isinya menjadi tanggung jawab saya.
+:::
 
 ## Kompetensi target
 
@@ -111,6 +115,41 @@ Pada akhir pertemuan, setiap person diminta menyatakan apakah keputusan tercatat
 - Randy: "Peranku jelas: test case dan demo. Bukan bagian pinggiran lagi."
 - Naufal: "Keputusan sesuai batas rubrik dan bisa diverifikasi."
 
+## Penjelasan prinsip: deliberasi banyak pihak
+
+### Konsep
+
+Negosiasi banyak pihak berbeda dari tawar-menawar dua pihak karena ada banyak kepentingan, wewenang, dan kendala yang saling bertumpuk. Bab 11 menekankan **deliberasi**: mencari tindakan bersama yang dapat diterima, bukan menentukan siapa yang menang. Urutannya:
+
+1. Pisahkan **posisi** (tuntutan yang diucapkan) dari **kepentingan** (kebutuhan di baliknya).
+2. Gali kepentingan yang belum disuarakan sebelum ada usulan apa pun.
+3. Kumpulkan opsi dari semua pihak tanpa langsung menilainya.
+4. Nilai opsi terhadap kepentingan dan kendala, termasuk batas wewenang.
+5. Catat kesepakatan dan juga ketidaksetujuan yang tersisa.
+
+### Cara prinsip bekerja
+
+Posisi sering terlihat saling meniadakan ("core saja" vs "harus ada file I/O"). Kepentingan di baliknya bisa dipenuhi bersamaan (rasa aman bahwa core selesai, dan hasil yang terlihat). Jika fasilitator menawarkan kompromi sebelum kepentingan tersembunyi tergali, opsi yang muncul hanya memenuhi kepentingan yang sudah terdengar. Pihak yang diam juga cenderung menyetujui usulan fasilitator karena sungkan, bukan karena kebutuhannya terpenuhi. Mengklarifikasi wewenang (rubrik dari Naufal) mempersempit pilihan yang layak. Opsi bersyarat dengan *stop rule* mengubah pertentangan "ya atau tidak" menjadi urutan "dulu ini, lalu itu jika syaratnya terpenuhi".
+
+### Analisis konteks: peran saya sebagai fasilitator
+
+| Langkah | Terjadi? | Bukti dan koreksi |
+|---|---|---|
+| Memisahkan posisi dari kepentingan | Ya | Tabel position–interest. Ringkasan "Saya dengar tiga kepentingan…" |
+| Menggali kepentingan tersembunyi | Sebagian | Kepentingan disimpulkan dari ucapan, bukan digali dengan pertanyaan seperti "kekhawatiran apa yang belum sempat disuarakan?" |
+| Opsi dari semua pihak tanpa menilai | Tidak | Setelah Naufal menjelaskan rubrik, saya langsung menyampaikan "Usulan saya: …". Dalam transkrip tidak ada giliran ketika anggota lain mengajukan opsi, dan tabel opsi A–D tidak mencatat siapa yang mengusulkan tiap opsi. |
+| Mengklarifikasi wewenang | Ya | Pertanyaan "Naufal, batas rubriknya di mana?" |
+| Mencatat dissent | Ya | Ketidaksetujuan Owen dicatat dan tidak dihaluskan |
+
+Saya juga memegang dua peran sekaligus: fasilitator dan pemangku kepentingan (integrator). Usulan dari fasilitator yang juga berkepentingan lebih mudah diterima karena posisinya, bukan karena isinya. Pada pertemuan berikutnya, saya akan meminta setiap orang menyebut satu opsi sebelum saya mengusulkan, atau menyerahkan peran fasilitator kepada anggota lain.
+
+### Dasar bukti dan batasnya
+
+- Halaman ini tidak melampirkan rekaman atau notulen pertemuan.
+- Label state TAIDA setiap orang adalah tafsiran saya. Halaman ini tidak mencatat indikator yang ditanyakan langsung kepada mereka.
+- Halaman ini belum mencatat apakah review 12 November dan *stop rule* benar-benar dijalankan.
+- [Lembar Kerja Bab 11](../lk/lk-11.qmd) mencantumkan Jose sebagai peran tambahan yang diperankan dalam simulasi; halaman ini tidak menyebut Jose.
+
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
@@ -134,16 +173,16 @@ Tidak menggunakan AI dalam pertemuan maupun penyusunan agreement. Opsi disusun d
 
 **Adaptation/replay:** Saya mempertahankan kebiasaan menutup negosiasi dengan meminta setiap person menyatakan apakah keputusan tercatat akurat.
 
-**Next practice:** Menyiapkan opsi bersyarat sebelum pertemuan agar dissent tidak berubah menjadi perdebatan berkepanjangan.
+**Next practice:** Sebelum mengusulkan apa pun, ajukan satu pertanyaan penggali kepentingan kepada setiap pihak ("Jika tuntutanmu tidak terpenuhi, apa yang paling kamu khawatirkan?") dan minta setiap orang menyebut satu opsi. Opsi bersyarat saya baru disampaikan setelah itu.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
 | Person & Character | 4 | Empat person dengan interest, constraint, dan authority berbeda dipetakan |
-| Objective & State | 4 | Multi-state dan perubahan posisi tercatat sepanjang negosiasi |
-| Repertoire, Language & AI | 3 | Summary, reframing, dan options dipakai; masih perlu menjaga keseimbangan waktu bicara |
-| Response & Adaptation | 4 | Dissent Owen dan usulan Randy direspons dengan opsi bersyarat, bukan consensus semu |
-| Agreement, Action & Relationship | 4 | Scope, owner, deadline, stop rule, dissent, dan relationship review lengkap |
+| Objective & State | 3 | Perubahan posisi tercatat; label state adalah tafsiran tanpa konfirmasi |
+| Repertoire, Language & AI | 3 | Summary, reframing, dan pertanyaan otoritas tepat; kepentingan tersembunyi belum digali |
+| Response & Adaptation | 3 | Dissent dicatat jujur, tetapi kompromi diusulkan fasilitator sebelum opsi kelompok dikumpulkan |
+| Agreement, Action & Relationship | 3 | Scope, owner, tenggat, stop rule, dan dissent lengkap; pelaksanaan review belum tercatat |
 
-**Total:** 19 / 20
+**Total:** 16 / 20

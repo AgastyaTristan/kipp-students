@@ -2,11 +2,15 @@
 title: "Relationship Conversation"
 week: 3
 status: "Siap dinilai"
-self_score: "19"
+self_score: "14"
 assessor_score: "—"
 description: "Evidence listening, boundary, request, atau repair."
 categories: [Fondasi, Relationship]
 ---
+
+::: {.callout-note title="Revisi 13 Desember 2026"}
+Halaman ini ditambah bagian **Penjelasan prinsip** dan koreksi atas analisis awal. Transkrip, kutipan, tanggal, dan hasil yang tercatat sebelumnya tidak diubah. Self-assessment dikalibrasi ulang. Bagian revisi disusun dengan bantuan AI (Claude) berdasarkan rubrik dan lembar kerja; isinya menjadi tanggung jawab saya.
+:::
 
 ## Kompetensi target
 
@@ -90,16 +94,60 @@ Owen: "Oke... fair kalau gitu. Sorry tadi sempat agak kebawa emosi, Gas. Yuk cob
 *Perubahan state teramati:* Owen menurunkan defensifnya, merasa harga dirinya dihargai karena memegang otonomi (*agency*) atas layar belajarnya sendiri, dan beralih ke tindakan eksplorasi aktif.
 :::
 
+## Penjelasan prinsip: mendengarkan tanpa memperbaiki
+
+### Konsep
+
+Bab 3 menuntut **mendengarkan tanpa memperbaiki**: hadir penuh dan memahami lawan bicara pada tiga tingkat sebelum menawarkan apa pun.
+
+1. **Kata:** fakta literal yang diceritakan.
+2. **Makna:** apa yang sebenarnya dipersoalkan, diperiksa lewat parafrasa.
+3. **Pribadi:** perasaan dan kebutuhan di baliknya, ditebak secara tentatif dan boleh dikoreksi.
+
+Setelah itu barulah ada **pertanyaan emas**: *"Kamu ingin didengarkan saja, dibantu memikirkan pilihan, atau butuh saran dariku?"*
+
+Prinsip ini berbeda dari **boundary**. Boundary melindungi kebutuhan saya (integritas akademik). Mendengarkan melayani kebutuhan Owen untuk dipahami. Keduanya bisa hadir dalam satu percakapan, tetapi urutannya penting: pahami dulu, nyatakan batas, lalu tawarkan bantuan hanya jika memang diinginkan.
+
+### Cara prinsip bekerja
+
+Solusi yang datang terlalu cepat memberi sinyal bahwa pendengar sudah memutuskan apa masalahnya dan apa yang harus dilakukan. Lawan bicara kehilangan otonomi, merasa dinilai, lalu cenderung defensif atau sekadar menurut. Parafrasa yang dikonfirmasi membuat orang merasa dipahami. Rasa aman itu menurunkan pertahanan diri, sehingga ia lebih mampu melihat pilihannya sendiri. Pertanyaan emas mengembalikan kendali atas bentuk bantuan kepada pemilik masalah.
+
+Prinsip ini punya batas. Mendengarkan tidak berarti menyetujui permintaan. Dalam situasi berisiko, misalnya menyalin tugas, batas tetap perlu dinyatakan. Yang ditunda adalah *solusi buatan saya*, bukan kejujuran tentang batas.
+
+### Analisis konteks: apa yang terjadi pada percakapan dengan Owen
+
+| Langkah prinsip | Terjadi? | Bukti dan koreksi |
+|---|---|---|
+| Pertanyaan terbuka | Sebagian | "Kamu belum mulainya di bagian yang mana?" menggali fakta. |
+| Parafrasa makna | Tidak | Saya langsung menyatakan batas dan menyodorkan rencana ("baca ringkasan satu halaman… nanti kita bedah bareng") tanpa memeriksa apa yang membuat Owen kewalahan. |
+| Tebakan perasaan tentatif | Tidak pada percakapan awal | Validasi baru muncul di R1–R2 ("kelelahanmu valid"), tetapi berupa pernyataan, bukan tebakan yang boleh dikoreksi Owen. |
+| Pertanyaan emas | Tidak | Di R1 dan R2 saya yang menentukan bentuk bantuan (panggilan 15 menit, "kamu ketik `traceroute`"). Itu tetap *memperbaiki*, meskipun disampaikan dengan ramah. |
+
+Jadi percakapan ini lebih tepat disebut demonstrasi **boundary dengan validasi** daripada demonstrasi mendengarkan tanpa memperbaiki. Langkah tiga tingkat dan pertanyaan emas didokumentasikan pada latihan berpasangan dengan Owen di [Lembar Kerja Bab 03](../lk/lk-03.qmd) (28 September 2026). Di sana parafrasa ("yang bikin kamu kewalahan… tumpukan tiga tugas praktikum") dan pertanyaan emas dipakai, lalu Owen sendiri memilih "dibantu memetakan pilihan".
+
+Jika diulang, urutan yang sesuai prinsip:
+
+1. Parafrasa: "Jadi yang bikin berat bukan cuma CLI-nya, tapi tiga praktikum yang datang barengan?"
+2. Tebakan tentatif: "Kayaknya kamu cemas nggak kekejar, ya?"
+3. Batas: "Aku nggak bisa kasih salinan jawabanku."
+4. Pertanyaan emas: "Sekarang kamu lebih butuh didengar dulu, dibantu nyusun urutan tugas, atau mau kutemani coba satu perintah?"
+
+### Dasar bukti dan batasnya
+
+- Rekaman dan transkrip yang disebut (`replay-w03-owen-voice.mp4`, `replay-w03-transkrip.md`) belum terlampir di repo. Umpan balik Owen dan Ariya dicantumkan sebagai kutipan tanpa tangkapan layar.
+- R1 dan R2 berlabel "transkrip simulasi". Selama rekamannya belum dilampirkan, keduanya saya perlakukan sebagai latihan, bukan bukti perubahan perilaku Owen di luar latihan.
+- Perubahan "state" Owen adalah interpretasi saya atas ucapan dan nada suaranya. Halaman ini tidak memuat konfirmasi Owen atas interpretasi itu.
+
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
 | Person & character | Pribadi (Agas) tetap menjaga integritas akademik dan respek persahabatan. Karakter komunikasi yang diperagakan adalah sahabat yang suportif sekaligus tegas menjaga batas (*assertive & caring friend*), menolak menjadi fasilitator jalan pintas tanpa merendahkan partner. |
-| Objective & state | Objective tercapai penuh: batas akademik ditegakkan tanpa memutus komunikasi. Perubahan state teramati: Owen semula menuntut jawaban instan (State 1), lalu beralih enggan tetapi setuju mencoba (State 2 pada R1), hingga akhirnya terbuka dan aktif mencoba menjalankan perintah CLI secara mandiri (State 3 pada R2). |
+| Objective & state | Objective **boundary** tercapai: permintaan salinan ditolak tanpa memutus komunikasi, dan sesi 15 menit disepakati. Objective **mendengarkan tanpa memperbaiki** belum tercapai: kebutuhan Owen tidak diperiksa sebelum solusi ditawarkan. Perubahan state (menuntut → setuju mencoba → mencoba sendiri) adalah interpretasi saya; konfirmasi Owen belum tercatat. |
 | Repertoire & language | Menggabungkan *I-statement* ("aku ngerasa kurang nyaman..."), validasi emosi ("kelelahanmu valid banget", "kamu benar, aku nggak ada di posisimu"), dan teknik *Broken Record* (mengulang esensi kalimat penolakan: *"aku tetap nggak bisa memberikan contekan jawabanku"*) dengan intonasi tenang, bersahabat, dan tanpa penghakiman. |
 | Response & adaptation | Adaptasi berbasis observasi langsung terhadap sinyal lemah: (1) Saat Owen mengeluh waktu, saya tidak berdebat melainkan memadatkan sesi menjadi 15 menit; (2) Saat Owen merasa inferior dan menyerang, saya tidak membela diri melainkan memvalidasi rasa frustrasinya dan menyerahkan kemudi praktik langsung ke tangannya. |
 | Agreement/action | Kesepakatan konkret terlaksana: panggilan daring 15 menit pada 12 September pukul 20.45. Owen berhasil mengeksekusi perintah `ping` dan `traceroute` ke gateway lokal dan mencatat perbedaan mekanismenya dengan tangannya sendiri. |
-| Relationship outcome | Hubungan pertemanan justru menguat. Relasi bergeser dari pola transaksi ketergantungan yang tidak sehat menjadi kemitraan belajar yang saling menghormati batas dan integritas masing-masing. |
+| Relationship outcome | Komunikasi tetap berjalan setelah penolakan, dan Owen mengucapkan terima kasih (chat 21.15). Ini indikasi bahwa relasi terjaga. Ini belum bukti bahwa relasi "menguat", karena hanya satu episode yang teramati. |
 
 ## Penggunaan AI
 
@@ -111,18 +159,18 @@ AI digunakan sebagai mitra simulasi sebelum melakukan interaksi langsung untuk m
 1. Owen (usai sesi belajar mandiri, chat pukul 21.15): "Thanks ya Gas udah sabar nemenin tadi. Ternyata traceroute nggak seseram yang kubayangin kalau udah dicoba sendiri di terminal."
 2. Ariya (teman sekelas yang mendengar percakapan di koridor): "Caramu nolak tanpa bikin Owen tersinggung bagus banget Gas, tegas tapi tetap solutif."
 
-**Adaptation/replay:** Keberhasilan validasi perasaan dan teknik *Broken Record* membuktikan bahwa menetapkan batasan tidak membutuhkan agresi. Kuncinya adalah memisahkan antara penerimaan terhadap orangnya (*person acceptance*) dan penolakan terhadap permintaannya (*request boundary*).
+**Adaptation/replay:** Episode ini menunjukkan bahwa batas dapat disampaikan tanpa agresi, dengan memisahkan penerimaan terhadap orangnya (*person acceptance*) dari penolakan terhadap permintaannya (*request boundary*). Kelemahannya, saya melompat ke solusi sebelum memeriksa kebutuhan Owen.
 
-**Next practice:** Terus melatih kesabaran mendengarkan sinyal lemah kelelahan mental lawan bicara sebelum merespons dengan batasan logika.
+**Next practice:** Pada percakapan berikutnya dengan teman atau keluarga, saya menjalankan urutan parafrasa → tebakan perasaan tentatif → batas (jika perlu) → pertanyaan emas sebelum menawarkan bantuan apa pun. Indikatornya: pertanyaan emas muncul dalam transkrip sebelum kalimat solusi pertama.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Mempertahankan karakter sahabat suportif yang berintegritas tanpa menjadi pasif atau agresif |
-| Objective & State | 4 | Batasan tegak sempurna, perubahan state emosi dan relasi target terdokumentasi teramati |
-| Repertoire, Language & AI | 4 | Kombinasi I-statement, validasi empati, dan Broken Record diterapkan secara alami |
-| Response & Adaptation | 4 | Sinyal lemah alasan waktu dan rasa inferioritas ditanggapi dengan strategi adaptif yang tepat |
-| Agreement, Action & Relationship | 3 | Tindakan belajar mandiri tercapai dan relasi pertemanan semakin sehat dan setara |
+| Person & Character | 3 | Integritas dan kepedulian terjaga; kebutuhan Owen dibaca dari asumsi, belum dari pemeriksaan |
+| Objective & State | 3 | Boundary tercapai; objective mendengarkan tanpa memperbaiki belum tercapai; konfirmasi perubahan state belum tercatat |
+| Repertoire, Language & AI | 2 | I-statement dan broken record tepat; parafrasa makna dan pertanyaan emas tidak muncul |
+| Response & Adaptation | 3 | Alasan waktu dan rasa inferior direspons, tetapi dengan solusi buatan saya |
+| Agreement, Action & Relationship | 3 | Sesi 15 menit disepakati dan terlaksana; relasi terjaga pada satu episode |
 
-**Total:** 19 / 20
+**Total:** 14 / 20

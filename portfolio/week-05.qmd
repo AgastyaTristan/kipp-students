@@ -2,11 +2,15 @@
 title: "Professional Discovery Interview"
 week: 5
 status: "Siap dinilai"
-self_score: "20"
+self_score: "15"
 assessor_score: "—"
 description: "Discovery menuju shared problem statement."
 categories: [Professional, Discovery]
 ---
+
+::: {.callout-note title="Revisi 13 Desember 2026"}
+Halaman ini ditambah **Penjelasan prinsip**, koreksi problem statement (versi awal memuat solusi), dan kalibrasi klaim. Transkrip, kutipan Ariya, tanggal, dan hasil yang tercatat tidak diubah. Problem statement revisi belum dikonfirmasi ulang kepada Ariya. Bagian revisi disusun dengan bantuan AI (Claude) berdasarkan rubrik dan lembar kerja; isinya menjadi tanggung jawab saya.
+:::
 
 ## Kompetensi target
 
@@ -79,22 +83,67 @@ Ariya: *(Wajahnya terlihat rileks dan tersenyum)* "Opsi B jauh lebih masuk akal,
 :::
 
 **Hasil konkret pasca-diskusi:**  
-Ariya menjalankan pencatatan operasional kelas menggunakan template tervalidasi selama tiga minggu tanpa selisih kas sepeser pun. Pada minggu keempat, setelah Ariya mendapatkan materi *Encapsulation* dan *Data Hiding* di perkuliahan, ia berinisiatif meminta saya mendemokan bagaimana kode program C++ membaca data CSV dari pencatatannya. Ini membuktikan bahwa menjaga otonomi partner menumbuhkan kesiapan belajar organik tanpa paksaan.
+Ariya menjalankan pencatatan operasional kelas menggunakan template tervalidasi selama tiga minggu tanpa selisih kas sepeser pun. Pada minggu keempat, setelah Ariya mendapatkan materi *Encapsulation* dan *Data Hiding* di perkuliahan, ia berinisiatif meminta saya mendemokan bagaimana kode program C++ membaca data CSV dari pencatatannya. Ini konsisten dengan dugaan bahwa menghormati otonomi Ariya membuatnya lebih siap belajar, tetapi satu kasus belum membuktikan hubungan sebab-akibat.
+
+## Penjelasan prinsip: discovery sebelum solusi
+
+### Konsep
+
+Discovery bertujuan memahami masalah **dari sudut pandang orang yang mengalaminya** sebelum menawarkan solusi. Lembar kerja Bab 5 memakai lima pertanyaan penemuan:
+
+1. Apa yang terjadi? Minta contoh konkret.
+2. Mengapa itu masalah? Gali dampaknya.
+3. Siapa yang terdampak?
+4. Keadaan lebih baik seperti apa? Tulis sebagai hasil, bukan fitur.
+5. Apa kendalanya?
+
+Hasilnya adalah **problem statement bersama**. Isinya siapa, apa yang terjadi, dampak, hasil yang diinginkan, dan kendala. Problem statement ini harus **bebas solusi**: tidak menyebut aplikasi, fitur, class, atau teknologi.
+
+### Cara prinsip bekerja
+
+Permintaan atau dugaan awal sering sudah berbentuk solusi, misalnya "butuh bot penagih". Jika solusi masuk ke problem statement, ruang pilihan tertutup sebelum masalahnya dipahami. Diskusi lalu berubah menjadi menilai solusi saya, bukan memahami kebutuhan Ariya. Problem statement yang bebas solusi membuat kedua pihak bisa membandingkan beberapa opsi dengan ukuran yang sama: apakah opsi itu mencapai hasil yang diinginkan dalam batas kendala. Konfirmasi dari narasumber menjadi penanda bahwa rumusan itu memang miliknya, bukan milik pewawancara.
+
+### Analisis konteks: apa yang tepat dan apa yang keliru
+
+**Yang tepat:**
+
+- Asumsi awal (bot penagih) diuji dengan pertanyaan terbuka dan ternyata salah. Masalah sebenarnya ada di **pencatatan pengeluaran kecil mendadak**, bukan penagihan.
+- Parafrasa ("inti kendalanya bukan menarik uang masuk… melainkan pencatatan arus kas keluar…") dikonfirmasi Ariya.
+- Saat Ariya ragu, saya bertanya langsung tentang keraguannya dan mengakui bahwa keputusan atas data kas adalah wewenang Ariya.
+
+**Yang keliru:**
+
+1. **Problem statement memuat solusi.** Rumusan awal menyebut "Class `BukuKas`… method `tambahPemasukan` dan `catatPengeluaran`". Itu rancangan teknis, bukan masalah. Apa pun hasil pemeriksaan AI saat itu, rumusan ini tidak memenuhi kriteria *solution-free*.
+2. **Tujuan discovery tercampur kepentingan saya.** Objective ditulis "untuk dimodelkan ke dalam rancangan Class… (materi Praktikum 2 OOP)". Kedua opsi (A dan B) sama-sama melayani tugas praktikum saya. Kepentingan ini wajar, tetapi seharusnya dinyatakan terbuka dan dipisahkan dari kebutuhan Ariya.
+
+**Problem statement revisi (bebas solusi):**
+
+> Ariya, bendahara kelas STI, sering membayar pengeluaran kecil yang mendadak (fotokopi, spidol, konsumsi praktikum) dengan uang kas di sela jadwal kuliah dan lupa mencatatnya. Akibatnya, saat rekap akhir bulan, saldo fisik tidak cocok dengan catatan. Ariya harus menelusuri chat dan nota berjam-jam, dan ia cemas dicurigai menyalahgunakan uang kelas. Keadaan yang diinginkan: setiap pengeluaran tercatat saat itu juga dengan usaha sekecil mungkin, sehingga rekap bulanan cocok. Kendala: transaksi terjadi saat terburu-buru, pencatatan harus bisa dilakukan dari ponsel, dan Ariya belum nyaman memakai program yang harus dikompilasi.
+
+Rincian dampak (selisih Rp35.000, dua jam menelusuri chat) tercatat di [Lembar Kerja Bab 05](../lk/lk-05.qmd).
+
+### Dasar bukti dan batasnya
+
+- Rekaman dan catatan yang disebut (`replay-w05-discovery-tradeoff.mp4`, `replay-w05-catatan.md`) belum terlampir di repo, sehingga pengamatan nonverbal (jeda, kerutan dahi) belum dapat diperiksa pihak lain.
+- Hasil "tiga minggu tanpa selisih" belum disertai rekap kas yang dilampirkan. Satu orang selama tiga minggu belum cukup untuk menyimpulkan bahwa template "terbukti efektif".
+- Problem statement revisi disusun dari jawaban Ariya yang tercatat, tetapi belum dikonfirmasi ulang kepadanya.
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Berperan sebagai konsultan penemu kebutuhan (*discovery consultant*) dan mitra ko-kreasi yang menomorsatukan kenyamanan pengguna di atas ego teknis. Mengakui martabat dan otoritas Ariya sebagai bendahara kelas. |
-| Objective & state | Objective awal: menguji asumsi bot penagih kas (ternyata salah). Objective lanjutan: merumuskan solusi yang tidak membebani pengguna. State Ariya bergeser teratur: cemas dan ragu (State 1), merasa aman saat keraguannya divalidasi (State 2), hingga antusias dan berdaya memilih opsi B (State 3). |
+| Person & character | Berperan sebagai pewawancara yang menguji asumsinya sendiri dan menghormati wewenang Ariya sebagai bendahara. Kelemahannya, tujuan tugas praktikum saya ikut membingkai discovery tanpa dinyatakan terbuka. |
+| Objective & state | Asumsi bot penagih terbukti salah, dan masalah pencatatan arus keluar ditemukan. Problem statement awal belum memenuhi syarat bebas solusi; lihat revisi di atas. Pergeseran state Ariya (ragu → lega → memilih opsi B) adalah interpretasi saya atas ucapan dan ekspresinya. |
 | Repertoire & language | Menggunakan pertanyaan terbuka untuk discovery, parafrasa diagnostik, pembacaan sinyal nonverbal/vokal, pertanyaan eksplisit penguji keraguan ("Apakah ada bagian dari solusi ini yang terasa kurang pas?"), serta framing opsi trade-off yang transparan. |
 | Response & adaptation | Adaptasi cepat saat menangkap jeda dan kerutan kening Ariya. Menghentikan desakan teknis, menurunkan kompleksitas solusi, dan menawarkan kompromi hibrida tanpa mengorbankan kualitas tugas akademik. |
 | Agreement/action | Kesepakatan terwujud: Ariya memegang spreadsheet operasional harian, Agas memodelkan class diagram dan program OOP untuk laporan praktikum, serta komitmen rekap data mingguan bersama. |
-| Relationship outcome | Tingkat kepercayaan profesional dan kolegial meningkat drastis. Ariya merasa sangat dihargai karena otoritasnya dihormati, sementara Agas menghasilkan artefak tugas yang berakar pada masalah dunia nyata. |
+| Relationship outcome | Ariya menyatakan pertanyaan tentang keraguannya membantu (lihat umpan balik). Ini menunjukkan ia merasa aman menyampaikan keberatan dalam episode ini, belum bukti kepercayaan yang "meningkat drastis". |
 
 ## Penggunaan AI
 
 AI digunakan saat tahap persiapan untuk memvalidasi apakah rumusan *Shared Problem Statement* telah memenuhi kriteria bebas solusi (*solution-free*). Seluruh dialog wawancara, deteksi sinyal lemah, dan negosiasi opsi dilakukan murni secara langsung bersama Ariya.
+
+*Catatan revisi:* rumusan awal menyebut class dan method, sehingga tidak memenuhi kriteria bebas solusi, apa pun hasil pemeriksaan AI saat itu. Keluaran AI tetap harus saya periksa ulang terhadap kriteria; problem statement revisi ada di bagian Penjelasan prinsip.
 
 ## Feedback dan tindak lanjut
 
@@ -104,16 +153,16 @@ AI digunakan saat tahap persiapan untuk memvalidasi apakah rumusan *Shared Probl
 
 **Adaptation/replay:** Menjadikan pertanyaan reflektif penutup sebagai standar operasional pribadi setiap kali selesai mempresentasikan rancangan sistem kepada pihak lain.
 
-**Next practice:** Membiasakan diri menyediakan minimal dua alternatif solusi (beserta analisis konsekuensi dan trade-off) di setiap diskusi rancangan teknis.
+**Next practice:** Menulis problem statement dengan lima unsur (siapa, kejadian, dampak, hasil yang diinginkan, kendala), mencoret setiap kata yang menyebut teknologi atau fitur, lalu meminta narasumber mengonfirmasi rumusan itu sebelum menawarkan dua atau lebih alternatif solusi. Jika ada kepentingan pribadi, misalnya tugas kuliah, kepentingan itu dinyatakan di awal.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Menghormati wewenang partner dan menolak mendiktekan solusi teknis secara sepihak |
-| Objective & State | 4 | Transformasi state keraguan partner menjadi persetujuan aktif terdokumentasi teramati |
-| Repertoire, Language & AI | 4 | Pertanyaan penguji keraguan dan bahasa negosiasi trade-off diterapkan secara presisi |
-| Response & Adaptation | 4 | Sinyal lemah nonverbal dideteksi seketika dan direspons dengan fleksibilitas solusi |
-| Agreement, Action & Relationship | 4 | Menghasilkan kesepakatan hibrida yang terbukti efektif di lapangan dan memperkuat relasi |
+| Person & Character | 3 | Wewenang Ariya dihormati; kepentingan tugas saya tidak dinyatakan terbuka |
+| Objective & State | 3 | Asumsi awal diuji dan dikoreksi; problem statement awal belum bebas solusi |
+| Repertoire, Language & AI | 3 | Pertanyaan terbuka, parafrasa, dan pertanyaan keraguan tepat; problem statement lolos meski memuat solusi |
+| Response & Adaptation | 4 | Keraguan Ariya ditangkap dan direspons dengan opsi yang menurunkan bebannya |
+| Agreement, Action & Relationship | 2 | Kesepakatan jelas, tetapi kedua opsi dibingkai oleh kebutuhan praktikum saya; hasil belum berbukti lampiran |
 
-**Total:** 20 / 20
+**Total:** 15 / 20

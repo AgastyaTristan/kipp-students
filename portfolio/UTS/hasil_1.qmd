@@ -225,16 +225,30 @@ Perbedaan penting antara ketiganya: pesan U006 bersifat **normatif** (menyatakan
 
 ## Kesalahan yang saya akui dan koreksinya
 
-Bagian ini sengaja tidak disembunyikan karena正是 bagIAN yang menjadi bahan perbaikan.
+Bagian ini sengaja tidak disembunyikan karena justru bagian inilah yang menjadi bahan perbaikan.
 
 | Kesalahan | Giliran | Akibatnya | Koreksi yang dijalankan |
 |---|---|---|---|
-| Tujuan masih umum | U001 | "Kuliah dan skill dalam informatika" terlalu luas untuk diuji. | Dipertahankan sebagai 목표 awal lalu disempitkan pada U002 menjadi PBD untuk data science. Sebaiknya penyempitan ini terjadi pada giliran pertama. |
-| Hambatan tanpa episode | U003 | "Sulitnya materi" tidak dapat diuji dan tidak memberi bahan bagi Dimas untuk menilai. | Pada giliran berikutnyamahasiswa menyebutkaan belajar lebih awal dan banyak praktik sebagai upaya, tetapi tetap tanpa contoh konkret. |
-| Klaim sebelum bukti | U008 | "Sangat berguna saat UTS" disampaikan tanpa bukti yang dapat diperiksa Dimas. | Dimas meminta bukti dan mahasiswa弄得seekorUE pada episode tersebut. enumerated Melhor: bukti diberikan setelah diminta, bukan sebelum. |
+| Tujuan masih umum | U001 | "Kuliah dan skill dalam informatika" terlalu luas untuk diuji. | Dipertahankan sebagai tujuan awal lalu disempitkan pada U002 menjadi PBD untuk data science. Sebaiknya penyempitan ini terjadi pada giliran pertama. |
+| Hambatan tanpa episode | U003 | "Sulitnya materi" tidak dapat diuji dan tidak memberi bahan bagi Dimas untuk menilai. | Pada giliran berikutnya mahasiswa menyebutkan belajar lebih awal dan banyak praktik sebagai upaya, tetapi tetap tanpa contoh konkret. |
+| Klaim sebelum bukti | U008 | "Sangat berguna saat UTS" disampaikan tanpa bukti yang dapat diperiksa Dimas. | Dimas meminta bukti (AI008). Mahasiswa baru memberi log Kaggle pada U012, dan log itu bukan bukti kemampuan PBD/SQL maupun bukti bahwa dialog diri berhasil. Seharusnya klaim disertai bukti yang relevan sejak awal. |
 | Permintaan bantuan tanpa konteks | U009 | "Aku butuh banget bantuan kamu" tidak dapat diarahkan. | Pada U014 permintaan menjadi spesifik: bagian DDL dan bukti log chat. |
-| Salah kausal A-K | U011 | "Saya lebih memahami materi karena semangat" menyamakan peningkatan sikap dengan peningkatan pengetahuan. | Diakui dalam penilaian; tidak ada giliran lanjutan yang mengoreksinya, sehingga乞 cadangan perlu ditanyakan pada sesi berikutnya. |
-| Adaptasi terlambat satu giliran | U013-U015 | Alokasi satu jam dipertahankan meski kondisi dibatasi 20 menit. | Diperbaiki pada U015 menjadi lima menit per materi. Pelajaran:_constraints baru harus langsung memengaruhi rencana pada giliran yang sama. |
+| Salah kausal A-K | U011 | "Saya lebih memahami materi karena semangat" menyamakan peningkatan sikap dengan peningkatan pengetahuan. | Diakui dalam penilaian; tidak ada giliran lanjutan yang mengoreksinya, sehingga koreksinya perlu dilakukan pada sesi berikutnya. |
+| Adaptasi terlambat satu giliran | U013-U015 | Alokasi satu jam dipertahankan meski kondisi dibatasi 20 menit. | Diperbaiki pada U015 menjadi lima menit per materi. Pelajaran: kendala baru harus langsung memengaruhi rencana pada giliran yang sama. |
+
+## Refleksi tertulis tentang dialog diri (revisi 13 Desember 2026)
+
+::: {.callout-note}
+Bagian ini ditambahkan setelah penilaian dan disusun dengan bantuan AI (Claude); isinya menjadi tanggung jawab saya. Tidak ada giliran percakapan pada bagian C yang ditambah atau diubah.
+:::
+
+**Apa yang sebenarnya diuji sesi ini.** Sesi 1 menilai dialog diri: pesan kepada diri sendiri, respons diri terhadap pesan itu, revisi pesan, lalu uji ulang ketika hambatan berubah. Dalam transkrip, satu-satunya pesan kepada diri sendiri adalah U006: "Tetap semangat dan terus melangkah maju, jangan malas-malasan, terus berlatih." Uji ulang (U013–U015) dan segmen Dimas berisi negosiasi bantuan dengan tokoh pembanding, bukan dialog dengan diri sendiri.
+
+**Mengapa U006 lemah.** Pesan itu normatif dan menekan ("jangan malas-malasan"). Pesan itu tidak menyebut hambatan yang spesifik dan tidak memberi langkah pertama. Respons saya (U007, "saya menjadi semangat") adalah laporan perasaan, bukan tindakan yang bisa diperiksa. Pesan diri yang dapat diuji harus mengakui hambatannya, memisahkan fakta dari label diri, dan menetapkan satu langkah kecil. Contoh: "Error DDL ini bukan bukti aku nggak bisa SQL. Baca baris pertama pesan error, cek satu klausa, lalu catat apa yang berubah."
+
+**Koreksi atas U016.** Pernyataan "memiliki banyak skill baru" dan "tujuan saya sudah tercapai" melampaui bukti sesi. Yang terbukti hanyalah rencana belajar yang lebih spesifik (lima menit per materi DDL/DML, mencatat error, membawa pertanyaan spesifik). Log Kaggle pada U012 menunjukkan aktivitas data science, bukan peningkatan PBD/SQL dan bukan efek dialog diri. Kalimat "lebih memahami materi karena semangat" (U011) juga keliru, karena semangat tidak sama dengan pemahaman.
+
+**Transfer dan batasnya.** Pelajaran yang dapat saya bawa ke konteks lain adalah membedakan pesan diri normatif dari pesan diri operasional. Hal ini mungkin berlaku saat menghadapi tugas lain yang membuat saya ingin berhenti. Batasnya: sesi ini simulasi teks, sehingga saya belum punya bukti bahwa pesan diri operasional mengubah perilaku belajar saya di luar sesi. Bukti seperti itu baru ada jika saya mencatat beberapa episode nyata (pesan yang dipakai, apa yang dilakukan, hasilnya).
 
 ## Evaluasi repertoar TAIDA
 
