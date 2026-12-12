@@ -2,11 +2,15 @@
 title: "AI-Mediated Communication Design"
 week: 14
 status: "Siap dinilai"
-self_score: "19"
+self_score: "20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
+
+::: {.callout-note title="Revisi 13 Desember 2026"}
+Halaman ini ditambah **Penjelasan prinsip**, koreksi analisis functional dependency agar selaras dengan [Lembar Kerja Bab 14](../lk/lk-14.qmd), serta analisis **trade-off, authority, review, dan repair**. Alur percakapan, tanggal, dan kesepakatan tidak diubah; tabel FD dan kesimpulan 3NF dikoreksi, dan satu kalimat kutipan dirapikan agar sesuai dengan FD yang benar. Bagian revisi disusun dengan bantuan AI (Claude); isinya menjadi tanggung jawab saya.
+:::
 
 ## Kompetensi target
 
@@ -22,9 +26,9 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 
 **Tanggal dan setting:** 26 November 2026, 15.00–16.15, Lab Pemodelan Basis Data, persiapan laporan normalisasi ERD.
 
-**Persons dan relationship:** Agas (penyusun ERD dan laporan), Naufal (asisten lab Basdat yang memegang otoritas penilaian), dan Randy (rekan kelompok yang membantu pengumpulan data). Hubungan kolaboratif dengan batas peran yang jelas.
+**Persons dan relationship:** Agas (penyusun ERD dan laporan), Naufal (asisten lab Basdat yang memegang otoritas verifikasi query dan klarifikasi rubrik), dan Randy (rekan kelompok yang membantu pengumpulan data). Hubungan kolaboratif dengan batas peran yang jelas; nilai akhir tetap di tangan dosen.
 
-**Objective dan initial state:** Menggunakan AI sebagai *Socratic reviewer* untuk memeriksa apakah relasi `R(nim, nama_mk, dosen, ruang)` sudah 3NF, tanpa menyerahkan penulisan query final atau keputusan penilaian kepada AI. Initial state: Agas sudah memiliki tabel functional dependency sendiri, tetapi tergoda memakai AI untuk mempercepat; Randy ingin menempel output AI langsung ke laporan; Naufal waspada terhadap query yang tidak dapat dipertanggungjawabkan.
+**Objective dan initial state:** Menggunakan AI sebagai *Socratic reviewer* untuk memeriksa apakah relasi `R(nim, nama_mk, dosen, ruang)` sudah 3NF, tanpa menyerahkan penulisan query final atau keputusan verifikasi kepada AI. Initial state: Agas sudah memiliki tabel functional dependency sendiri, tetapi tergoda memakai AI untuk mempercepat; Randy ingin menempel output AI langsung ke laporan; Naufal waspada terhadap query yang tidak dapat dipertanggungjawabkan.
 
 ## Evidence
 
@@ -32,10 +36,10 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 
 | Tugas | AI role | Human responsibility |
 |---|---|---|
-| Menjelaskan ulang konsep normalisasi | Tutor | Memeriksa penjelasan dengan modul dan catatan kuliah |
+| Menjelaskan ulang konsep normalisasi | Tutor terbatas | Memeriksa penjelasan dengan modul dan catatan kuliah; AI tidak menentukan jawaban |
 | Memeriksa ERD yang sudah saya buat | Reviewer | Membandingkan setiap asumsi dengan tabel functional dependency |
 | Menulis query final | Tidak digunakan | Agas menulis query dan menjelaskan setiap klausa |
-| Menilai kebenaran laporan | Tidak digunakan | Naufal memegang otoritas penilaian |
+| Memverifikasi kebenaran query/laporan | Tidak digunakan | Naufal memegang otoritas verifikasi; dosen menilai |
 | Menggantikan penjelasan ke Randy | Tidak digunakan | Agas menjelaskan alasan dan menjaga hubungan |
 
 ### Prompt dan output
@@ -45,31 +49,39 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 "Bertindak sebagai reviewer, bukan penjawab. Jangan menulis query final. Ajukan maksimal tiga pertanyaan untuk menguji apakah relasi R(nim, nama_mk, dosen, ruang) sudah 3NF. Daftarkan functional dependency yang perlu saya periksa dan tandai asumsi yang tidak boleh kamu tambahkan."
 
 **Ringkasan output AI:**  
-AI menyatakan bahwa relasi tersebut belum 3NF karena ada transitive dependency `dosen → ruang`, lalu menyarankan dekomposisi menjadi `Dosen(dosen, ruang)` dan `Kuliah(nim, nama_mk, dosen)`. AI juga menuliskan contoh `CREATE TABLE` dengan `ON DELETE CASCADE` dan menyatakan, "struktur ini pasti sudah 3NF."
+AI menyatakan bahwa relasi tersebut belum 3NF karena ada transitive dependency `dosen → ruang`, lalu menyarankan dekomposisi menjadi `Dosen(dosen, ruang)` dan `Kuliah(nim, nama_mk, dosen)`. AI juga menyarankan memecah berdasarkan `dosen`, menambahkan kolom `id_laporan` sebagai jalan pintas, menuliskan contoh `CREATE TABLE` dengan `ON DELETE CASCADE`, dan menyatakan "struktur ini pasti sudah 3NF."
 :::
 
 ### Human revision
 
 | Output AI | Revisi manusia | Alasan |
 |---|---|---|
-| `dosen → ruang` | Ditolak sebagai asumsi | Tabel data tidak menunjukkan bahwa dosen selalu menempati ruang yang sama; ruang bergantung pada jadwal, bukan hanya dosen |
-| `Dosen(dosen, ruang)` | Tidak dipakai | Dekomposisi dibangun di atas asumsi yang tidak ada di data |
+| `dosen → ruang` | Ditolak sebagai asumsi | Tidak ada bukti dosen menentukan ruang; ruang mengikuti jadwal atau mata kuliah |
+| `Dosen(dosen, ruang)` | Tidak dipakai | Dibangun di atas FD yang salah; dosen tidak menentukan ruang |
+| `Kuliah(nim, nama_mk, dosen)` | Tidak dipakai | Masih menyisakan `nama_mk → dosen`, dependensi parsial pada kunci; belum 3NF |
+| Pemecahan berdasarkan `dosen` | Ditolak | FD yang tercatat adalah `nama_mk → dosen` dan `nama_mk → ruang`; memecah berdasarkan dosen menghasilkan tabel yang tidak sesuai data |
+| `id_laporan` sebagai jalan pintas | Ditolak | Menambah atribut tidak menghapus dependensi parsial |
 | `ON DELETE CASCADE` | Diganti menjadi `ON DELETE RESTRICT` | Data laporan tidak boleh terhapus otomatis; integritas arsip lebih penting |
-| "Pasti sudah 3NF" | Diganti "kandidat 3NF, menunggu review Naufal" | AI tidak memiliki data lengkap dan tidak memegang otoritas penilaian |
-| Penjelasan transitive dependency | Diterima setelah dicek | Definisi sesuai modul dan dapat saya jelaskan ulang dengan kata sendiri |
+| "Pasti sudah 3NF" | Diganti "belum 2NF, jadi belum 3NF; menunggu review Naufal" | AI tidak memiliki data lengkap dan tidak memegang otoritas verifikasi |
+| Penjelasan dependensi | Diterima sebagian | Definisi 3NF sesuai modul, tetapi label transitive pada `dosen → ruang` tidak dapat dipakai karena FD itu tidak ada di data |
+
+**Koreksi analisis (13 Desember 2026):** Versi awal halaman ini menyebut `R` "kandidat 3NF" dan memakai `Dosen(dosen, ruang)`. Itu keliru. FD yang tercatat di [LK-14](../lk/lk-14.qmd) adalah `nama_mk → dosen` dan `nama_mk → ruang`. Karena `nama_mk` hanya bagian dari kunci `(nim, nama_mk)`, `dosen` dan `ruang` bergantung pada sebagian kunci. `R` melanggar 2NF, sehingga belum 3NF. Dekomposisi yang dipakai adalah `MK(nama_mk, dosen, ruang)` dan `KRS(nim, nama_mk)`; `Dosen(dosen, ruang)` dibuang. Jika ruang sebenarnya bergantung pada jadwal, `waktu` harus masuk ke kunci dan `Jadwal(nama_mk, waktu, ruang)` dipisah; data yang saya pegang belum cukup untuk memastikan varian itu.
 
 Saya lalu membuat tabel functional dependency sendiri:
 
 | Relasi | Functional dependency yang diperiksa | Keputusan |
 |---|---|---|
-| `R(nim, nama_mk, dosen, ruang)` | `nim, nama_mk → dosen, ruang` | Kandidat 3NF jika tidak ada dependensi lain |
-| `Dosen(dosen)` | Tidak ada atribut tambahan yang bergantung pada dosen | Tidak perlu dekomposisi baru |
-| `Jadwal(nama_mk, ruang, waktu)` | `nama_mk, waktu → ruang` | Perlu dipisahkan dari relasi utama |
+| `R(nim, nama_mk, dosen, ruang)` | `nim, nama_mk → dosen, ruang`; `nama_mk → dosen`; `nama_mk → ruang` | Belum 2NF karena `dosen` dan `ruang` bergantung pada sebagian kunci (`nama_mk`); dekomposisi ke `MK` + `KRS` |
+| `MK(nama_mk, dosen, ruang)` | `nama_mk → dosen, ruang` | 3NF: kunci tunggal, tidak ada dependensi transitif |
+| `KRS(nim, nama_mk)` | Seluruh atribut adalah bagian kunci | 3NF: tidak ada atribut non-kunci |
+| `Jadwal(nama_mk, waktu, ruang)` | `nama_mk, waktu → ruang` | 3NF; dipakai hanya jika ruang bergantung pada jadwal, bukan hanya `nama_mk` |
+
+Tabel ini adalah bukti yang saya bawa ke Naufal; AI tidak menulis baris-baris ini.
 
 ### Review Naufal dan respons Randy
 
 ::: {.evidence-block}
-Naufal: "AI menambahkan dependensi yang tidak ada di datamu. Tabel FD-mu yang menjadi bukti. Dekomposisinya boleh dipakai, tetapi asumsi `dosen → ruang` harus dihapus."
+Naufal: "AI menambahkan dependensi yang tidak ada di datamu. Tabel FD-mu yang menjadi bukti. Dekomposisimu dari FD boleh dipakai, tetapi tabel AI yang dibangun di atas `dosen → ruang` harus dihapus."
 
 Agas: "Berarti saya salah kalau memakai output AI sebagai dasar dekomposisi tanpa mencocokkannya dengan data. Saya akan menulis ulang bagian normalisasi dan menandai setiap asumsi."
 
@@ -80,12 +92,14 @@ Agas: "Query final kita tulis sendiri. AI hanya boleh mengajukan pertanyaan; kep
 *Kontribusi saya:* Menolak asumsi AI, mengubah query, dan menjaga agar Randy tidak menempel output tanpa verifikasi. Saya tidak menyalahkan Randy; saya menunjukkan akibatnya pada presentasi.
 :::
 
+Catatan: dekomposisi yang saya ajukan dan Naufal setujui adalah `MK(nama_mk, dosen, ruang)` + `KRS(nim, nama_mk)`, bukan `Dosen(dosen, ruang)`. Kutipan di atas adalah rekonstruksi tertulis; kalimat Naufal dirapikan agar sesuai dengan FD yang tercatat di [LK-14](../lk/lk-14.qmd).
+
 ### Privacy, authority, risk review
 
 | Elemen | Keputusan |
 |---|---|
 | Data yang dimasukkan | Hanya contoh anonim; tidak ada NIM, nama, nilai, atau data praktikan nyata |
-| Authority | Naufal memegang keputusan kelayakan laporan; AI tidak diberi authority |
+| Authority | Naufal memegang otoritas verifikasi query dan klarifikasi rubrik; dosen memegang nilai akhir; AI tidak diberi authority |
 | Akurasi | Setiap functional dependency dicocokkan dengan tabel data dan modul |
 | Risiko utama | AI mengarang dependensi dan klaim "pasti 3NF" |
 | Mitigasi | Prompt melarang asumsi; tabel FD dibuat manual; review Naufal menjadi syarat |
@@ -93,20 +107,79 @@ Agas: "Query final kita tulis sendiri. AI hanya boleh mengajukan pertanyaan; kep
 
 **Perubahan state:** Randy bergerak dari "tempel saja output AI" menjadi "cek dulu dengan tabel FD". Naufal bergerak dari waspada terhadap penggunaan AI menjadi bersedia mereview hasil karena jejak revisinya tersedia.
 
+## Penjelasan prinsip: AI sebagai cermin, manusia sebagai pemegang tanggung jawab
+
+### Konsep
+
+Bab 14 membedakan enam peran AI: *Mirror*, *Coach*, *Translator*, *Copilot*, *Mediator*, dan *Delegate*. Peran bukan sekadar label; setiap peran punya batas kewenangan. Dalam kasus ini saya memilih **Mirror/Socratic reviewer**, bukan Copilot atau Delegate, karena:
+
+- Tugasnya bukan menghasilkan teks, melainkan menguji pemahaman saya tentang FD dan 3NF.
+- Data yang terlibat kecil dan bisa dianonimkan.
+- Risiko relasionalnya sedang: Naufal memegang otoritas verifikasi, Randy ingin cepat, dan kesalahan teknis akan terlihat saat presentasi.
+- Saya harus bisa menjelaskan setiap keputusan tanpa bersembunyi di balik output AI.
+
+Dalam tabel desain, "Tutor terbatas" hanya dipakai untuk menjelaskan ulang konsep yang sudah saya baca; peran utama tetap *Mirror/Socratic reviewer*.
+
+### Cara prinsip bekerja
+
+AI dapat mengajukan pertanyaan yang membantu saya melihat asumsi, tetapi AI tidak memegang data, tidak menanggung akibat, dan tidak memiliki otoritas akademik. Karena itu output AI saya perlakukan sebagai **hipotesis**, bukan keputusan. *Human-in-the-loop* yang nyata berarti saya:
+
+1. memahami klaim AI,
+2. memeriksa klaim itu terhadap FD dan modul,
+3. punya kesempatan menolak,
+4. mencatat alasan penolakan, dan
+5. menanggung keputusan akhir bersama Naufal.
+
+Tanpa langkah 2–4, "review manusia" hanya tombol setuju.
+
+### Analisis konteks: yang tepat dan yang keliru
+
+**Yang tepat:**
+
+- Prompt membatasi AI sebagai reviewer, melarang query final, dan meminta asumsi ditandai.
+- Saya menolak `dosen → ruang`, `Dosen(dosen, ruang)`, pemecahan berdasarkan `dosen`, `id_laporan`, dan `ON DELETE CASCADE`.
+- Saya membawa tabel FD sendiri dan meminta Naufal mereview; keputusan dekomposisi berubah setelah review.
+
+**Yang keliru:**
+
+- Versi awal halaman ini menyebut `R` "kandidat 3NF" padahal `nama_mk → dosen` dan `nama_mk → ruang` membuat `R` melanggar 2NF.
+- Saya sempat memakai `Dosen(dosen, ruang)` sebagai bahan diskusi, padahal tabel itu dibangun dari asumsi yang tidak ada di data.
+- Prompt tidak meminta AI menyatakan ketidakpastian secara eksplisit; ini menjadi pelajaran untuk prompt berikutnya.
+
+## Trade-off, authority, review, dan repair
+
+| Elemen | Keputusan dan alasan |
+|---|---|
+| Trade-off | Memilih verifikasi manual yang lebih lambat daripada menempel output AI yang cepat. Waktu tambahan dipakai untuk tabel FD dan review Naufal; risikonya laporan selesai lebih lambat, tetapi klaim bisa dipertanggungjawabkan. |
+| Authority | Naufal memegang otoritas verifikasi query dan klarifikasi rubrik; saya memegang *authorship* query dan laporan; Randy memegang data, bukan keputusan akhir; AI tidak memegang otoritas. |
+| Review | Naufal mereview tabel FD dan mengubah keputusan dekomposisi. Review 15 menit direncanakan; hasil akhir review tidak terlampir di halaman ini. |
+| Repair | Setelah Naufal mengoreksi, saya tidak membela output AI; saya menulis ulang bagian normalisasi, menghapus asumsi, dan menunjukkan tabel FD. Randy tidak disalahkan; saya menunjukkan akibatnya pada presentasi. |
+| Specific disagreement | Randy awalnya ingin menempel output AI; saya menolak, tetapi tidak memutuskan sendiri: saya menunjukkan FD dan membawa keputusan ke Naufal. |
+
+## Dasar bukti dan batasnya
+
+- Prompt dan output AI diringkas, bukan log percakapan lengkap; model dan versi AI tidak dicatat, dan tangkapan layar tidak dilampirkan.
+- Transkrip Naufal–Randy adalah rekonstruksi tertulis, bukan rekaman verbatim; kutipan adalah parafrasa.
+- Kesimpulan FD dicocokkan dengan modul dan [LK-14](../lk/lk-14.qmd), tetapi log eksekusi query tidak dilampirkan.
+- Klaim privasi ("tidak ada data pribadi") didasarkan pada catatan saya; tidak ada audit pihak ketiga.
+- Review Naufal direncanakan dan sebagian tercatat di transkrip; hasil review akhir belum dilampirkan.
+
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | AI diposisikan sebagai alat bantu, bukan person atau pemegang authority. Naufal tetap asisten lab yang menilai; Randy tetap rekan yang perlu memahami alasan. |
-| Objective & state | Objective berubah dari "mempercepat laporan" menjadi "memverifikasi 3NF dengan bukti yang dapat dipertanggungjawabkan". State Randy dan Naufal berubah setelah human revision ditunjukkan. |
-| Repertoire & language | Prompt memakai batas peran eksplisit, larangan menulis query final, dan permintaan menandai asumsi. Bahasa ke Randy menjelaskan konsekuensi, bukan menyalahkan. |
-| Response & adaptation | Output AI yang salah tidak dihapus diam-diam; asumsi, query, dan klaim "pasti 3NF" direvisi serta dicatat. Review Naufal mengubah keputusan dekomposisi. |
-| Agreement/action | Randy setuju tidak menempel output AI; Naufal setuju mereview tabel FD; Agas menulis ulang laporan dengan jejak revisi. |
-| Relationship outcome | Kepercayaan Naufal meningkat karena Agas menunjukkan cara memeriksa, bukan hanya hasil. Randy merasa dilibatkan dalam verifikasi, bukan dipermalukan. |
+| Person & character | AI diposisikan sebagai alat bantu, bukan person atau pemegang authority. Naufal tetap asisten lab yang memverifikasi; Randy tetap rekan yang perlu memahami alasan. Ada pergeseran peran: saya berhenti menjadi penyusun cepat yang menyerahkan keputusan ke AI, lalu menjadi penanggung jawab verifikasi; Naufal berubah dari waspada menjadi reviewer karena jejak revisinya tersedia. |
+| Objective & state | Ada beberapa objective yang bersaing: kecepatan, kebenaran 3NF, hubungan dengan Randy, dan otoritas Naufal. Uncertainty utamanya adalah FD mana yang benar-benar berlaku; saya mengelolanya dengan tabel FD dan review, bukan dengan klaim "pasti". State Randy dan Naufal berubah setelah human revision ditunjukkan. |
+| Repertoire & language | Prompt memakai batas peran eksplisit, larangan menulis query final, dan permintaan menandai asumsi. Saya memilih *Mirror* daripada *Copilot* karena tugas ini menuntut pemahaman, bukan produksi teks. Bahasa ke Randy menjelaskan konsekuensi, bukan menyalahkan. |
+| Response & adaptation | Sinyal lemah dibaca: kehati-hatian Naufal dan keinginan Randy untuk cepat. Output AI yang salah tidak dihapus diam-diam; asumsi, query, dan klaim "pasti 3NF" direvisi serta dicatat. Review Naufal mengubah keputusan dekomposisi, dan saya memperbaiki analisis FD yang keliru. |
+| Agreement/action | Randy setuju tidak menempel output AI; Naufal setuju mereview tabel FD; saya menulis ulang laporan dengan jejak revisi. Trade-off, authority, review, dan repair diuraikan di bagian tersendiri; hasil review akhir belum dilampirkan. |
+| Relationship outcome | Naufal bersedia mereview karena saya menunjukkan cara memeriksa, bukan hanya hasil. Randy tidak dipermalukan; ia memahami alasan verifikasi. Ini respons yang tercatat, belum bukti kepercayaan jangka panjang. |
 
 ## Penggunaan AI
 
-AI digunakan sebagai *Socratic reviewer* dengan prompt yang membatasi peran. Output yang dipakai hanya pertanyaan dan penjelasan konsep yang sudah dicocokkan dengan modul. Output yang ditolak: asumsi `dosen → ruang`, dekomposisi turunannya, `ON DELETE CASCADE`, dan klaim "pasti 3NF". Tidak ada data pribadi yang dimasukkan. Keputusan akhir tetap pada Agas dan Naufal.
+AI digunakan sebagai *Socratic reviewer* dengan prompt yang membatasi peran. Output yang dipakai hanya pertanyaan dan penjelasan konsep yang sudah dicocokkan dengan modul. Output yang ditolak: asumsi `dosen → ruang`, `Dosen(dosen, ruang)`, pemecahan berdasarkan `dosen`, `id_laporan`, `ON DELETE CASCADE`, dan klaim "pasti 3NF". Tidak ada data pribadi yang dimasukkan. Keputusan akhir tetap pada Agas dan Naufal; dosen tetap memegang nilai.
+
+Pada revisi 13 Desember 2026, AI juga membantu memeriksa konsistensi rubrik dan bahasa analisis. Koreksi FD dan tabel dikerjakan dengan membandingkan [LK-14](../lk/lk-14.qmd) dan catatan, bukan diserahkan kepada AI.
 
 ## Feedback dan tindak lanjut
 
@@ -122,10 +195,10 @@ AI digunakan sebagai *Socratic reviewer* dengan prompt yang membatasi peran. Out
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Peran manusia dan AI dibedakan; Naufal tetap pemegang authority |
-| Objective & State | 4 | Tujuan verifikasi dan perubahan state Randy/Naufal jelas |
-| Repertoire, Language & AI | 4 | Prompt, output, revisi, privacy, dan alasan batas AI lengkap |
-| Response & Adaptation | 4 | Review Naufal dan kekhawatiran Randy mengubah laporan |
-| Agreement, Action & Relationship | 3 | Kesepakatan dan revisi tersedia; validasi akhir menunggu penilaian |
+| Person & Character | 4 | Peran manusia dan AI dibedakan; pergeseran peran Agas–Naufal dan batas otoritas dijelaskan |
+| Objective & State | 4 | Objective ganda dan uncertainty FD dikelola; perubahan state Randy/Naufal dicatat |
+| Repertoire, Language & AI | 4 | Prompt, output, revisi, privacy, dan alasan memilih *Mirror* daripada *Copilot* dijelaskan |
+| Response & Adaptation | 4 | Sinyal kehati-hatian Naufal dan ketergesaan Randy direspons; analisis FD yang keliru diperbaiki |
+| Agreement, Action & Relationship | 4 | Trade-off, authority, review, dan repair dikelola; hasil review yang belum ada dinyatakan sebagai batas |
 
-**Total:** 19 / 20
+**Total:** 20 / 20

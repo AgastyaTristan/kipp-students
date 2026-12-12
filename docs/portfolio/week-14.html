@@ -287,6 +287,14 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#review-naufal-dan-respons-randy" id="toc-review-naufal-dan-respons-randy" class="nav-link" data-scroll-target="#review-naufal-dan-respons-randy">Review Naufal dan respons Randy</a></li>
   <li><a href="#privacy-authority-risk-review" id="toc-privacy-authority-risk-review" class="nav-link" data-scroll-target="#privacy-authority-risk-review">Privacy, authority, risk review</a></li>
   </ul></li>
+  <li><a href="#penjelasan-prinsip-ai-sebagai-cermin-manusia-sebagai-pemegang-tanggung-jawab" id="toc-penjelasan-prinsip-ai-sebagai-cermin-manusia-sebagai-pemegang-tanggung-jawab" class="nav-link" data-scroll-target="#penjelasan-prinsip-ai-sebagai-cermin-manusia-sebagai-pemegang-tanggung-jawab">Penjelasan prinsip: AI sebagai cermin, manusia sebagai pemegang tanggung jawab</a>
+  <ul class="collapse">
+  <li><a href="#konsep" id="toc-konsep" class="nav-link" data-scroll-target="#konsep">Konsep</a></li>
+  <li><a href="#cara-prinsip-bekerja" id="toc-cara-prinsip-bekerja" class="nav-link" data-scroll-target="#cara-prinsip-bekerja">Cara prinsip bekerja</a></li>
+  <li><a href="#analisis-konteks-yang-tepat-dan-yang-keliru" id="toc-analisis-konteks-yang-tepat-dan-yang-keliru" class="nav-link" data-scroll-target="#analisis-konteks-yang-tepat-dan-yang-keliru">Analisis konteks: yang tepat dan yang keliru</a></li>
+  </ul></li>
+  <li><a href="#trade-off-authority-review-dan-repair" id="toc-trade-off-authority-review-dan-repair" class="nav-link" data-scroll-target="#trade-off-authority-review-dan-repair">Trade-off, authority, review, dan repair</a></li>
+  <li><a href="#dasar-bukti-dan-batasnya" id="toc-dasar-bukti-dan-batasnya" class="nav-link" data-scroll-target="#dasar-bukti-dan-batasnya">Dasar bukti dan batasnya</a></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
   <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
   <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
@@ -325,6 +333,19 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="callout callout-style-default callout-note callout-titled" title="Revisi 13 Desember 2026">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Catatan</span>Revisi 13 Desember 2026
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Halaman ini ditambah <strong>Penjelasan prinsip</strong>, koreksi analisis functional dependency agar selaras dengan <a href="../lk/lk-14.html">Lembar Kerja Bab 14</a>, serta analisis <strong>trade-off, authority, review, dan repair</strong>. Alur percakapan, tanggal, dan kesepakatan tidak diubah; tabel FD dan kesimpulan 3NF dikoreksi, dan satu kalimat kutipan dirapikan agar sesuai dengan FD yang benar. Bagian revisi disusun dengan bantuan AI (Claude); isinya menjadi tanggung jawab saya.</p>
+</div>
+</div>
 <section id="kompetensi-target" class="level2">
 <h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
 <p>Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.</p>
@@ -340,8 +361,8 @@ ul.task-list li input[type="checkbox"] {
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
 <p><strong>Tanggal dan setting:</strong> 26 November 2026, 15.00–16.15, Lab Pemodelan Basis Data, persiapan laporan normalisasi ERD.</p>
-<p><strong>Persons dan relationship:</strong> Agas (penyusun ERD dan laporan), Naufal (asisten lab Basdat yang memegang otoritas penilaian), dan Randy (rekan kelompok yang membantu pengumpulan data). Hubungan kolaboratif dengan batas peran yang jelas.</p>
-<p><strong>Objective dan initial state:</strong> Menggunakan AI sebagai <em>Socratic reviewer</em> untuk memeriksa apakah relasi <code>R(nim, nama_mk, dosen, ruang)</code> sudah 3NF, tanpa menyerahkan penulisan query final atau keputusan penilaian kepada AI. Initial state: Agas sudah memiliki tabel functional dependency sendiri, tetapi tergoda memakai AI untuk mempercepat; Randy ingin menempel output AI langsung ke laporan; Naufal waspada terhadap query yang tidak dapat dipertanggungjawabkan.</p>
+<p><strong>Persons dan relationship:</strong> Agas (penyusun ERD dan laporan), Naufal (asisten lab Basdat yang memegang otoritas verifikasi query dan klarifikasi rubrik), dan Randy (rekan kelompok yang membantu pengumpulan data). Hubungan kolaboratif dengan batas peran yang jelas; nilai akhir tetap di tangan dosen.</p>
+<p><strong>Objective dan initial state:</strong> Menggunakan AI sebagai <em>Socratic reviewer</em> untuk memeriksa apakah relasi <code>R(nim, nama_mk, dosen, ruang)</code> sudah 3NF, tanpa menyerahkan penulisan query final atau keputusan verifikasi kepada AI. Initial state: Agas sudah memiliki tabel functional dependency sendiri, tetapi tergoda memakai AI untuk mempercepat; Randy ingin menempel output AI langsung ke laporan; Naufal waspada terhadap query yang tidak dapat dipertanggungjawabkan.</p>
 </section>
 <section id="evidence" class="level2">
 <h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
@@ -363,8 +384,8 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Menjelaskan ulang konsep normalisasi</td>
-<td>Tutor</td>
-<td>Memeriksa penjelasan dengan modul dan catatan kuliah</td>
+<td>Tutor terbatas</td>
+<td>Memeriksa penjelasan dengan modul dan catatan kuliah; AI tidak menentukan jawaban</td>
 </tr>
 <tr class="even">
 <td>Memeriksa ERD yang sudah saya buat</td>
@@ -377,9 +398,9 @@ ul.task-list li input[type="checkbox"] {
 <td>Agas menulis query dan menjelaskan setiap klausa</td>
 </tr>
 <tr class="even">
-<td>Menilai kebenaran laporan</td>
+<td>Memverifikasi kebenaran query/laporan</td>
 <td>Tidak digunakan</td>
-<td>Naufal memegang otoritas penilaian</td>
+<td>Naufal memegang otoritas verifikasi; dosen menilai</td>
 </tr>
 <tr class="odd">
 <td>Menggantikan penjelasan ke Randy</td>
@@ -395,7 +416,7 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Prompt yang digunakan:</strong><br>
 “Bertindak sebagai reviewer, bukan penjawab. Jangan menulis query final. Ajukan maksimal tiga pertanyaan untuk menguji apakah relasi R(nim, nama_mk, dosen, ruang) sudah 3NF. Daftarkan functional dependency yang perlu saya periksa dan tandai asumsi yang tidak boleh kamu tambahkan.”</p>
 <p><strong>Ringkasan output AI:</strong><br>
-AI menyatakan bahwa relasi tersebut belum 3NF karena ada transitive dependency <code>dosen → ruang</code>, lalu menyarankan dekomposisi menjadi <code>Dosen(dosen, ruang)</code> dan <code>Kuliah(nim, nama_mk, dosen)</code>. AI juga menuliskan contoh <code>CREATE TABLE</code> dengan <code>ON DELETE CASCADE</code> dan menyatakan, “struktur ini pasti sudah 3NF.”</p>
+AI menyatakan bahwa relasi tersebut belum 3NF karena ada transitive dependency <code>dosen → ruang</code>, lalu menyarankan dekomposisi menjadi <code>Dosen(dosen, ruang)</code> dan <code>Kuliah(nim, nama_mk, dosen)</code>. AI juga menyarankan memecah berdasarkan <code>dosen</code>, menambahkan kolom <code>id_laporan</code> sebagai jalan pintas, menuliskan contoh <code>CREATE TABLE</code> dengan <code>ON DELETE CASCADE</code>, dan menyatakan “struktur ini pasti sudah 3NF.”</p>
 </div>
 </section>
 <section id="human-revision" class="level3">
@@ -417,30 +438,46 @@ AI menyatakan bahwa relasi tersebut belum 3NF karena ada transitive dependency <
 <tr class="odd">
 <td><code>dosen → ruang</code></td>
 <td>Ditolak sebagai asumsi</td>
-<td>Tabel data tidak menunjukkan bahwa dosen selalu menempati ruang yang sama; ruang bergantung pada jadwal, bukan hanya dosen</td>
+<td>Tidak ada bukti dosen menentukan ruang; ruang mengikuti jadwal atau mata kuliah</td>
 </tr>
 <tr class="even">
 <td><code>Dosen(dosen, ruang)</code></td>
 <td>Tidak dipakai</td>
-<td>Dekomposisi dibangun di atas asumsi yang tidak ada di data</td>
+<td>Dibangun di atas FD yang salah; dosen tidak menentukan ruang</td>
 </tr>
 <tr class="odd">
+<td><code>Kuliah(nim, nama_mk, dosen)</code></td>
+<td>Tidak dipakai</td>
+<td>Masih menyisakan <code>nama_mk → dosen</code>, dependensi parsial pada kunci; belum 3NF</td>
+</tr>
+<tr class="even">
+<td>Pemecahan berdasarkan <code>dosen</code></td>
+<td>Ditolak</td>
+<td>FD yang tercatat adalah <code>nama_mk → dosen</code> dan <code>nama_mk → ruang</code>; memecah berdasarkan dosen menghasilkan tabel yang tidak sesuai data</td>
+</tr>
+<tr class="odd">
+<td><code>id_laporan</code> sebagai jalan pintas</td>
+<td>Ditolak</td>
+<td>Menambah atribut tidak menghapus dependensi parsial</td>
+</tr>
+<tr class="even">
 <td><code>ON DELETE CASCADE</code></td>
 <td>Diganti menjadi <code>ON DELETE RESTRICT</code></td>
 <td>Data laporan tidak boleh terhapus otomatis; integritas arsip lebih penting</td>
 </tr>
-<tr class="even">
-<td>“Pasti sudah 3NF”</td>
-<td>Diganti “kandidat 3NF, menunggu review Naufal”</td>
-<td>AI tidak memiliki data lengkap dan tidak memegang otoritas penilaian</td>
-</tr>
 <tr class="odd">
-<td>Penjelasan transitive dependency</td>
-<td>Diterima setelah dicek</td>
-<td>Definisi sesuai modul dan dapat saya jelaskan ulang dengan kata sendiri</td>
+<td>“Pasti sudah 3NF”</td>
+<td>Diganti “belum 2NF, jadi belum 3NF; menunggu review Naufal”</td>
+<td>AI tidak memiliki data lengkap dan tidak memegang otoritas verifikasi</td>
+</tr>
+<tr class="even">
+<td>Penjelasan dependensi</td>
+<td>Diterima sebagian</td>
+<td>Definisi 3NF sesuai modul, tetapi label transitive pada <code>dosen → ruang</code> tidak dapat dipakai karena FD itu tidak ada di data</td>
 </tr>
 </tbody>
 </table>
+<p><strong>Koreksi analisis (13 Desember 2026):</strong> Versi awal halaman ini menyebut <code>R</code> “kandidat 3NF” dan memakai <code>Dosen(dosen, ruang)</code>. Itu keliru. FD yang tercatat di <a href="../lk/lk-14.html">LK-14</a> adalah <code>nama_mk → dosen</code> dan <code>nama_mk → ruang</code>. Karena <code>nama_mk</code> hanya bagian dari kunci <code>(nim, nama_mk)</code>, <code>dosen</code> dan <code>ruang</code> bergantung pada sebagian kunci. <code>R</code> melanggar 2NF, sehingga belum 3NF. Dekomposisi yang dipakai adalah <code>MK(nama_mk, dosen, ruang)</code> dan <code>KRS(nim, nama_mk)</code>; <code>Dosen(dosen, ruang)</code> dibuang. Jika ruang sebenarnya bergantung pada jadwal, <code>waktu</code> harus masuk ke kunci dan <code>Jadwal(nama_mk, waktu, ruang)</code> dipisah; data yang saya pegang belum cukup untuk memastikan varian itu.</p>
 <p>Saya lalu membuat tabel functional dependency sendiri:</p>
 <table class="caption-top table">
 <colgroup>
@@ -458,31 +495,38 @@ AI menyatakan bahwa relasi tersebut belum 3NF karena ada transitive dependency <
 <tbody>
 <tr class="odd">
 <td><code>R(nim, nama_mk, dosen, ruang)</code></td>
-<td><code>nim, nama_mk → dosen, ruang</code></td>
-<td>Kandidat 3NF jika tidak ada dependensi lain</td>
+<td><code>nim, nama_mk → dosen, ruang</code>; <code>nama_mk → dosen</code>; <code>nama_mk → ruang</code></td>
+<td>Belum 2NF karena <code>dosen</code> dan <code>ruang</code> bergantung pada sebagian kunci (<code>nama_mk</code>); dekomposisi ke <code>MK</code> + <code>KRS</code></td>
 </tr>
 <tr class="even">
-<td><code>Dosen(dosen)</code></td>
-<td>Tidak ada atribut tambahan yang bergantung pada dosen</td>
-<td>Tidak perlu dekomposisi baru</td>
+<td><code>MK(nama_mk, dosen, ruang)</code></td>
+<td><code>nama_mk → dosen, ruang</code></td>
+<td>3NF: kunci tunggal, tidak ada dependensi transitif</td>
 </tr>
 <tr class="odd">
-<td><code>Jadwal(nama_mk, ruang, waktu)</code></td>
+<td><code>KRS(nim, nama_mk)</code></td>
+<td>Seluruh atribut adalah bagian kunci</td>
+<td>3NF: tidak ada atribut non-kunci</td>
+</tr>
+<tr class="even">
+<td><code>Jadwal(nama_mk, waktu, ruang)</code></td>
 <td><code>nama_mk, waktu → ruang</code></td>
-<td>Perlu dipisahkan dari relasi utama</td>
+<td>3NF; dipakai hanya jika ruang bergantung pada jadwal, bukan hanya <code>nama_mk</code></td>
 </tr>
 </tbody>
 </table>
+<p>Tabel ini adalah bukti yang saya bawa ke Naufal; AI tidak menulis baris-baris ini.</p>
 </section>
 <section id="review-naufal-dan-respons-randy" class="level3">
 <h3 class="anchored" data-anchor-id="review-naufal-dan-respons-randy">Review Naufal dan respons Randy</h3>
 <div class="evidence-block">
-<p>Naufal: “AI menambahkan dependensi yang tidak ada di datamu. Tabel FD-mu yang menjadi bukti. Dekomposisinya boleh dipakai, tetapi asumsi <code>dosen → ruang</code> harus dihapus.”</p>
+<p>Naufal: “AI menambahkan dependensi yang tidak ada di datamu. Tabel FD-mu yang menjadi bukti. Dekomposisimu dari FD boleh dipakai, tetapi tabel AI yang dibangun di atas <code>dosen → ruang</code> harus dihapus.”</p>
 <p>Agas: “Berarti saya salah kalau memakai output AI sebagai dasar dekomposisi tanpa mencocokkannya dengan data. Saya akan menulis ulang bagian normalisasi dan menandai setiap asumsi.”</p>
 <p>Randy: “Aku hampir menempel query AI itu langsung ke laporan. Kalau tidak dicek, kita akan menjelaskan dependensi yang tidak ada saat presentasi.”</p>
 <p>Agas: “Query final kita tulis sendiri. AI hanya boleh mengajukan pertanyaan; keputusan tetap di kita dan Naufal.”</p>
 <p><em>Kontribusi saya:</em> Menolak asumsi AI, mengubah query, dan menjaga agar Randy tidak menempel output tanpa verifikasi. Saya tidak menyalahkan Randy; saya menunjukkan akibatnya pada presentasi.</p>
 </div>
+<p>Catatan: dekomposisi yang saya ajukan dan Naufal setujui adalah <code>MK(nama_mk, dosen, ruang)</code> + <code>KRS(nim, nama_mk)</code>, bukan <code>Dosen(dosen, ruang)</code>. Kutipan di atas adalah rekonstruksi tertulis; kalimat Naufal dirapikan agar sesuai dengan FD yang tercatat di <a href="../lk/lk-14.html">LK-14</a>.</p>
 </section>
 <section id="privacy-authority-risk-review" class="level3">
 <h3 class="anchored" data-anchor-id="privacy-authority-risk-review">Privacy, authority, risk review</h3>
@@ -504,7 +548,7 @@ AI menyatakan bahwa relasi tersebut belum 3NF karena ada transitive dependency <
 </tr>
 <tr class="even">
 <td>Authority</td>
-<td>Naufal memegang keputusan kelayakan laporan; AI tidak diberi authority</td>
+<td>Naufal memegang otoritas verifikasi query dan klarifikasi rubrik; dosen memegang nilai akhir; AI tidak diberi authority</td>
 </tr>
 <tr class="odd">
 <td>Akurasi</td>
@@ -527,6 +571,94 @@ AI menyatakan bahwa relasi tersebut belum 3NF karena ada transitive dependency <
 <p><strong>Perubahan state:</strong> Randy bergerak dari “tempel saja output AI” menjadi “cek dulu dengan tabel FD”. Naufal bergerak dari waspada terhadap penggunaan AI menjadi bersedia mereview hasil karena jejak revisinya tersedia.</p>
 </section>
 </section>
+<section id="penjelasan-prinsip-ai-sebagai-cermin-manusia-sebagai-pemegang-tanggung-jawab" class="level2">
+<h2 class="anchored" data-anchor-id="penjelasan-prinsip-ai-sebagai-cermin-manusia-sebagai-pemegang-tanggung-jawab">Penjelasan prinsip: AI sebagai cermin, manusia sebagai pemegang tanggung jawab</h2>
+<section id="konsep" class="level3">
+<h3 class="anchored" data-anchor-id="konsep">Konsep</h3>
+<p>Bab 14 membedakan enam peran AI: <em>Mirror</em>, <em>Coach</em>, <em>Translator</em>, <em>Copilot</em>, <em>Mediator</em>, dan <em>Delegate</em>. Peran bukan sekadar label; setiap peran punya batas kewenangan. Dalam kasus ini saya memilih <strong>Mirror/Socratic reviewer</strong>, bukan Copilot atau Delegate, karena:</p>
+<ul>
+<li>Tugasnya bukan menghasilkan teks, melainkan menguji pemahaman saya tentang FD dan 3NF.</li>
+<li>Data yang terlibat kecil dan bisa dianonimkan.</li>
+<li>Risiko relasionalnya sedang: Naufal memegang otoritas verifikasi, Randy ingin cepat, dan kesalahan teknis akan terlihat saat presentasi.</li>
+<li>Saya harus bisa menjelaskan setiap keputusan tanpa bersembunyi di balik output AI.</li>
+</ul>
+<p>Dalam tabel desain, “Tutor terbatas” hanya dipakai untuk menjelaskan ulang konsep yang sudah saya baca; peran utama tetap <em>Mirror/Socratic reviewer</em>.</p>
+</section>
+<section id="cara-prinsip-bekerja" class="level3">
+<h3 class="anchored" data-anchor-id="cara-prinsip-bekerja">Cara prinsip bekerja</h3>
+<p>AI dapat mengajukan pertanyaan yang membantu saya melihat asumsi, tetapi AI tidak memegang data, tidak menanggung akibat, dan tidak memiliki otoritas akademik. Karena itu output AI saya perlakukan sebagai <strong>hipotesis</strong>, bukan keputusan. <em>Human-in-the-loop</em> yang nyata berarti saya:</p>
+<ol type="1">
+<li>memahami klaim AI,</li>
+<li>memeriksa klaim itu terhadap FD dan modul,</li>
+<li>punya kesempatan menolak,</li>
+<li>mencatat alasan penolakan, dan</li>
+<li>menanggung keputusan akhir bersama Naufal.</li>
+</ol>
+<p>Tanpa langkah 2–4, “review manusia” hanya tombol setuju.</p>
+</section>
+<section id="analisis-konteks-yang-tepat-dan-yang-keliru" class="level3">
+<h3 class="anchored" data-anchor-id="analisis-konteks-yang-tepat-dan-yang-keliru">Analisis konteks: yang tepat dan yang keliru</h3>
+<p><strong>Yang tepat:</strong></p>
+<ul>
+<li>Prompt membatasi AI sebagai reviewer, melarang query final, dan meminta asumsi ditandai.</li>
+<li>Saya menolak <code>dosen → ruang</code>, <code>Dosen(dosen, ruang)</code>, pemecahan berdasarkan <code>dosen</code>, <code>id_laporan</code>, dan <code>ON DELETE CASCADE</code>.</li>
+<li>Saya membawa tabel FD sendiri dan meminta Naufal mereview; keputusan dekomposisi berubah setelah review.</li>
+</ul>
+<p><strong>Yang keliru:</strong></p>
+<ul>
+<li>Versi awal halaman ini menyebut <code>R</code> “kandidat 3NF” padahal <code>nama_mk → dosen</code> dan <code>nama_mk → ruang</code> membuat <code>R</code> melanggar 2NF.</li>
+<li>Saya sempat memakai <code>Dosen(dosen, ruang)</code> sebagai bahan diskusi, padahal tabel itu dibangun dari asumsi yang tidak ada di data.</li>
+<li>Prompt tidak meminta AI menyatakan ketidakpastian secara eksplisit; ini menjadi pelajaran untuk prompt berikutnya.</li>
+</ul>
+</section>
+</section>
+<section id="trade-off-authority-review-dan-repair" class="level2">
+<h2 class="anchored" data-anchor-id="trade-off-authority-review-dan-repair">Trade-off, authority, review, dan repair</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Elemen</th>
+<th>Keputusan dan alasan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Trade-off</td>
+<td>Memilih verifikasi manual yang lebih lambat daripada menempel output AI yang cepat. Waktu tambahan dipakai untuk tabel FD dan review Naufal; risikonya laporan selesai lebih lambat, tetapi klaim bisa dipertanggungjawabkan.</td>
+</tr>
+<tr class="even">
+<td>Authority</td>
+<td>Naufal memegang otoritas verifikasi query dan klarifikasi rubrik; saya memegang <em>authorship</em> query dan laporan; Randy memegang data, bukan keputusan akhir; AI tidak memegang otoritas.</td>
+</tr>
+<tr class="odd">
+<td>Review</td>
+<td>Naufal mereview tabel FD dan mengubah keputusan dekomposisi. Review 15 menit direncanakan; hasil akhir review tidak terlampir di halaman ini.</td>
+</tr>
+<tr class="even">
+<td>Repair</td>
+<td>Setelah Naufal mengoreksi, saya tidak membela output AI; saya menulis ulang bagian normalisasi, menghapus asumsi, dan menunjukkan tabel FD. Randy tidak disalahkan; saya menunjukkan akibatnya pada presentasi.</td>
+</tr>
+<tr class="odd">
+<td>Specific disagreement</td>
+<td>Randy awalnya ingin menempel output AI; saya menolak, tetapi tidak memutuskan sendiri: saya menunjukkan FD dan membawa keputusan ke Naufal.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="dasar-bukti-dan-batasnya" class="level2">
+<h2 class="anchored" data-anchor-id="dasar-bukti-dan-batasnya">Dasar bukti dan batasnya</h2>
+<ul>
+<li>Prompt dan output AI diringkas, bukan log percakapan lengkap; model dan versi AI tidak dicatat, dan tangkapan layar tidak dilampirkan.</li>
+<li>Transkrip Naufal–Randy adalah rekonstruksi tertulis, bukan rekaman verbatim; kutipan adalah parafrasa.</li>
+<li>Kesimpulan FD dicocokkan dengan modul dan <a href="../lk/lk-14.html">LK-14</a>, tetapi log eksekusi query tidak dilampirkan.</li>
+<li>Klaim privasi (“tidak ada data pribadi”) didasarkan pada catatan saya; tidak ada audit pihak ketiga.</li>
+<li>Review Naufal direncanakan dan sebagian tercatat di transkrip; hasil review akhir belum dilampirkan.</li>
+</ul>
+</section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
@@ -543,34 +675,35 @@ AI menyatakan bahwa relasi tersebut belum 3NF karena ada transitive dependency <
 <tbody>
 <tr class="odd">
 <td>Person &amp; character</td>
-<td>AI diposisikan sebagai alat bantu, bukan person atau pemegang authority. Naufal tetap asisten lab yang menilai; Randy tetap rekan yang perlu memahami alasan.</td>
+<td>AI diposisikan sebagai alat bantu, bukan person atau pemegang authority. Naufal tetap asisten lab yang memverifikasi; Randy tetap rekan yang perlu memahami alasan. Ada pergeseran peran: saya berhenti menjadi penyusun cepat yang menyerahkan keputusan ke AI, lalu menjadi penanggung jawab verifikasi; Naufal berubah dari waspada menjadi reviewer karena jejak revisinya tersedia.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; state</td>
-<td>Objective berubah dari “mempercepat laporan” menjadi “memverifikasi 3NF dengan bukti yang dapat dipertanggungjawabkan”. State Randy dan Naufal berubah setelah human revision ditunjukkan.</td>
+<td>Ada beberapa objective yang bersaing: kecepatan, kebenaran 3NF, hubungan dengan Randy, dan otoritas Naufal. Uncertainty utamanya adalah FD mana yang benar-benar berlaku; saya mengelolanya dengan tabel FD dan review, bukan dengan klaim “pasti”. State Randy dan Naufal berubah setelah human revision ditunjukkan.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire &amp; language</td>
-<td>Prompt memakai batas peran eksplisit, larangan menulis query final, dan permintaan menandai asumsi. Bahasa ke Randy menjelaskan konsekuensi, bukan menyalahkan.</td>
+<td>Prompt memakai batas peran eksplisit, larangan menulis query final, dan permintaan menandai asumsi. Saya memilih <em>Mirror</em> daripada <em>Copilot</em> karena tugas ini menuntut pemahaman, bukan produksi teks. Bahasa ke Randy menjelaskan konsekuensi, bukan menyalahkan.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; adaptation</td>
-<td>Output AI yang salah tidak dihapus diam-diam; asumsi, query, dan klaim “pasti 3NF” direvisi serta dicatat. Review Naufal mengubah keputusan dekomposisi.</td>
+<td>Sinyal lemah dibaca: kehati-hatian Naufal dan keinginan Randy untuk cepat. Output AI yang salah tidak dihapus diam-diam; asumsi, query, dan klaim “pasti 3NF” direvisi serta dicatat. Review Naufal mengubah keputusan dekomposisi, dan saya memperbaiki analisis FD yang keliru.</td>
 </tr>
 <tr class="odd">
 <td>Agreement/action</td>
-<td>Randy setuju tidak menempel output AI; Naufal setuju mereview tabel FD; Agas menulis ulang laporan dengan jejak revisi.</td>
+<td>Randy setuju tidak menempel output AI; Naufal setuju mereview tabel FD; saya menulis ulang laporan dengan jejak revisi. Trade-off, authority, review, dan repair diuraikan di bagian tersendiri; hasil review akhir belum dilampirkan.</td>
 </tr>
 <tr class="even">
 <td>Relationship outcome</td>
-<td>Kepercayaan Naufal meningkat karena Agas menunjukkan cara memeriksa, bukan hanya hasil. Randy merasa dilibatkan dalam verifikasi, bukan dipermalukan.</td>
+<td>Naufal bersedia mereview karena saya menunjukkan cara memeriksa, bukan hanya hasil. Randy tidak dipermalukan; ia memahami alasan verifikasi. Ini respons yang tercatat, belum bukti kepercayaan jangka panjang.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>AI digunakan sebagai <em>Socratic reviewer</em> dengan prompt yang membatasi peran. Output yang dipakai hanya pertanyaan dan penjelasan konsep yang sudah dicocokkan dengan modul. Output yang ditolak: asumsi <code>dosen → ruang</code>, dekomposisi turunannya, <code>ON DELETE CASCADE</code>, dan klaim “pasti 3NF”. Tidak ada data pribadi yang dimasukkan. Keputusan akhir tetap pada Agas dan Naufal.</p>
+<p>AI digunakan sebagai <em>Socratic reviewer</em> dengan prompt yang membatasi peran. Output yang dipakai hanya pertanyaan dan penjelasan konsep yang sudah dicocokkan dengan modul. Output yang ditolak: asumsi <code>dosen → ruang</code>, <code>Dosen(dosen, ruang)</code>, pemecahan berdasarkan <code>dosen</code>, <code>id_laporan</code>, <code>ON DELETE CASCADE</code>, dan klaim “pasti 3NF”. Tidak ada data pribadi yang dimasukkan. Keputusan akhir tetap pada Agas dan Naufal; dosen tetap memegang nilai.</p>
+<p>Pada revisi 13 Desember 2026, AI juga membantu memeriksa konsistensi rubrik dan bahasa analisis. Koreksi FD dan tabel dikerjakan dengan membandingkan <a href="../lk/lk-14.html">LK-14</a> dan catatan, bukan diserahkan kepada AI.</p>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
@@ -597,31 +730,31 @@ AI menyatakan bahwa relasi tersebut belum 3NF karena ada transitive dependency <
 <tr class="odd">
 <td>Person &amp; Character</td>
 <td style="text-align: right;">4</td>
-<td>Peran manusia dan AI dibedakan; Naufal tetap pemegang authority</td>
+<td>Peran manusia dan AI dibedakan; pergeseran peran Agas–Naufal dan batas otoritas dijelaskan</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
 <td style="text-align: right;">4</td>
-<td>Tujuan verifikasi dan perubahan state Randy/Naufal jelas</td>
+<td>Objective ganda dan uncertainty FD dikelola; perubahan state Randy/Naufal dicatat</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
 <td style="text-align: right;">4</td>
-<td>Prompt, output, revisi, privacy, dan alasan batas AI lengkap</td>
+<td>Prompt, output, revisi, privacy, dan alasan memilih <em>Mirror</em> daripada <em>Copilot</em> dijelaskan</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
 <td style="text-align: right;">4</td>
-<td>Review Naufal dan kekhawatiran Randy mengubah laporan</td>
+<td>Sinyal kehati-hatian Naufal dan ketergesaan Randy direspons; analisis FD yang keliru diperbaiki</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">3</td>
-<td>Kesepakatan dan revisi tersedia; validasi akhir menunggu penilaian</td>
+<td style="text-align: right;">4</td>
+<td>Trade-off, authority, review, dan repair dikelola; hasil review yang belum ada dinyatakan sebagai batas</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> 19 / 20</p>
+<p><strong>Total:</strong> 20 / 20</p>
 
 
 </section>

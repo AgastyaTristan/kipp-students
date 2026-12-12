@@ -8,6 +8,10 @@ description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
 ---
 
+::: {.callout-note title="Revisi 13 Desember 2026"}
+Halaman ini ditambah **Penjelasan prinsip**, peta **power dan objective**, analisis **decisive adaptation** Owen, serta **batas bukti**. Transkrip, kutipan observer, tanggal, dan kesepakatan yang tercatat tidak diubah; beberapa klaim state dibuat lebih tepat. Bagian revisi disusun dengan bantuan AI (Claude); isinya menjadi tanggung jawab saya.
+:::
+
 ## Kompetensi target
 
 Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
@@ -22,9 +26,20 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 
 **Tanggal dan setting:** 3 Desember 2026, 16.00–16.45, Lab Komputer. Sesi klinik teknis semester 3 yang saya fasilitasi untuk empat rekan, dengan Naufal sebagai observer dan timekeeper.
 
-**Persons dan relationship:** Agas (fasilitator), Ariya (OOP), Randy (Jaringan Komputer), Jose (Arsitektur Komputer), Owen (Pemodelan Basis Data), dan Naufal (asisten lab/observer). Hubungan setara sebagai rekan seangkatan, dengan Naufal memegang otoritas aturan lab dan penilaian.
+**Persons dan relationship:** Agas (fasilitator), Ariya (OOP), Randy (Jaringan Komputer), Jose (Arsitektur Komputer), Owen (Pemodelan Basis Data), dan Naufal (asisten lab/observer). Hubungan setara sebagai rekan seangkatan, dengan Naufal memegang otoritas aturan lab dan klarifikasi rubrik; nilai akhir tetap di tangan dosen.
 
-**Objective dan initial state:** Setiap orang pulang dengan satu langkah berikutnya yang terverifikasi, bukan menyelesaikan seluruh materi. Initial state: Ariya frustrasi karena method child tidak terpanggil; Randy terburu-buru karena VLSM sering salah; Jose terlalu percaya diri dan menganggap pipeline hazard hanya teori; Owen diam dan khawatir terlihat bodoh; Naufal mengamati waktu dan aturan lab.
+**Objective dan initial state:** Setiap orang pulang dengan satu langkah berikutnya yang jelas dan disepakati, bukan menyelesaikan seluruh materi. Initial state: Ariya frustrasi karena method child tidak terpanggil; Randy terburu-buru karena VLSM sering salah; Jose terlalu percaya diri dan menganggap pipeline hazard hanya teori; Owen diam dan khawatir terlihat bodoh; Naufal mengamati waktu dan aturan lab.
+
+### Power, objective, dan uncertainty
+
+| Person | Power/authority | Objective yang dibawa | Uncertainty |
+|---|---|---|---|
+| Agas | Otoritas atas proses: timebox, urutan, dan format; tidak menilai isi atau memberi nilai | Satu langkah jelas dan disepakati per orang, sesi selesai dalam 45 menit | Apakah diamnya Owen berarti tidak paham, tidak nyaman, atau menolak format? Apakah klaim Jose dapat diuji dalam waktu tersisa? |
+| Naufal | Otoritas aturan lab dan klarifikasi rubrik; observer/timekeeper | Sesi tertib, keputusan dapat diverifikasi, waktu terjaga | Apakah Agas akan mengambil alih keputusan isi? |
+| Ariya | Pemilik kode dan keputusan belajar OOP | Menemukan penyebab method child tidak terpanggil | Apakah penyebabnya `virtual`, destruktor, atau hal lain? |
+| Randy | Pemilik pekerjaan Jarkom | Menyelesaikan VLSM tanpa kelebihan host | Apakah ia bisa melambat dan memeriksa ulang? |
+| Jose | Pemilik pemahaman Arkom | Mempertahankan klaim "hazard cuma teori" atau memperluas scope | Apakah satu pasangan instruksi cukup untuk mengujinya? |
+| Owen | Pemilik pembelajaran Basdat | Memahami 3NF tanpa merasa dipermalukan | Apakah format lisan aman baginya? |
 
 ## Evidence
 
@@ -76,7 +91,20 @@ Owen: "Oke. Aku tulis di kertas."
 *Kontribusi saya:* Mengubah format dari lisan ke pertanyaan tertulis saat Owen diam, tanpa mempermalukannya, lalu menyerahkan keputusan isi kepada Naufal. Adaptasi ini menjaga waktu dan martabat Owen.
 :::
 
-**Perubahan state:** Owen bergerak dari menarik diri menjadi bersedia menulis dan berbicara; Ariya dari frustrasi menjadi pemilik hipotesis; Randy dari tergesa-gesa menjadi menerima latihan bertahap; Jose dari klaim "cuma teori" menjadi mau menguji; Naufal dari pengamat pasif menjadi penjaga otoritas yang aktif.
+**Perubahan state:** Owen bergerak dari diam menjadi bersedia menulis dan menyatakan pilihan; Ariya dari frustrasi menjadi bersedia menguji satu hipotesis; Randy diarahkan ke latihan bertahap (penerimaan tidak tercatat dalam transkrip, tetapi Naufal mencatat intervensi berhasil); Jose dari klaim "cuma teori" menjadi bersedia menguji satu pasangan instruksi; Naufal dari pengamat menjadi penjaga otoritas yang aktif.
+
+Kata "terverifikasi" dalam pembukaan sesi merujuk pada kejelasan langkah dan owner, bukan pada hasil yang sudah diuji. Hasil action baru dapat diverifikasi setelah bukti tindak lanjut diperiksa.
+
+### Decisive adaptation: diamnya Owen
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Signal | Owen diam saat gilirannya; setelah ditawari dua format, ia memilih "Tulis saja." |
+| Alternatif interpretasi | Tidak paham, tidak siap, tidak nyaman berbicara di depan, atau menolak format lisan. Saya tidak dapat memastikan isi kepalanya. |
+| Bacaan yang dipilih | Format lisan tidak aman baginya; diam bukan penolakan terhadap materi atau terhadap sesi. |
+| Tindakan | Saya menawarkan pertanyaan tertulis, membacakannya tanpa nama, lalu menyerahkan keputusan isi kepada Naufal. |
+| Hasil | Owen menulis FD; Naufal menetapkan review; umpan balik Owen menyebut ia tidak merasa dipermalukan. |
+| Mengapa decisive | Tanpa perubahan format, Owen kemungkinan tetap diam dan pulang tanpa action. Adaptasi mengubah proses, bukan hanya kata. |
 
 ### Agreement dan specific disagreement
 
@@ -89,7 +117,7 @@ Owen: "Oke. Aku tulis di kertas."
 | Agas | Mengirim ringkasan keputusan dan checklist | 3 Desember 2026 pukul 20.00 | Pesan kelompok |
 | Naufal | Memverifikasi akses lab dan batas rubrik | 4 Desember 2026 | Catatan observer |
 
-**Specific disagreement:** Jose berpendapat klinik seharusnya membahas seluruh bab Arsitektur Komputer, bukan hanya pipeline hazard. Saya menolak memperluas scope karena waktu 45 menit dan tujuan sesi adalah satu langkah terverifikasi. Dissent dicatat; Jose menerima keputusan tanpa menyatakan setuju.
+**Specific disagreement:** Jose berpendapat klinik seharusnya membahas seluruh bab Arsitektur Komputer, bukan hanya pipeline hazard. Saya menolak memperluas scope karena waktu 45 menit dan tujuan sesi adalah satu langkah yang jelas dan disepakati. Dissent dicatat; Jose menerima keputusan tanpa menyatakan setuju.
 
 ### Observer feedback
 
@@ -103,24 +131,75 @@ Kritik Naufal: "Kamu sempat memberi dua pertanyaan sekaligus ke Ariya. Untuk rep
 
 ### AI critique dan reflection
 
-AI saya gunakan sebelum sesi untuk mensimulasikan tiga keberatan dan menyusun daftar pertanyaan. Output AI menyarankan menjawab pertanyaan Owen dengan penjelasan lengkap tentang 3NF. Saya menolak saran itu karena akan memotong partisipasi Owen dan mengambil alih otoritas Naufal. Saya hanya memakai daftar pertanyaan sebagai persiapan; isi jawaban dan keputusan tetap berasal dari modul, data, dan Naufal.
+AI saya gunakan sebelum sesi untuk mensimulasikan tiga keberatan dan menyusun daftar pertanyaan. Output AI menyarankan menjawab pertanyaan Owen dengan penjelasan lengkap tentang 3NF. Saya menolak saran itu karena akan memotong partisipasi Owen dan mengambil alih otoritas Naufal. AI juga sempat menyarankan memperluas sesi ke seluruh bab Arsitektur Komputer; saya menolak karena waktu 45 menit dan tujuan sesi adalah satu langkah jelas per orang. Saya hanya memakai daftar pertanyaan sebagai persiapan; isi jawaban dan keputusan tetap berasal dari modul, data, dan Naufal.
 
 **Reflection:** Perubahan terpenting semester ini bukan kemampuan berbicara lebih lancar, melainkan kemampuan mengubah format komunikasi ketika person menunjukkan sinyal lemah. Pada sesi ini, diamnya Owen bukan penolakan, melainkan tanda bahwa format lisan tidak aman baginya. Saya juga belajar mengakhiri sesi dengan satu action per orang, bukan dengan kesimpulan umum.
+
+## Penjelasan prinsip: closed loop dan fasilitasi yang berpusat pada person
+
+### Konsep
+
+Capstone menilai komunikasi sebagai *closed loop*: person, character, objective, dan state menghasilkan repertoire dan language; response memperbarui bacaan; agreement dan action menutup loop; relationship menjaga agar loop berikutnya masih mungkin. Response bukan akhir dari percakapan, melainkan input untuk tindakan berikutnya.
+
+Tiga prinsip yang saya pakai:
+
+1. **Perilaku, bukan label person.** Diamnya Owen tidak saya jadikan label "pemalu" atau "tidak siap". Saya membaca signal, menawarkan pilihan format, lalu mengubah kondisi.
+2. **Informed choice.** Owen diberi dua format dan memilih yang aman; Jose diberi ruang menguji klaimnya, bukan dipaksa setuju; Randy dihentikan dengan timebox yang sudah disepakati di awal, lalu diberi tugas spesifik.
+3. **Authority yang jelas.** Fasilitator mengatur proses, peserta memiliki isi pembelajarannya, dan Naufal memegang klarifikasi rubrik. Fasilitator yang menjawab pertanyaan isi akan merampas belajar peserta sekaligus mengambil alih otoritas Naufal.
+
+### Cara prinsip bekerja
+
+Timebox dan round-robin membuat ruang bicara predictable. Satu pertanyaan pada satu waktu memberi peserta kesempatan berpikir. Opsi tertulis menurunkan risiko sosial bagi Owen. Menyerahkan keputusan isi kepada Naufal menjaga batas peran. Menutup dengan satu action per orang mengubah percakapan menjadi komitmen yang dapat diperiksa.
+
+### Analisis konteks: yang tepat dan yang keliru
+
+**Yang tepat:**
+
+- Diamnya Owen diperlakukan sebagai data, bukan pelanggaran; ia diberi pilihan format, pertanyaannya dibacakan tanpa nama, dan keputusan isi diserahkan kepada Naufal.
+- Klaim Jose diuji dengan satu pasangan instruksi, bukan diperdebatkan; dissent-nya dicatat.
+- Randy dihentikan dengan alasan waktu, lalu diberi tugas yang spesifik.
+- Kritik Naufal tentang dua pertanyaan sekaligus diterima dan dijadikan *next practice*.
+
+**Yang keliru:**
+
+- Saya memberi Ariya dua pertanyaan sekaligus ("sudah cek `virtual` dan destruktor virtual?"). Naufal menandai ini; beban pertanyaan ganda dapat membuat peserta menjawab sebagian saja.
+- Saya awalnya hanya melihat Owen belum bicara, belum membaca bahwa format lisan mungkin tidak aman baginya.
+- Saya membiarkan Randy mengambil waktu sampai perlu intervensi; batas giliran seharusnya ditegakkan lebih awal.
+- Saya belum mencatat bukti apa yang akan mengubah keyakinan Jose selain satu pengujian, dan hasil review 24 jam belum terlampir.
+
+## Trade-off, authority, review, dan repair
+
+| Elemen | Keputusan dan alasan |
+|---|---|
+| Trade-off | 45 menit untuk empat orang berarti sekitar enam menit per orang. Saya memilih kedalaman satu langkah per orang daripada cakupan seluruh bab; permintaan Jose untuk memperluas scope ditolak dengan alasan waktu. Opsi tertulis menambah waktu, tetapi menjaga partisipasi Owen. |
+| Authority | Saya memegang proses (timebox, urutan, format), bukan isi atau nilai. Peserta memegang keputusan belajar masing-masing; Naufal memegang aturan lab dan klarifikasi rubrik; dosen memegang nilai akhir. |
+| Review | Naufal mencatat waktu 42 menit, intervensi Randy, dan adaptation Owen. Review 24 jam direncanakan; hasilnya tidak terlampir. Kritik Naufal tentang pertanyaan ganda menjadi dasar replay berikutnya. |
+| Repair | Dissent Jose dicatat, bukan dihapus. Owen diberi format yang aman. Ariya tidak diberi jawaban, hanya hipotesis untuk diuji. Randy dihentikan dengan alasan, lalu diberi tugas. Kritik Naufal diterima tanpa membela diri. |
+| Specific disagreement | Jose berpendapat klinik seharusnya membahas seluruh bab Arsitektur Komputer. Saya menolak memperluas scope karena waktu dan tujuan sesi; keputusan serta alasannya dicatat, dan Jose menerima tanpa menyatakan setuju. |
+
+## Dasar bukti dan batasnya
+
+- Transkrip adalah rekonstruksi tertulis dari catatan sesi, bukan rekaman verbatim. Rekaman audio/video tidak dilampirkan.
+- Catatan observer adalah ringkasan tertulis Naufal, bukan catatan bertanda tangan; durasi 42 menit berasal dari catatan itu.
+- Kutipan umpan balik peserta adalah parafrasa, bukan transkrip verbatim.
+- Bukti action (hasil test, tabel VLSM, diagram pipeline, tabel FD) dan hasil review 24 jam tidak terlampir; karena itu hasil action belum terverifikasi, meskipun langkah dan owner-nya sudah disepakati.
+- Label state seperti "Owen merasa aman" atau "Jose mau menguji" adalah tafsiran dari kalimat dan respons, bukan pengukuran psikologis.
+- Prompt dan output AI diringkas; model/versi tidak dicatat, dan tidak ada data pribadi yang dimasukkan.
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Enam person dengan peran, state, dan otoritas berbeda dipetakan. Saya berperan sebagai fasilitator, bukan pengajar yang mengambil alih. |
-| Objective & state | Objective dibatasi pada satu langkah terverifikasi per orang. State semua peserta berubah dan diuji melalui action yang dapat diperiksa. |
-| Repertoire & language | Menggunakan timebox, pertanyaan tunggal, parafrasa, opsi format, dan penyerahan authority. Saya menghindari nasihat panjang dan diagnosis sepihak. |
-| Response & adaptation | Diamnya Owen direspons dengan format tertulis; klaim Jose direspons dengan pengujian; waktu Randy direspons dengan pemecahan tugas. Adaptasi mengubah proses, bukan hanya kata. |
-| Agreement/action | Enam action dengan owner, deadline, dan bukti; specific disagreement Jose dicatat; review 24 jam dijadwalkan. |
-| Relationship outcome | Owen merasa tidak dipermalukan; Ariya merasa tidak digurui; Randy merasa waktu dan kesulitannya dipahami; Jose merasa dissent-nya tercatat; Naufal menilai keputusan akurat. |
+| Person & character | Enam person dipetakan dengan role, power, objective, dan uncertainty. Saya berperan sebagai fasilitator yang mengatur proses, bukan pengajar yang mengambil alih isi; Naufal memegang otoritas rubrik; setiap peserta memegang keputusan belajarnya. |
+| Objective & state | Ada beberapa objective yang bersaing: kedalaman satu langkah per orang, cakupan materi Jose, waktu Randy, keamanan Owen, dan kepatuhan pada aturan Naufal. Uncertainty tentang diamnya Owen dan klaim Jose dikelola dengan perubahan format dan pengujian, bukan dengan diagnosis sepihak. |
+| Repertoire & language | Timebox, round-robin, pertanyaan tunggal, parafrasa, opsi tertulis, dan penyerahan authority dipilih dengan alasan. Saya menghindari nasihat panjang dan tidak memaksa Owen berbicara di depan. |
+| Response & adaptation | Diamnya Owen direspons dengan format tertulis; klaim Jose direspons dengan pengujian; waktu Randy direspons dengan pemecahan tugas; kritik Naufal direspons dengan next practice. Adaptasi mengubah proses, bukan hanya kata. |
+| Agreement/action | Enam action dengan owner, deadline, dan bukti; specific disagreement Jose dicatat; review 24 jam dijadwalkan. Langkah dan owner disepakati dalam sesi; hasil action belum terlampir. Trade-off, authority, review, dan repair diuraikan di bagian tersendiri. |
+| Relationship outcome | Owen menyatakan tidak dipermalukan; Ariya menyatakan tidak digurui; Naufal mencatat intervensi waktu Randy berhasil; Jose menyatakan dissent-nya tercatat; Naufal mencatat proses dan adaptation. Ini respons yang tercatat, bukan bukti semua hubungan jangka panjang. |
 
 ## Penggunaan AI
 
-AI dipakai sebelum sesi untuk simulasi keberatan, bukan saat sesi. Prompt meminta daftar pertanyaan, bukan jawaban final. Output yang dipakai: urutan pertanyaan dan pengingat timebox. Output yang ditolak: jawaban lengkap untuk Owen dan perluasan scope Arsitektur Komputer. Tidak ada data pribadi yang dimasukkan. Keputusan sesi tetap milik Agas, peserta, dan Naufal.
+AI dipakai sebelum sesi untuk simulasi keberatan, bukan saat sesi. Prompt meminta daftar pertanyaan, bukan jawaban final, dan hanya memuat peran serta topik—tanpa nama, NIM, nilai, atau isi pekerjaan peserta. Output yang dipakai: urutan pertanyaan dan pengingat timebox. Output yang ditolak: jawaban lengkap untuk Owen dan perluasan scope Arsitektur Komputer. AI tidak diminta menilai karakter atau keputusan peserta. Keputusan sesi tetap milik Agas, peserta, dan Naufal.
 
 ## Feedback dan tindak lanjut
 
@@ -137,10 +216,10 @@ AI dipakai sebelum sesi untuk simulasi keberatan, bukan saat sesi. Prompt memint
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Enam person dengan role, power, dan state berbeda dikelola |
-| Objective & State | 4 | Satu action terverifikasi per orang; perubahan state teramati |
-| Repertoire, Language & AI | 4 | Timebox, pertanyaan tertulis, dan batas AI dipilih dengan alasan |
-| Response & Adaptation | 4 | Diamnya Owen dan klaim Jose mengubah proses sesi |
-| Agreement, Action & Relationship | 4 | Owner, deadline, bukti, dissent, dan relationship outcome lengkap |
+| Person & Character | 4 | Enam person dengan role, power, objective, dan uncertainty berbeda dikelola |
+| Objective & State | 4 | Objective ganda dan uncertainty dikelola; satu action dengan owner dan bukti disepakati per orang |
+| Repertoire, Language & AI | 4 | Timebox, pertanyaan tertulis, dan batas AI dipilih dengan alasan dan boundary |
+| Response & Adaptation | 4 | Diamnya Owen, klaim Jose, waktu Randy, dan kritik Naufal mengubah proses |
+| Agreement, Action & Relationship | 4 | Owner, deadline, bukti, dissent, review, dan repair dikelola; hasil action dan review dinyatakan sebagai batas |
 
 **Total:** 20 / 20
