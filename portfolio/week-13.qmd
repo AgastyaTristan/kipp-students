@@ -2,11 +2,15 @@
 title: "Public Contribution Challenge"
 week: 13
 status: "Siap dinilai"
-self_score: "18"
+self_score: "17"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
+
+::: {.callout-note title="Revisi 13 Desember 2026"}
+Halaman ini ditambah **Penjelasan prinsip**, pemeriksaan makna inti pada empat format bahasa publik dari [Lembar Kerja Bab 13](../lk/lk-13.qmd), dan catatan batas bukti. Artefak, kutipan, tanggal, dan metrik yang tercatat tidak diubah. Bagian revisi disusun dengan bantuan AI (Claude) berdasarkan rubrik dan lembar kerja; isinya menjadi tanggung jawab saya.
+:::
 
 ## Kompetensi target
 
@@ -98,6 +102,52 @@ Jose: "Sudah. Jangan menjanjikan nilai atau menjelaskan soal ujian."
 - Satu koreksi publik dicatat; tidak ada klaim bahwa materi sudah dipahami semua pembaca.
 - Metrik engagement tidak dianggap bukti learning. Bukti yang lebih kuat adalah Ariya dan Randy yang mengirim ulang checklist dengan kata sendiri.
 
+## Penjelasan prinsip: satu gagasan, empat bahasa publik
+
+### Konsep
+
+Bab 13 menuntut **komunikasi publik berlapis**: satu gagasan disampaikan dalam beberapa format sesuai situasi dan audiens, tanpa mengubah makna intinya. Lembar kerja Bab 13 memakai empat format:
+
+1. Pitch lisan 30 detik.
+2. Penjelasan lisan 3 menit.
+3. Ringkasan tertulis 200 kata.
+4. Visual atau diagram.
+
+Pesan publik yang bertanggung jawab memuat enam unsur: tujuan, audiens, struktur, bahasa yang bebas jargon, bukti dan sumber, serta tanggung jawab atas pesan. Tanggung jawab itu mencakup batas kewenangan, sumber, dan jalur koreksi. Aturan emasnya: AI boleh membantu merangkum kata, tetapi manusia bertanggung jawab atas kebenaran makna.
+
+Makna inti yang saya tetapkan untuk gagasan ini:
+
+| Kode | Unsur makna inti |
+|---|---|
+| K1 | Ada tiga jenis hazard: struktural, data, dan kontrol |
+| K2 | Checklist tiga langkah: unit yang dipakai, dependensi register, arah cabang |
+| K3 | Hazard tidak selalu berarti program salah; sering kali ini soal waktu dan kinerja |
+| K4 | Batas: catatan belajar pribadi, bukan materi resmi; sumber disebutkan |
+
+### Cara prinsip bekerja
+
+Pembaca publik beragam dan tidak bisa ditanya balik saat membaca. Setiap orang mengisi bagian yang tidak jelas dengan asumsinya sendiri. Pesan publik juga bisa terbaca di luar konteks yang dimaksud (*context collapse*). Misalnya, catatan belajar mahasiswa bisa dikira materi resmi, atau kalimat yang menyebut kelas bisa terbaca sebagai menyalahkan dosen. Karena itu batas kewenangan, sumber, dan jalur koreksi harus tertulis di pesannya sendiri, bukan diandaikan.
+
+Format berlapis bekerja karena tiap pembaca masuk dari kedalaman yang berbeda. Pitch membuka perhatian, penjelasan 3 menit memberi mekanisme, ringkasan tertulis memberi bukti dan batas, dan visual membantu pembaca yang memindai. Syaratnya, makna intinya harus tetap sama di setiap lapis. Jika satu lapis menghilangkan K3, pembaca yang hanya melihat lapis itu bisa menyimpulkan bahwa hazard berarti kodenya salah.
+
+### Analisis konteks: pemeriksaan makna inti per format
+
+| Format | K1 | K2 | K3 | K4 | Catatan |
+|---|---|---|---|---|---|
+| A. Pitch 30 detik (LK-13) | ✓ | Disebut, isinya belum | ✓ | Tidak ada | Wajar untuk 32 kata; batas dan sumber perlu ada di lapis berikutnya |
+| B. Penjelasan 3 menit (LK-13) | ✓ | ✓ | ✓ | ✓ | Menyebut batas analogi (tidak menangkap cache miss dan out-of-order) |
+| C. Ringkasan 200 kata (LK-13) | ✓ | ✓ | Tersirat (kinerja tidak selalu sama dengan jumlah instruksi) | ✓ | K3 sebaiknya dinyatakan eksplisit |
+| D. Visual (LK-13) | ✓ | ✓ | ✓ | ✓ | Ada alt text untuk aksesibilitas |
+| Carousel yang dipublikasikan (halaman ini) | ✓ | ✓, urutan berbeda | ✓ | ✓ | Urutan checklist (register, cabang, unit) berbeda dari format A–D (unit, register, cabang) |
+
+Makna inti terjaga di kelima versi. Kelemahannya ada pada konsistensi: urutan checklist berbeda antara carousel dan lembar kerja, dan pitch tidak memuat batas kewenangan. Untuk pembaca yang menemukan lebih dari satu lapis, checklist yang urutannya berubah bisa terbaca sebagai dua prosedur yang berbeda.
+
+### Dasar bukti dan batasnya
+
+- Tabel reputasi dan dialog dengan Ariya dan Jose menyebut dua perubahan: definisi *stall* dan tabel lima tahap. Teks panel yang dicantumkan di halaman ini tidak memuat keduanya. Jika keduanya ada di gambar carousel, gambar itu perlu dilampirkan. Jika tidak ada, klaim perubahan itu belum terbukti.
+- Metrik (28 tampilan, 6 simpanan, 3 pertanyaan) dan pengiriman ulang checklist oleh Ariya dan Randy belum disertai tangkapan layar.
+- Penilaian rekan di LK-13 (skor 3/3) berasal dari dua reviewer yang dekat dengan saya, bukan dari pembaca publik yang tidak saya kenal.
+
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
@@ -107,7 +157,7 @@ Jose: "Sudah. Jangan menjanjikan nilai atau menjelaskan soal ujian."
 | Repertoire & language | Menggunakan hook singkat, contoh instruksi, definisi istilah, disclaimer, dan sumber. Saya menghindari klaim absolut dan nada menggurui. |
 | Response & adaptation | Masukan Ariya mengubah struktur panel; masukan Jose mengubah bahasa dan batas authority; koreksi publik mengubah klaim tentang forwarding. |
 | Agreement/action | Artefak dipublikasikan dengan sumber, disclaimer, dan jalur koreksi. Ariya dan Randy mengirim ulang checklist; satu koreksi tercatat. |
-| Relationship outcome | Ariya merasa masukannya mengubah hasil, bukan hanya dikomentari. Jose menilai artefak tidak melampaui authority. Reputasi akademik tetap terjaga. |
+| Relationship outcome | Ariya menyatakan masukannya mengubah hasil, dan Jose menilai artefak tidak melampaui authority. Untuk reputasi di mata pembaca publik, bukti yang ada baru satu koreksi publik dan tiga pertanyaan; itu belum cukup untuk menyimpulkan reputasi terjaga. |
 
 ## Penggunaan AI
 
@@ -121,16 +171,16 @@ Tidak menggunakan AI untuk menulis artifact, memilih contoh, atau membalas komen
 
 **Adaptation/replay:** Saya mempertahankan kebiasaan meminta Ariya mengulang isi artifact dengan kata sendiri sebelum publikasi.
 
-**Next practice:** Menulis satu batas authority di setiap artifact publik, bukan hanya di caption.
+**Next practice:** Menulis satu batas authority di setiap artifact publik, bukan hanya di caption. Sebelum publikasi, mencentang setiap format terhadap daftar makna inti (K1–K4) dan menyamakan urutan checklist di semua lapis.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
 | Person & Character | 4 | Public character dan batas authority dinyatakan eksplisit |
-| Objective & State | 4 | TAIDA map dan batas outcome jelas; respons reviewer mengubah artifact |
-| Repertoire, Language & AI | 3 | Artifact, sumber, dan definisi tersedia; masih perlu menguji pemahaman pembaca baru |
+| Objective & State | 3 | Makna inti terjaga di lima versi; dua perubahan yang diklaim belum terlihat di teks panel |
+| Repertoire, Language & AI | 3 | Empat format, sumber, dan alt text tersedia; urutan checklist belum konsisten |
 | Response & Adaptation | 4 | Masukan Ariya, Jose, dan koreksi publik ditindaklanjuti |
 | Agreement, Action & Relationship | 3 | Action dan koreksi tercatat; metrik engagement tidak dibesar-besarkan |
 
-**Total:** 18 / 20
+**Total:** 17 / 20

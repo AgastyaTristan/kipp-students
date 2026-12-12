@@ -154,6 +154,93 @@ Fasilitator meminta perubahan A/K/S, pencapaian tujuan, pesan yang memengaruhi r
 ### U017 — Mahasiswa — Konfirmasi
 
 Mahasiswa mengonfirmasi ringkasan tujuan, hambatan, rencana belajar, uji ulang DDL/DML, dan tindak lanjut.
+# C2) Sesi Tambahan Dialog Diri — 13 Desember 2026
+
+::: {.callout-note title="Status sesi tambahan"}
+Sesi ini dilaksanakan pada 13 Desember 2026, **setelah** penilaian dan pembekuan data 12 Desember 2026, untuk memperagakan unsur dialog diri yang belum muncul pada bagian C. Giliran fasilitator (AT01–AT08) diajukan oleh AI (Claude) sebagai fasilitator simulasi; fasilitator hanya bertanya dan memberi hambatan, tanpa menyarankan jawaban. Jawaban mahasiswa (UT01–UT08) ditulis sendiri oleh mahasiswa dan dicatat apa adanya tanpa disunting. Transkrip bagian C tidak diubah. Penggunaan sesi ini untuk penilaian bergantung pada keputusan dosen.
+:::
+
+#### AT01 — Fasilitator — Episode nyata
+Ceritakan satu kejadian nyata dalam dua minggu terakhir ketika kamu sedang belajar atau mengerjakan PBD/SQL lalu ingin berhenti, menunda, atau beralih ke hal lain. Sebutkan: (1) kapan dan sedang mengerjakan apa, (2) apa yang terjadi tepat sebelum kamu ingin berhenti, (3) kalimat apa yang muncul di kepalamu saat itu, sepersis mungkin.
+
+#### UT01 — Mahasiswa — Episode nyata
+Waktu dan Aktivitas yang Sedang Dikerjakan:
+Kejadian ini berlangsung dalam rentang dua minggu terakhir, tepatnya saat saya sedang berlatih mengerjakan soal-soal mandiri sebagai persiapan untuk menghadapi praktikum SQL. Pada momen tersebut, saya sedang mencoba menyusun berbagai perintah basis data—mulai dari mengambil data dengan kriteria tertentu hingga menggabungkan beberapa tabel—guna melatih kecepatan dan ketepatan sebelum praktikum dimulai.
+Hal yang Terjadi Tepat Sebelum Muncul Keinginan untuk Berhenti:
+Tepat sebelum rasa ingin berhenti atau menunda itu muncul, saya berulang kali menemui pesan error setiap kali menjalankan perintah, serta lupa sejumlah sintaks dan struktur query yang seharusnya digunakan. Misalnya, muncul pesan kesalahan akibat salah penulisan nama kolom atau klausa, urutan penulisan perintah seperti SELECT, JOIN, WHERE, dan GROUP BY yang tertukar, hingga lupa cara menyusun kondisi agregasi atau relasi antartabel dengan benar. Karena terus-menerus gagal mengeksekusi query dan harus berulang kali mengecek ulang sintaks dasar, muncul rasa jenuh dan dorongan untuk beralih ke hal lain.
+Kalimat yang Muncul di Kepala Saat Itu:
+Di tengah rasa frustrasi karena banyaknya error tersebut, kalimat yang secara sadar muncul di kepala saya untuk menahan diri agar tidak langsung berhenti adalah: "Aku harus semangat." Kalimat singkat itu muncul sebagai pengingat bagi diri sendiri bahwa latihan ini penting untuk persiapan praktikum, sehingga saya perlu bertahan sedikit lebih lama untuk menyelesaikan masalahnya.
+
+#### AT02 — Fasilitator — Memperjelas episode
+Ceritamu masih umum. Kita persempit ke satu momen: (1) Kira-kira hari apa, dan sudah berapa lama kamu latihan ketika ingin berhenti? (2) Satu error yang paling bikin kesal saat itu apa? Tulis pesan error-nya atau query-nya kalau masih ingat. (3) Setelah kamu bilang ke diri sendiri "Aku harus semangat", apa yang benar-benar kamu lakukan dalam 10 menit berikutnya: lanjut, pindah ke hal lain, atau berhenti?
+
+#### UT02 — Mahasiswa — Memperjelas episode
+1. Hari dan Durasi Latihan: Kejadiannya sekitar hari Kamis malam minggu lalu, waktu itu saya sudah latihan kurang lebih 45 menit sampai satu jam. Di 30 menit pertama masih lumayan lancar karena soalnya masih seputar `SELECT`dan `WHERE` dasar, tapi masuk menit ke-45 mulai terasa capek dan fokus menurun ketika soalnya masuk ke gabungan beberapa tabel dan pengelompokan data.
+2. Satu Error yang Paling Bikin Kesal: Yang paling bikin kesal itu error agregasi dan `GROUP BY` saat mau menghitung total atau rata-rata data dari hasil `JOIN`. Pesan error-nya kurang lebih `ERROR: column "..." must appear in the GROUP BY clause or be used in an aggregate function` (atau error syntax karena salah urutan antara `WHERE`, `GROUP BY`, dan `HAVING`). Misalnya waktu saya coba nulis:
+
+```sql
+SELECT nama_kategori, COUNT(id_produk), harga
+FROM produk
+GROUP BY nama_kategori
+HAVING COUNT(id_produk) > 5;
+```
+
+Di situ saya lupa kalau kolom `harga` tidak boleh ikut dipanggil begitu saja tanpa fungsi agregasi atau masuk ke `GROUP BY`, terus pas dibenerin malah sempat kebalik naruh kondisi filter biasa di `HAVING` bukan di `WHERE`. Karena bolak-balik merah terus di bagian itu, rasanya langsung buntu.
+3. Yang Benar-Benar Dilakukan dalam 10 Menit Berikutnya: Setelah bilang ke diri sendiri "Aku harus semangat", jujur saya tidak langsung lanjut ngetik query-nya. Dalam 10 menit berikutnya, saya sempat berhenti ngerjain soal sebentar—saya buka catatan materi SQL dan slide kuliah buat ngecek ulang aturan urutan klausa (`SELECT - FROM - JOIN - WHERE - GROUP BY - HAVING`), sambil tarik napas dan minum air dulu sekitar 3–5 menit. Baru di sisa menit berikutnya saya balik lagi ke editor SQL, hapus query yang berantakan tadi, lalu coba nulis ulang dari struktur paling dasar pelan-pelan sampai akhirnya jalan.
+
+#### AT03 — Fasilitator — Memeriksa dugaan tentang diri sendiri
+(1) Kalau dilihat lagi, yang benar-benar membuatmu bisa lanjut malam itu apa: kalimat "Aku harus semangat", atau hal lain yang kamu lakukan sesudahnya? Apa alasanmu? (2) Saat layar "bolak-balik merah" dan kamu merasa buntu, apa yang kamu pikirkan tentang dirimu sendiri di detik itu? Setelah query-nya akhirnya jalan, menurutmu pikiran itu benar atau tidak? Apa buktinya?
+
+#### UT03 — Mahasiswa — Memeriksa dugaan tentang diri sendiri
+1. Yang benar-benar membuat bisa lanjut: Bukan kalimat "Aku harus semangat"-nya, melainkan keputusan untuk berhenti sejenak dari editor lalu membuka catatan kuliah untuk mengecek aturan urutan klausa, lalu menulis ulang query dari nol. Kalimat "Aku harus semangat" cuma jadi rem sesaat biar tidak langsung menutup laptop, tapi yang benar-benar memecahkan kebuntuan adalah berhenti menebak-nebak sintaks dan balik ke konsep dasarnya.
+2. Pikiran tentang diri sendiri saat buntu & buktinya: Di detik layar merah terus, sempat muncul pikiran bahwa saya kurang teliti dan belum cukup paham dasar SQL padahal praktikum sudah dekat. Setelah query-nya jalan, pikiran itu tidak sepenuhnya benar—ternyata saya bukan tidak paham konsepnya, melainkan hanya terlalu terburu-buru menumpuk semua klausa sekaligus saat sudah mulai lelah. Buktinya, begitu saya pecah pelan-pelan dari struktur dasar setelah cek catatan, saya bisa menyusun ulang query-nya sendiri sampai berhasil jalan.
+
+#### AT04 — Fasilitator — Pesan baru untuk diri sendiri
+Kamu sudah menemukan bahwa "Aku harus semangat" hanya menahanmu sebentar, sedangkan yang benar-benar membantu adalah hal lain. Tulis pesan baru yang akan kamu ucapkan ke dirimu sendiri saat layar mulai merah lagi lain kali. Tulis persis seperti kalimat yang kamu bilang di kepala, bukan penjelasan tentang kalimat itu. Satu sampai tiga kalimat sudah cukup.
+
+#### UT04 — Mahasiswa — Pesan baru untuk diri sendiri
+"Berhenti dulu, jangan tebak-tebakan lagi. Buka catatan urutan klausanya, lalu bangun ulang query-nya pelan-pelan dari paling dasar."
+
+#### AT05 — Fasilitator — Respons diri terhadap pesan
+Bayangkan kamu sedang di depan editor, layar merah, lalu kamu mengucapkan pesan itu ke dirimu sendiri. (1) Apa respons pertama yang muncul di dalam dirimu: perasaan, pikiran, atau dorongan? (2) Adakah bagian dari pesan itu yang terasa sulit dijalankan atau kurang pas dalam kondisi capek seperti Kamis malam itu? Kalau ada, bagian mana dan kenapa?
+
+#### UT05 — Mahasiswa — Respons diri terhadap pesan
+1. Respons pertama yang muncul: Dorongan untuk langsung menghela napas dan melepas tangan dari keyboard—rasanya seperti mendapat "izin" untuk berhenti memaksakan diri menebak-nebak, sehingga tegangnya sedikit turun.
+2. Bagian yang terasa sulit dijalankan saat capek: Bagian "buka catatan urutan klausanya, lalu bangun ulang dari paling dasar" masih terasa agak berat kalau kondisinya sudah capek seperti Kamis malam itu. Saat otak sudah lelah, membuka slide kuliah atau menyusun ulang query dari awal terasa seperti pekerjaan tambahan yang lama, sehingga tetap ada godaan kecil untuk langsung menutup laptop dulu barang 5 menit sebelum benar-benar melakukannya.
+
+#### AT06 — Fasilitator — Revisi pesan
+Berdasarkan yang baru kamu temukan, revisi pesanmu supaya tetap bisa dijalankan saat kamu sedang capek. Tulis lagi persis sebagai kalimat yang kamu ucapkan ke dirimu sendiri. Setelah itu, tambahkan satu kalimat pendek: apa yang kamu ubah, dan kenapa.
+
+#### UT06 — Mahasiswa — Revisi pesan
+"Lepas keyboard dulu lima menit, minum, terus cek satu bagian klausa yang error saja—nggak perlu langsung beresin semuanya sekarang."
+
+Yang saya ubah adalah menambahkan jeda istirahat singkat dan memperkecil langkah pertama menjadi hanya memeriksa satu bagian yang error, karena dalam kondisi lelah langkah kecil jauh lebih mudah dijalankan daripada langsung membongkar ulang seluruh query dari awal.
+
+#### AT07 — Fasilitator — Uji ulang dengan hambatan baru
+Situasinya sekarang berbeda: Rabu malam pukul 22.30, praktikum SQL besok jam 07.00. Kamu cuma punya 15 menit sebelum harus tidur. Kamu menulis query `JOIN` dua tabel untuk menghitung jumlah pesanan per pelanggan. Query-nya jalan tanpa error, layarnya tidak merah, tapi hasilnya aneh: jumlah pesanan beberapa pelanggan jadi dua kali lipat dari seharusnya. Kali ini tidak ada pesan error yang bisa dicek, dan waktumu sangat terbatas. (1) Apa yang kamu katakan ke dirimu sendiri di momen itu? Tulis kalimatnya. (2) Apa langkah yang kamu ambil dalam 15 menit itu, berurutan? (3) Apakah pesan dari UT06 masih bisa dipakai di situasi ini? Kalau perlu diubah, ubah jadi seperti apa?
+
+#### UT07 — Mahasiswa — Uji ulang dengan hambatan baru
+1. Kalimat yang dikatakan ke diri sendiri: "Oke, waktunya cuma 15 menit—jangan panik, hasilnya dobel berarti ada baris yang ke-duplikat pas `JOIN`, cek hasil `SELECT *`-nya dulu untuk satu pelanggan saja sebelum tidur."
+2. Langkah yang diambil dalam 15 menit (berurutan):
+   * Menit 1–3: Hapus sementara `GROUP BY` dan `COUNT(...)`, ganti jadi `SELECT *` dengan `WHERE id_pelanggan = ...` pada satu pelanggan yang jumlahnya dobel untuk melihat baris mentah hasil `JOIN`-nya.
+   * Menit 4–8: Cek kolom kunci penghubung (`ON ...`) dan tabel kedua—cari tahu kenapa barisnya muncul dua kali (apakah relasinya one-to-many ke tabel detail, atau syarat `ON`-nya kurang spesifik sehingga terjadi duplikasi).
+   * Menit 9–12: Terapkan perbaikan paling langsung, misalnya memperbaiki kondisi `ON`, memakai `COUNT(DISTINCT id_pesanan)`, atau mengagregasi dulu sebelum di-`JOIN`, lalu jalankan ulang untuk memastikan angkanya sudah normal.
+   * Menit 13–15: Catat poin temuan singkat di catatan praktikum (misalnya: "Hati-hati duplikasi baris saat JOIN, cek pakai SELECT * atau COUNT(DISTINCT)"), lalu tutup laptop tepat pukul 22.45 untuk tidur.
+3. Evaluasi & revisi pesan dari UT06: Pesan UT06 ("Lepas keyboard dulu lima menit, minum, terus cek satu bagian klausa yang error saja...") kurang pas dipakai mentah-mentah di situasi ini karena dua hal: waktunya cuma 15 menit (habis 5 menit untuk jeda akan terlalu mepet), dan masalahnya kali ini bukan sintaks merah melainkan logic bug (hasil salah tanpa pesan error).
+Versi ubahannya: "Tarik napas sebentar, nggak usah buka slide—hapus dulu `GROUP BY`-nya, intip satu sampel data pakai `SELECT *` buat lihat baris mana yang dobel, beresin satu itu lalu tidur."
+
+#### AT08 — Fasilitator — Refleksi akhir
+(1) Bandingkan pesan pertamamu ("Aku harus semangat") dengan pesan terakhirmu. Apa pelajaran utamanya tentang cara kamu bicara ke dirimu sendiri? (2) Di situasi lain di luar SQL, di mana pelajaran ini mungkin berguna? Di situasi apa pelajaran ini mungkin tidak berlaku? (3) Sesi ini hanya simulasi. Bukti apa yang akan kamu kumpulkan dalam seminggu ke depan untuk menunjukkan bahwa cara baru ini benar-benar terpakai, bukan cuma rencana?
+
+#### UT08 — Mahasiswa — Refleksi akhir
+1. Perbandingan pesan pertama vs. terakhir & pelajaran utamanya: Pesan pertama ("Aku harus semangat") itu sifatnya cuma dorongan emosional yang abstrak—mengajak bertahan, tapi tidak memberi tahu apa yang harus dilakukan saat buntu. Sebaliknya, pesan terakhir jauh lebih konkret, spesifik, dan memandu tindakan kecil berikutnya sesuai kondisi saat itu. Pelajaran utamanya: saat lagi buntu atau tertekan, saya tidak butuh kalimat penyemangat yang umum, melainkan instruksi langkah kecil yang jelas dan realistis supaya otak tidak makin kewalahan.
+2. Di luar SQL — kapan berguna & kapan tidak berlaku:
+   * Berguna: Saat melakukan debugging kode pemrograman lain (misalnya saat mengerjakan proyek Java/web yang bug-nya tidak memunculkan error tapi keluarannya salah), atau saat mulai jenuh dan menunda ketika mengedit foto/video yang banyak dan dikejar tenggat waktu—memecah tugas besar menjadi "cek satu sampel/bagian dulu" jauh lebih efektif daripada memaksakan diri dengan kalimat motivasi.
+   * Mungkin tidak berlaku: Di situasi yang memang bukan soal kebuntuan teknis atau beban kognitif—misalnya saat ujian berlangsung dengan waktu berjalan ketat di mana tidak ada ruang untuk berhenti mengeksplorasi, atau saat kondisi fisik sudah benar-benar habis/mengantuk berat di mana satu-satunya keputusan yang tepat adalah langsung berhenti dan tidur tanpa negosiasi langkah kecil lagi.
+3. Bukti konkret dalam seminggu ke depan:
+   * Catatan log singkat pasca-latihan/praktikum: Menuliskan 2–3 baris catatan setiap kali menemui kebuntuan selama seminggu ke depan—berisi jam kejadian, jenis masalahnya (syntax error atau logic bug), kalimat pengarah yang dipakai, dan langkah pertama yang diambil (apakah langsung menebak-nebak lagi atau benar-benar mengecek satu bagian/sampel kecil dulu).
+   * Riwayat query atau riwayat kerja di editor: Melihat apakah pola kerja berubah dari yang tadinya banyak percobaan acak bertumpuk menjadi pecahan query sederhana (`SELECT *` sampel atau uji per klausa) sebelum digabung kembali.
+
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
@@ -239,7 +326,7 @@ Bagian ini sengaja tidak disembunyikan karena justru bagian inilah yang menjadi 
 ## Refleksi tertulis tentang dialog diri (revisi 13 Desember 2026)
 
 ::: {.callout-note}
-Bagian ini ditambahkan setelah penilaian dan disusun dengan bantuan AI (Claude); isinya menjadi tanggung jawab saya. Tidak ada giliran percakapan pada bagian C yang ditambah atau diubah.
+Bagian ini ditambahkan setelah penilaian dan disusun dengan bantuan AI (Claude); isinya menjadi tanggung jawab saya. Tidak ada giliran percakapan pada bagian C yang ditambah atau diubah. Peragaan dialog diri yang baru ada di bagian C2 (sesi tambahan 13 Desember 2026).
 :::
 
 **Apa yang sebenarnya diuji sesi ini.** Sesi 1 menilai dialog diri: pesan kepada diri sendiri, respons diri terhadap pesan itu, revisi pesan, lalu uji ulang ketika hambatan berubah. Dalam transkrip, satu-satunya pesan kepada diri sendiri adalah U006: "Tetap semangat dan terus melangkah maju, jangan malas-malasan, terus berlatih." Uji ulang (U013–U015) dan segmen Dimas berisi negosiasi bantuan dengan tokoh pembanding, bukan dialog dengan diri sendiri.
