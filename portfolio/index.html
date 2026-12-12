@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -42,14 +42,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-795ae1ca5c1dbc58ec319c3e1f3f461f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -99,12 +100,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
@@ -140,11 +135,11 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-sidebar docked nav-fixed fullcontent quarto-light">
+<body class="nav-sidebar docked nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Situs web">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
@@ -155,8 +150,7 @@ window.Quarto = {
     <span class="navbar-title">Portfolio KIPP-2</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Mencari"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -203,15 +197,16 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Mencari"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Bilah alat">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../portfolio/index.html">Indeks Portfolio</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Jalur"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../portfolio/index.html">Indeks Portfolio</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
   </nav>
@@ -219,7 +214,7 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Seksi">
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
@@ -331,7 +326,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -353,7 +348,7 @@ window.Quarto = {
 
 
 <p>Seluruh halaman Minggu 1–15 berstatus <strong>Siap dinilai</strong>. Setiap halaman memuat konteks, evidence, analisis komunikasi, dan self-assessment. Status dapat diubah menjadi <code>Perlu revisi</code> atau <code>Tercapai</code> setelah assessor memberikan umpan balik.</p>
-<div class="callout callout-style-default callout-tip callout-titled" title="Butuh contoh?">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -423,7 +418,7 @@ Assessor
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Rm9uZGFzaSUyQ1BlcnNvbg==" data-listing-file-modified-sort="1796583052457" data-listing-reading-time-sort="10" data-listing-word-count-sort="1991" data-listing-title-sort="Character Map" data-listing-filename-sort="week-01.qmd">
+<tr data-index="0" data-categories="Rm9uZGFzaSUyQ1BlcnNvbg==" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="10" data-listing-word-count-sort="1991" data-listing-title-sort="Character Map" data-listing-filename-sort="week-01.qmd">
 <td>
 <span class="listing-week">1</span>
 </td>
@@ -442,7 +437,7 @@ Assessor
 
 </tr>
 
-<tr data-index="1" data-categories="Rm9uZGFzaSUyQ0ludHJhLVNlbGY=" data-listing-file-modified-sort="1796582697365" data-listing-reading-time-sort="3" data-listing-word-count-sort="500" data-listing-title-sort="Intra-Self Communication Journal" data-listing-filename-sort="week-02.qmd">
+<tr data-index="1" data-categories="Rm9uZGFzaSUyQ0ludHJhLVNlbGY=" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="3" data-listing-word-count-sort="500" data-listing-title-sort="Intra-Self Communication Journal" data-listing-filename-sort="week-02.qmd">
 <td>
 <span class="listing-week">2</span>
 </td>
@@ -461,7 +456,7 @@ Assessor
 
 </tr>
 
-<tr data-index="2" data-categories="Rm9uZGFzaSUyQ1JlbGF0aW9uc2hpcA==" data-listing-file-modified-sort="1797100146274" data-listing-reading-time-sort="10" data-listing-word-count-sort="1904" data-listing-title-sort="Relationship Conversation" data-listing-filename-sort="week-03.qmd">
+<tr data-index="2" data-categories="Rm9uZGFzaSUyQ1JlbGF0aW9uc2hpcA==" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="10" data-listing-word-count-sort="1904" data-listing-title-sort="Relationship Conversation" data-listing-filename-sort="week-03.qmd">
 <td>
 <span class="listing-week">3</span>
 </td>
@@ -480,7 +475,7 @@ Assessor
 
 </tr>
 
-<tr data-index="3" data-categories="Rm9uZGFzaSUyQ0xhbmd1YWdl" data-listing-file-modified-sort="1797100177808" data-listing-reading-time-sort="10" data-listing-word-count-sort="1988" data-listing-title-sort="Five-Language Translation Portfolio" data-listing-filename-sort="week-04.qmd">
+<tr data-index="3" data-categories="Rm9uZGFzaSUyQ0xhbmd1YWdl" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="10" data-listing-word-count-sort="1988" data-listing-title-sort="Five-Language Translation Portfolio" data-listing-filename-sort="week-04.qmd">
 <td>
 <span class="listing-week">4</span>
 </td>
@@ -499,7 +494,7 @@ Assessor
 
 </tr>
 
-<tr data-index="4" data-categories="UHJvZmVzc2lvbmFsJTJDRGlzY292ZXJ5" data-listing-file-modified-sort="1797100193165" data-listing-reading-time-sort="10" data-listing-word-count-sort="1865" data-listing-title-sort="Professional Discovery Interview" data-listing-filename-sort="week-05.qmd">
+<tr data-index="4" data-categories="UHJvZmVzc2lvbmFsJTJDRGlzY292ZXJ5" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="10" data-listing-word-count-sort="1865" data-listing-title-sort="Professional Discovery Interview" data-listing-filename-sort="week-05.qmd">
 <td>
 <span class="listing-week">5</span>
 </td>
@@ -518,7 +513,7 @@ Assessor
 
 </tr>
 
-<tr data-index="5" data-categories="VEFJREElMkNBdHRlbnRpb24=" data-listing-file-modified-sort="1796582993958" data-listing-reading-time-sort="6" data-listing-word-count-sort="1108" data-listing-title-sort="Target–Attention Challenge" data-listing-filename-sort="week-06.qmd">
+<tr data-index="5" data-categories="VEFJREElMkNBdHRlbnRpb24=" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="6" data-listing-word-count-sort="1108" data-listing-title-sort="Target–Attention Challenge" data-listing-filename-sort="week-06.qmd">
 <td>
 <span class="listing-week">6</span>
 </td>
@@ -537,7 +532,7 @@ Assessor
 
 </tr>
 
-<tr data-index="6" data-categories="VEFJREElMkNJbnRlcmVzdA==" data-listing-file-modified-sort="1796582758391" data-listing-reading-time-sort="5" data-listing-word-count-sort="989" data-listing-title-sort="Problem–Solution Interest Pitch" data-listing-filename-sort="week-07.qmd">
+<tr data-index="6" data-categories="VEFJREElMkNJbnRlcmVzdA==" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="5" data-listing-word-count-sort="989" data-listing-title-sort="Problem–Solution Interest Pitch" data-listing-filename-sort="week-07.qmd">
 <td>
 <span class="listing-week">7</span>
 </td>
@@ -556,7 +551,7 @@ Assessor
 
 </tr>
 
-<tr data-index="7" data-categories="QXNzZXNzbWVudCUyQ1VUUw==" data-listing-file-modified-sort="1796582766517" data-listing-reading-time-sort="5" data-listing-word-count-sort="901" data-listing-title-sort="Portfolio Minggu 8 — UTS KIPP" data-listing-filename-sort="week-08.qmd">
+<tr data-index="7" data-categories="QXNzZXNzbWVudCUyQ1VUUw==" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="5" data-listing-word-count-sort="901" data-listing-title-sort="Portfolio Minggu 8 — UTS KIPP" data-listing-filename-sort="week-08.qmd">
 <td>
 <span class="listing-week">8</span>
 </td>
@@ -575,7 +570,7 @@ Assessor
 
 </tr>
 
-<tr data-index="8" data-categories="VEFJREElMkNEZXNpcmU=" data-listing-file-modified-sort="1796582791294" data-listing-reading-time-sort="6" data-listing-word-count-sort="1001" data-listing-title-sort="Desire-State Communication" data-listing-filename-sort="week-09.qmd">
+<tr data-index="8" data-categories="VEFJREElMkNEZXNpcmU=" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="6" data-listing-word-count-sort="1001" data-listing-title-sort="Desire-State Communication" data-listing-filename-sort="week-09.qmd">
 <td>
 <span class="listing-week">9</span>
 </td>
@@ -594,7 +589,7 @@ Assessor
 
 </tr>
 
-<tr data-index="9" data-categories="VEFJREElMkNBY3Rpb24=" data-listing-file-modified-sort="1796583026194" data-listing-reading-time-sort="6" data-listing-word-count-sort="1048" data-listing-title-sort="Action &amp; Agreement Challenge" data-listing-filename-sort="week-10.qmd">
+<tr data-index="9" data-categories="VEFJREElMkNBY3Rpb24=" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="6" data-listing-word-count-sort="1048" data-listing-title-sort="Action &amp; Agreement Challenge" data-listing-filename-sort="week-10.qmd">
 <td>
 <span class="listing-week">10</span>
 </td>
@@ -613,7 +608,7 @@ Assessor
 
 </tr>
 
-<tr data-index="10" data-categories="TmVnb3RpYXRpb24lMkNTdGFrZWhvbGRlcg==" data-listing-file-modified-sort="1797100207811" data-listing-reading-time-sort="9" data-listing-word-count-sort="1748" data-listing-title-sort="Multi-Person Negotiation Challenge" data-listing-filename-sort="week-11.qmd">
+<tr data-index="10" data-categories="TmVnb3RpYXRpb24lMkNTdGFrZWhvbGRlcg==" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="9" data-listing-word-count-sort="1748" data-listing-title-sort="Multi-Person Negotiation Challenge" data-listing-filename-sort="week-11.qmd">
 <td>
 <span class="listing-week">11</span>
 </td>
@@ -632,7 +627,7 @@ Assessor
 
 </tr>
 
-<tr data-index="11" data-categories="Q29tbXVuaXR5JTJDRGVsaWJlcmF0aW9u" data-listing-file-modified-sort="1796583307289" data-listing-reading-time-sort="7" data-listing-word-count-sort="1244" data-listing-title-sort="Community Communication Challenge" data-listing-filename-sort="week-12.qmd">
+<tr data-index="11" data-categories="Q29tbXVuaXR5JTJDRGVsaWJlcmF0aW9u" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="7" data-listing-word-count-sort="1244" data-listing-title-sort="Community Communication Challenge" data-listing-filename-sort="week-12.qmd">
 <td>
 <span class="listing-week">12</span>
 </td>
@@ -651,7 +646,7 @@ Assessor
 
 </tr>
 
-<tr data-index="12" data-categories="UHVibGljJTJDQ29udHJpYnV0aW9u" data-listing-file-modified-sort="1796583052294" data-listing-reading-time-sort="6" data-listing-word-count-sort="1038" data-listing-title-sort="Public Contribution Challenge" data-listing-filename-sort="week-13.qmd">
+<tr data-index="12" data-categories="UHVibGljJTJDQ29udHJpYnV0aW9u" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="9" data-listing-word-count-sort="1691" data-listing-title-sort="Public Contribution Challenge" data-listing-filename-sort="week-13.qmd">
 <td>
 <span class="listing-week">13</span>
 </td>
@@ -662,7 +657,7 @@ Assessor
 <span class="listing-status">Siap dinilai</span>
 </td>
 <td>
-<span class="listing-self_score">18</span>
+<span class="listing-self_score">17</span>
 </td>
 <td>
 <span class="listing-assessor_score">—</span>
@@ -670,7 +665,7 @@ Assessor
 
 </tr>
 
-<tr data-index="13" data-categories="QUklMkNFdGhpY3M=" data-listing-file-modified-sort="1796582934777" data-listing-reading-time-sort="6" data-listing-word-count-sort="1107" data-listing-title-sort="AI-Mediated Communication Design" data-listing-filename-sort="week-14.qmd">
+<tr data-index="13" data-categories="QUklMkNFdGhpY3M=" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="6" data-listing-word-count-sort="1107" data-listing-title-sort="AI-Mediated Communication Design" data-listing-filename-sort="week-14.qmd">
 <td>
 <span class="listing-week">14</span>
 </td>
@@ -689,7 +684,7 @@ Assessor
 
 </tr>
 
-<tr data-index="14" data-categories="QXNzZXNzbWVudCUyQ0NhcHN0b25l" data-listing-file-modified-sort="1796582965285" data-listing-reading-time-sort="7" data-listing-word-count-sort="1265" data-listing-title-sort="Capstone Performance Portfolio" data-listing-filename-sort="week-15.qmd">
+<tr data-index="14" data-categories="QXNzZXNzbWVudCUyQ0NhcHN0b25l" data-listing-file-modified-sort="1797103366587" data-listing-reading-time-sort="7" data-listing-word-count-sort="1265" data-listing-title-sort="Capstone Performance Portfolio" data-listing-filename-sort="week-15.qmd">
 <td>
 <span class="listing-week">15</span>
 </td>
@@ -785,12 +780,13 @@ Assessor
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/AgastyaTristan\.github\.io\/kipp-students\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -799,8 +795,69 @@ Assessor
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -814,6 +871,7 @@ Assessor
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -976,44 +1034,54 @@ Assessor
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1112,7 +1180,10 @@ Assessor
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Kode yang dapat digulir","output":"Keluaran yang dapat digulir"};
+  </script>
+<nav class="page-navigation" aria-label="Halaman">
   <div class="nav-page nav-page-previous">
   </div>
   <div class="nav-page nav-page-next">

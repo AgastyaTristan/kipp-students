@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -27,6 +27,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -40,14 +75,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../assets/logo.png" rel="icon" type="image/png">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-795ae1ca5c1dbc58ec319c3e1f3f461f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,11 +116,11 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Situs web">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../../index.html" class="navbar-brand navbar-brand-logo">
@@ -95,8 +131,7 @@ ul.task-list li input[type="checkbox"] {
     <span class="navbar-title">Portfolio KIPP-2</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Mencari"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -143,15 +178,16 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Mencari"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Bilah alat">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Laporan UTS KIPP 2026 — Sesi 1</li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Jalur"><ol class="breadcrumb"><li class="breadcrumb-item">Laporan UTS KIPP 2026 — Sesi 1</li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
   </nav>
@@ -159,7 +195,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Seksi">
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
@@ -270,7 +306,7 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
@@ -284,6 +320,9 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a>
   <ul class="collapse">
   <li><a href="#u001-mahasiswa-identifikasi" id="toc-u001-mahasiswa-identifikasi" class="nav-link" data-scroll-target="#u001-mahasiswa-identifikasi">U001 — Mahasiswa — Identifikasi</a></li>
+  </ul></li>
+  <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
+  <ul class="collapse">
   <li><a href="#hasil-tujuan-dan-perubahan-swotask" id="toc-hasil-tujuan-dan-perubahan-swotask" class="nav-link" data-scroll-target="#hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</a></li>
   <li><a href="#evaluasi-stimulus-respons-dan-diagnosis-profil" id="toc-evaluasi-stimulus-respons-dan-diagnosis-profil" class="nav-link" data-scroll-target="#evaluasi-stimulus-respons-dan-diagnosis-profil">Evaluasi stimulus-respons dan diagnosis profil</a>
   <ul class="collapse">
@@ -302,7 +341,7 @@ ul.task-list li input[type="checkbox"] {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -489,8 +528,129 @@ ul.task-list li input[type="checkbox"] {
 <p>“Memahami 5 menit per materi seperti ddl, dml, dll.” ### AI014 — Fasilitator — Refleksi akhir</p>
 <p>Fasilitator meminta perubahan A/K/S, pencapaian tujuan, pesan yang memengaruhi rasa dipercaya dan dipedulikan, serta tindak lanjut. ### U016 — Mahasiswa — Refleksi akhir</p>
 <p>“Saya menjadi lebih semangat, paham, dan memiliki banyak skill baru, tujuan tujuan saya sudah tercapai namun masih belum berhenti belajar, pesan yang paling membantu adalah rasa ingin tahu dari diri sendiri, setelah sesi ini saya tidak akan berhenti beajar dan mengikuti banyak perlombaan.” ### U017 — Mahasiswa — Konfirmasi</p>
-<p>Mahasiswa mengonfirmasi ringkasan tujuan, hambatan, rencana belajar, uji ulang DDL/DML, dan tindak lanjut. # D) Hasil, Evaluasi, dan Refleksi</p>
+<p>Mahasiswa mengonfirmasi ringkasan tujuan, hambatan, rencana belajar, uji ulang DDL/DML, dan tindak lanjut. # C2) Sesi Tambahan Dialog Diri — 13 Desember 2026</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Catatan</span>Status sesi tambahan
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Sesi ini dilaksanakan pada 13 Desember 2026, <strong>setelah</strong> penilaian dan pembekuan data 12 Desember 2026, untuk memperagakan unsur dialog diri yang belum muncul pada bagian C. Giliran fasilitator (AT01–AT08) diajukan oleh AI (Claude) sebagai fasilitator simulasi; fasilitator hanya bertanya dan memberi hambatan, tanpa menyarankan jawaban. Jawaban mahasiswa (UT01–UT08) ditulis sendiri oleh mahasiswa dan dicatat apa adanya tanpa disunting. Transkrip bagian C tidak diubah. Penggunaan sesi ini untuk penilaian bergantung pada keputusan dosen.</p>
+</div>
+</div>
+<section id="at01-fasilitator-episode-nyata" class="level4">
+<h4 class="anchored" data-anchor-id="at01-fasilitator-episode-nyata">AT01 — Fasilitator — Episode nyata</h4>
+<p>Ceritakan satu kejadian nyata dalam dua minggu terakhir ketika kamu sedang belajar atau mengerjakan PBD/SQL lalu ingin berhenti, menunda, atau beralih ke hal lain. Sebutkan: (1) kapan dan sedang mengerjakan apa, (2) apa yang terjadi tepat sebelum kamu ingin berhenti, (3) kalimat apa yang muncul di kepalamu saat itu, sepersis mungkin.</p>
 </section>
+<section id="ut01-mahasiswa-episode-nyata" class="level4">
+<h4 class="anchored" data-anchor-id="ut01-mahasiswa-episode-nyata">UT01 — Mahasiswa — Episode nyata</h4>
+<p>Waktu dan Aktivitas yang Sedang Dikerjakan: Kejadian ini berlangsung dalam rentang dua minggu terakhir, tepatnya saat saya sedang berlatih mengerjakan soal-soal mandiri sebagai persiapan untuk menghadapi praktikum SQL. Pada momen tersebut, saya sedang mencoba menyusun berbagai perintah basis data—mulai dari mengambil data dengan kriteria tertentu hingga menggabungkan beberapa tabel—guna melatih kecepatan dan ketepatan sebelum praktikum dimulai. Hal yang Terjadi Tepat Sebelum Muncul Keinginan untuk Berhenti: Tepat sebelum rasa ingin berhenti atau menunda itu muncul, saya berulang kali menemui pesan error setiap kali menjalankan perintah, serta lupa sejumlah sintaks dan struktur query yang seharusnya digunakan. Misalnya, muncul pesan kesalahan akibat salah penulisan nama kolom atau klausa, urutan penulisan perintah seperti SELECT, JOIN, WHERE, dan GROUP BY yang tertukar, hingga lupa cara menyusun kondisi agregasi atau relasi antartabel dengan benar. Karena terus-menerus gagal mengeksekusi query dan harus berulang kali mengecek ulang sintaks dasar, muncul rasa jenuh dan dorongan untuk beralih ke hal lain. Kalimat yang Muncul di Kepala Saat Itu: Di tengah rasa frustrasi karena banyaknya error tersebut, kalimat yang secara sadar muncul di kepala saya untuk menahan diri agar tidak langsung berhenti adalah: “Aku harus semangat.” Kalimat singkat itu muncul sebagai pengingat bagi diri sendiri bahwa latihan ini penting untuk persiapan praktikum, sehingga saya perlu bertahan sedikit lebih lama untuk menyelesaikan masalahnya.</p>
+</section>
+<section id="at02-fasilitator-memperjelas-episode" class="level4">
+<h4 class="anchored" data-anchor-id="at02-fasilitator-memperjelas-episode">AT02 — Fasilitator — Memperjelas episode</h4>
+<p>Ceritamu masih umum. Kita persempit ke satu momen: (1) Kira-kira hari apa, dan sudah berapa lama kamu latihan ketika ingin berhenti? (2) Satu error yang paling bikin kesal saat itu apa? Tulis pesan error-nya atau query-nya kalau masih ingat. (3) Setelah kamu bilang ke diri sendiri “Aku harus semangat”, apa yang benar-benar kamu lakukan dalam 10 menit berikutnya: lanjut, pindah ke hal lain, atau berhenti?</p>
+</section>
+<section id="ut02-mahasiswa-memperjelas-episode" class="level4">
+<h4 class="anchored" data-anchor-id="ut02-mahasiswa-memperjelas-episode">UT02 — Mahasiswa — Memperjelas episode</h4>
+<ol type="1">
+<li>Hari dan Durasi Latihan: Kejadiannya sekitar hari Kamis malam minggu lalu, waktu itu saya sudah latihan kurang lebih 45 menit sampai satu jam. Di 30 menit pertama masih lumayan lancar karena soalnya masih seputar <code>SELECT</code>dan <code>WHERE</code> dasar, tapi masuk menit ke-45 mulai terasa capek dan fokus menurun ketika soalnya masuk ke gabungan beberapa tabel dan pengelompokan data.</li>
+<li>Satu Error yang Paling Bikin Kesal: Yang paling bikin kesal itu error agregasi dan <code>GROUP BY</code> saat mau menghitung total atau rata-rata data dari hasil <code>JOIN</code>. Pesan error-nya kurang lebih <code>ERROR: column "..." must appear in the GROUP BY clause or be used in an aggregate function</code> (atau error syntax karena salah urutan antara <code>WHERE</code>, <code>GROUP BY</code>, dan <code>HAVING</code>). Misalnya waktu saya coba nulis:</li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode sql code-with-copy"><code class="sourceCode sql"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span> nama_kategori, <span class="fu">COUNT</span>(id_produk), harga</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span> produk</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="kw">GROUP</span> <span class="kw">BY</span> nama_kategori</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="kw">HAVING</span> <span class="fu">COUNT</span>(id_produk) <span class="op">&gt;</span> <span class="dv">5</span>;</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Di situ saya lupa kalau kolom <code>harga</code> tidak boleh ikut dipanggil begitu saja tanpa fungsi agregasi atau masuk ke <code>GROUP BY</code>, terus pas dibenerin malah sempat kebalik naruh kondisi filter biasa di <code>HAVING</code> bukan di <code>WHERE</code>. Karena bolak-balik merah terus di bagian itu, rasanya langsung buntu. 3. Yang Benar-Benar Dilakukan dalam 10 Menit Berikutnya: Setelah bilang ke diri sendiri “Aku harus semangat”, jujur saya tidak langsung lanjut ngetik query-nya. Dalam 10 menit berikutnya, saya sempat berhenti ngerjain soal sebentar—saya buka catatan materi SQL dan slide kuliah buat ngecek ulang aturan urutan klausa (<code>SELECT - FROM - JOIN - WHERE - GROUP BY - HAVING</code>), sambil tarik napas dan minum air dulu sekitar 3–5 menit. Baru di sisa menit berikutnya saya balik lagi ke editor SQL, hapus query yang berantakan tadi, lalu coba nulis ulang dari struktur paling dasar pelan-pelan sampai akhirnya jalan.</p>
+</section>
+<section id="at03-fasilitator-memeriksa-dugaan-tentang-diri-sendiri" class="level4">
+<h4 class="anchored" data-anchor-id="at03-fasilitator-memeriksa-dugaan-tentang-diri-sendiri">AT03 — Fasilitator — Memeriksa dugaan tentang diri sendiri</h4>
+<ol type="1">
+<li>Kalau dilihat lagi, yang benar-benar membuatmu bisa lanjut malam itu apa: kalimat “Aku harus semangat”, atau hal lain yang kamu lakukan sesudahnya? Apa alasanmu? (2) Saat layar “bolak-balik merah” dan kamu merasa buntu, apa yang kamu pikirkan tentang dirimu sendiri di detik itu? Setelah query-nya akhirnya jalan, menurutmu pikiran itu benar atau tidak? Apa buktinya?</li>
+</ol>
+</section>
+<section id="ut03-mahasiswa-memeriksa-dugaan-tentang-diri-sendiri" class="level4">
+<h4 class="anchored" data-anchor-id="ut03-mahasiswa-memeriksa-dugaan-tentang-diri-sendiri">UT03 — Mahasiswa — Memeriksa dugaan tentang diri sendiri</h4>
+<ol type="1">
+<li>Yang benar-benar membuat bisa lanjut: Bukan kalimat “Aku harus semangat”-nya, melainkan keputusan untuk berhenti sejenak dari editor lalu membuka catatan kuliah untuk mengecek aturan urutan klausa, lalu menulis ulang query dari nol. Kalimat “Aku harus semangat” cuma jadi rem sesaat biar tidak langsung menutup laptop, tapi yang benar-benar memecahkan kebuntuan adalah berhenti menebak-nebak sintaks dan balik ke konsep dasarnya.</li>
+<li>Pikiran tentang diri sendiri saat buntu &amp; buktinya: Di detik layar merah terus, sempat muncul pikiran bahwa saya kurang teliti dan belum cukup paham dasar SQL padahal praktikum sudah dekat. Setelah query-nya jalan, pikiran itu tidak sepenuhnya benar—ternyata saya bukan tidak paham konsepnya, melainkan hanya terlalu terburu-buru menumpuk semua klausa sekaligus saat sudah mulai lelah. Buktinya, begitu saya pecah pelan-pelan dari struktur dasar setelah cek catatan, saya bisa menyusun ulang query-nya sendiri sampai berhasil jalan.</li>
+</ol>
+</section>
+<section id="at04-fasilitator-pesan-baru-untuk-diri-sendiri" class="level4">
+<h4 class="anchored" data-anchor-id="at04-fasilitator-pesan-baru-untuk-diri-sendiri">AT04 — Fasilitator — Pesan baru untuk diri sendiri</h4>
+<p>Kamu sudah menemukan bahwa “Aku harus semangat” hanya menahanmu sebentar, sedangkan yang benar-benar membantu adalah hal lain. Tulis pesan baru yang akan kamu ucapkan ke dirimu sendiri saat layar mulai merah lagi lain kali. Tulis persis seperti kalimat yang kamu bilang di kepala, bukan penjelasan tentang kalimat itu. Satu sampai tiga kalimat sudah cukup.</p>
+</section>
+<section id="ut04-mahasiswa-pesan-baru-untuk-diri-sendiri" class="level4">
+<h4 class="anchored" data-anchor-id="ut04-mahasiswa-pesan-baru-untuk-diri-sendiri">UT04 — Mahasiswa — Pesan baru untuk diri sendiri</h4>
+<p>“Berhenti dulu, jangan tebak-tebakan lagi. Buka catatan urutan klausanya, lalu bangun ulang query-nya pelan-pelan dari paling dasar.”</p>
+</section>
+<section id="at05-fasilitator-respons-diri-terhadap-pesan" class="level4">
+<h4 class="anchored" data-anchor-id="at05-fasilitator-respons-diri-terhadap-pesan">AT05 — Fasilitator — Respons diri terhadap pesan</h4>
+<p>Bayangkan kamu sedang di depan editor, layar merah, lalu kamu mengucapkan pesan itu ke dirimu sendiri. (1) Apa respons pertama yang muncul di dalam dirimu: perasaan, pikiran, atau dorongan? (2) Adakah bagian dari pesan itu yang terasa sulit dijalankan atau kurang pas dalam kondisi capek seperti Kamis malam itu? Kalau ada, bagian mana dan kenapa?</p>
+</section>
+<section id="ut05-mahasiswa-respons-diri-terhadap-pesan" class="level4">
+<h4 class="anchored" data-anchor-id="ut05-mahasiswa-respons-diri-terhadap-pesan">UT05 — Mahasiswa — Respons diri terhadap pesan</h4>
+<ol type="1">
+<li>Respons pertama yang muncul: Dorongan untuk langsung menghela napas dan melepas tangan dari keyboard—rasanya seperti mendapat “izin” untuk berhenti memaksakan diri menebak-nebak, sehingga tegangnya sedikit turun.</li>
+<li>Bagian yang terasa sulit dijalankan saat capek: Bagian “buka catatan urutan klausanya, lalu bangun ulang dari paling dasar” masih terasa agak berat kalau kondisinya sudah capek seperti Kamis malam itu. Saat otak sudah lelah, membuka slide kuliah atau menyusun ulang query dari awal terasa seperti pekerjaan tambahan yang lama, sehingga tetap ada godaan kecil untuk langsung menutup laptop dulu barang 5 menit sebelum benar-benar melakukannya.</li>
+</ol>
+</section>
+<section id="at06-fasilitator-revisi-pesan" class="level4">
+<h4 class="anchored" data-anchor-id="at06-fasilitator-revisi-pesan">AT06 — Fasilitator — Revisi pesan</h4>
+<p>Berdasarkan yang baru kamu temukan, revisi pesanmu supaya tetap bisa dijalankan saat kamu sedang capek. Tulis lagi persis sebagai kalimat yang kamu ucapkan ke dirimu sendiri. Setelah itu, tambahkan satu kalimat pendek: apa yang kamu ubah, dan kenapa.</p>
+</section>
+<section id="ut06-mahasiswa-revisi-pesan" class="level4">
+<h4 class="anchored" data-anchor-id="ut06-mahasiswa-revisi-pesan">UT06 — Mahasiswa — Revisi pesan</h4>
+<p>“Lepas keyboard dulu lima menit, minum, terus cek satu bagian klausa yang error saja—nggak perlu langsung beresin semuanya sekarang.”</p>
+<p>Yang saya ubah adalah menambahkan jeda istirahat singkat dan memperkecil langkah pertama menjadi hanya memeriksa satu bagian yang error, karena dalam kondisi lelah langkah kecil jauh lebih mudah dijalankan daripada langsung membongkar ulang seluruh query dari awal.</p>
+</section>
+<section id="at07-fasilitator-uji-ulang-dengan-hambatan-baru" class="level4">
+<h4 class="anchored" data-anchor-id="at07-fasilitator-uji-ulang-dengan-hambatan-baru">AT07 — Fasilitator — Uji ulang dengan hambatan baru</h4>
+<p>Situasinya sekarang berbeda: Rabu malam pukul 22.30, praktikum SQL besok jam 07.00. Kamu cuma punya 15 menit sebelum harus tidur. Kamu menulis query <code>JOIN</code> dua tabel untuk menghitung jumlah pesanan per pelanggan. Query-nya jalan tanpa error, layarnya tidak merah, tapi hasilnya aneh: jumlah pesanan beberapa pelanggan jadi dua kali lipat dari seharusnya. Kali ini tidak ada pesan error yang bisa dicek, dan waktumu sangat terbatas. (1) Apa yang kamu katakan ke dirimu sendiri di momen itu? Tulis kalimatnya. (2) Apa langkah yang kamu ambil dalam 15 menit itu, berurutan? (3) Apakah pesan dari UT06 masih bisa dipakai di situasi ini? Kalau perlu diubah, ubah jadi seperti apa?</p>
+</section>
+<section id="ut07-mahasiswa-uji-ulang-dengan-hambatan-baru" class="level4">
+<h4 class="anchored" data-anchor-id="ut07-mahasiswa-uji-ulang-dengan-hambatan-baru">UT07 — Mahasiswa — Uji ulang dengan hambatan baru</h4>
+<ol type="1">
+<li>Kalimat yang dikatakan ke diri sendiri: “Oke, waktunya cuma 15 menit—jangan panik, hasilnya dobel berarti ada baris yang ke-duplikat pas <code>JOIN</code>, cek hasil <code>SELECT *</code>-nya dulu untuk satu pelanggan saja sebelum tidur.”</li>
+<li>Langkah yang diambil dalam 15 menit (berurutan):
+<ul>
+<li>Menit 1–3: Hapus sementara <code>GROUP BY</code> dan <code>COUNT(...)</code>, ganti jadi <code>SELECT *</code> dengan <code>WHERE id_pelanggan = ...</code> pada satu pelanggan yang jumlahnya dobel untuk melihat baris mentah hasil <code>JOIN</code>-nya.</li>
+<li>Menit 4–8: Cek kolom kunci penghubung (<code>ON ...</code>) dan tabel kedua—cari tahu kenapa barisnya muncul dua kali (apakah relasinya one-to-many ke tabel detail, atau syarat <code>ON</code>-nya kurang spesifik sehingga terjadi duplikasi).</li>
+<li>Menit 9–12: Terapkan perbaikan paling langsung, misalnya memperbaiki kondisi <code>ON</code>, memakai <code>COUNT(DISTINCT id_pesanan)</code>, atau mengagregasi dulu sebelum di-<code>JOIN</code>, lalu jalankan ulang untuk memastikan angkanya sudah normal.</li>
+<li>Menit 13–15: Catat poin temuan singkat di catatan praktikum (misalnya: “Hati-hati duplikasi baris saat JOIN, cek pakai SELECT * atau COUNT(DISTINCT)”), lalu tutup laptop tepat pukul 22.45 untuk tidur.</li>
+</ul></li>
+<li>Evaluasi &amp; revisi pesan dari UT06: Pesan UT06 (“Lepas keyboard dulu lima menit, minum, terus cek satu bagian klausa yang error saja…”) kurang pas dipakai mentah-mentah di situasi ini karena dua hal: waktunya cuma 15 menit (habis 5 menit untuk jeda akan terlalu mepet), dan masalahnya kali ini bukan sintaks merah melainkan logic bug (hasil salah tanpa pesan error). Versi ubahannya: “Tarik napas sebentar, nggak usah buka slide—hapus dulu <code>GROUP BY</code>-nya, intip satu sampel data pakai <code>SELECT *</code> buat lihat baris mana yang dobel, beresin satu itu lalu tidur.”</li>
+</ol>
+</section>
+<section id="at08-fasilitator-refleksi-akhir" class="level4">
+<h4 class="anchored" data-anchor-id="at08-fasilitator-refleksi-akhir">AT08 — Fasilitator — Refleksi akhir</h4>
+<ol type="1">
+<li>Bandingkan pesan pertamamu (“Aku harus semangat”) dengan pesan terakhirmu. Apa pelajaran utamanya tentang cara kamu bicara ke dirimu sendiri? (2) Di situasi lain di luar SQL, di mana pelajaran ini mungkin berguna? Di situasi apa pelajaran ini mungkin tidak berlaku? (3) Sesi ini hanya simulasi. Bukti apa yang akan kamu kumpulkan dalam seminggu ke depan untuk menunjukkan bahwa cara baru ini benar-benar terpakai, bukan cuma rencana?</li>
+</ol>
+</section>
+<section id="ut08-mahasiswa-refleksi-akhir" class="level4">
+<h4 class="anchored" data-anchor-id="ut08-mahasiswa-refleksi-akhir">UT08 — Mahasiswa — Refleksi akhir</h4>
+<ol type="1">
+<li>Perbandingan pesan pertama vs.&nbsp;terakhir &amp; pelajaran utamanya: Pesan pertama (“Aku harus semangat”) itu sifatnya cuma dorongan emosional yang abstrak—mengajak bertahan, tapi tidak memberi tahu apa yang harus dilakukan saat buntu. Sebaliknya, pesan terakhir jauh lebih konkret, spesifik, dan memandu tindakan kecil berikutnya sesuai kondisi saat itu. Pelajaran utamanya: saat lagi buntu atau tertekan, saya tidak butuh kalimat penyemangat yang umum, melainkan instruksi langkah kecil yang jelas dan realistis supaya otak tidak makin kewalahan.</li>
+<li>Di luar SQL — kapan berguna &amp; kapan tidak berlaku:
+<ul>
+<li>Berguna: Saat melakukan debugging kode pemrograman lain (misalnya saat mengerjakan proyek Java/web yang bug-nya tidak memunculkan error tapi keluarannya salah), atau saat mulai jenuh dan menunda ketika mengedit foto/video yang banyak dan dikejar tenggat waktu—memecah tugas besar menjadi “cek satu sampel/bagian dulu” jauh lebih efektif daripada memaksakan diri dengan kalimat motivasi.</li>
+<li>Mungkin tidak berlaku: Di situasi yang memang bukan soal kebuntuan teknis atau beban kognitif—misalnya saat ujian berlangsung dengan waktu berjalan ketat di mana tidak ada ruang untuk berhenti mengeksplorasi, atau saat kondisi fisik sudah benar-benar habis/mengantuk berat di mana satu-satunya keputusan yang tepat adalah langsung berhenti dan tidur tanpa negosiasi langkah kecil lagi.</li>
+</ul></li>
+<li>Bukti konkret dalam seminggu ke depan:
+<ul>
+<li>Catatan log singkat pasca-latihan/praktikum: Menuliskan 2–3 baris catatan setiap kali menemui kebuntuan selama seminggu ke depan—berisi jam kejadian, jenis masalahnya (syntax error atau logic bug), kalimat pengarah yang dipakai, dan langkah pertama yang diambil (apakah langsung menebak-nebak lagi atau benar-benar mengecek satu bagian/sampel kecil dulu).</li>
+<li>Riwayat query atau riwayat kerja di editor: Melihat apakah pola kerja berubah dari yang tadinya banyak percobaan acak bertumpuk menjadi pecahan query sederhana (<code>SELECT *</code> sampel atau uji per klausa) sebelum digabung kembali.</li>
+</ul></li>
+</ol>
+</section>
+</section>
+</section>
+<section id="d-hasil-evaluasi-dan-refleksi" class="level1">
+<h1>D) Hasil, Evaluasi, dan Refleksi</h1>
 <section id="hasil-tujuan-dan-perubahan-swotask" class="level2">
 <h2 class="anchored" data-anchor-id="hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</h2>
 <table class="caption-top table">
@@ -844,7 +1004,7 @@ Catatan
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Bagian ini ditambahkan setelah penilaian dan disusun dengan bantuan AI (Claude); isinya menjadi tanggung jawab saya. Tidak ada giliran percakapan pada bagian C yang ditambah atau diubah.</p>
+<p>Bagian ini ditambahkan setelah penilaian dan disusun dengan bantuan AI (Claude); isinya menjadi tanggung jawab saya. Tidak ada giliran percakapan pada bagian C yang ditambah atau diubah. Peragaan dialog diri yang baru ada di bagian C2 (sesi tambahan 13 Desember 2026).</p>
 </div>
 </div>
 <p><strong>Apa yang sebenarnya diuji sesi ini.</strong> Sesi 1 menilai dialog diri: pesan kepada diri sendiri, respons diri terhadap pesan itu, revisi pesan, lalu uji ulang ketika hambatan berubah. Dalam transkrip, satu-satunya pesan kepada diri sendiri adalah U006: “Tetap semangat dan terus melangkah maju, jangan malas-malasan, terus berlatih.” Uji ulang (U013–U015) dan segmen Dimas berisi negosiasi bantuan dengan tokoh pembanding, bukan dialog dengan diri sendiri.</p>
@@ -1037,12 +1197,13 @@ Catatan
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/AgastyaTristan\.github\.io\/kipp-students\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1051,8 +1212,69 @@ Catatan
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1066,6 +1288,7 @@ Catatan
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1228,44 +1451,54 @@ Catatan
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1363,6 +1596,9 @@ Catatan
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Kode yang dapat digulir","output":"Keluaran yang dapat digulir"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
