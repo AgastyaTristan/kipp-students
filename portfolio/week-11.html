@@ -288,6 +288,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#options-dan-trade-off" id="toc-options-dan-trade-off" class="nav-link" data-scroll-target="#options-dan-trade-off">Options dan trade-off</a></li>
   <li><a href="#agreement-dan-dissent" id="toc-agreement-dan-dissent" class="nav-link" data-scroll-target="#agreement-dan-dissent">Agreement dan dissent</a></li>
   <li><a href="#relationship-review" id="toc-relationship-review" class="nav-link" data-scroll-target="#relationship-review">Relationship review</a></li>
+  <li><a href="#tindak-lanjut-kesepakatan-ditanyakan-13-desember-2026" id="toc-tindak-lanjut-kesepakatan-ditanyakan-13-desember-2026" class="nav-link" data-scroll-target="#tindak-lanjut-kesepakatan-ditanyakan-13-desember-2026">Tindak lanjut kesepakatan (ditanyakan 13 Desember 2026)</a></li>
   </ul></li>
   <li><a href="#penjelasan-prinsip-deliberasi-banyak-pihak" id="toc-penjelasan-prinsip-deliberasi-banyak-pihak" class="nav-link" data-scroll-target="#penjelasan-prinsip-deliberasi-banyak-pihak">Penjelasan prinsip: deliberasi banyak pihak</a>
   <ul class="collapse">
@@ -344,7 +345,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Halaman ini ditambah <strong>Penjelasan prinsip</strong> dan analisis tentang peran fasilitator. Transkrip, kutipan, tanggal, dan kesepakatan yang tercatat tidak diubah. Bagian revisi disusun dengan bantuan AI (Claude) berdasarkan rubrik dan lembar kerja; isinya menjadi tanggung jawab saya.</p>
+<p>Halaman ini ditambah <strong>Penjelasan prinsip</strong>, analisis tentang peran fasilitator, dan <strong>tindak lanjut kesepakatan</strong> yang ditanyakan kepada Ariya, Owen, dan Randy pada 13 Desember 2026. Transkrip, kutipan, tanggal, dan kesepakatan yang tercatat tidak diubah. Bagian revisi disusun dengan bantuan AI (Claude) berdasarkan rubrik dan lembar kerja; isinya menjadi tanggung jawab saya.</p>
 </div>
 </div>
 <section id="kompetensi-target" class="level2">
@@ -586,6 +587,37 @@ ul.task-list li input[type="checkbox"] {
 <li>Naufal: “Keputusan sesuai batas rubrik dan bisa diverifikasi.”</li>
 </ul>
 </section>
+<section id="tindak-lanjut-kesepakatan-ditanyakan-13-desember-2026" class="level3">
+<h3 class="anchored" data-anchor-id="tindak-lanjut-kesepakatan-ditanyakan-13-desember-2026">Tindak lanjut kesepakatan (ditanyakan 13 Desember 2026)</h3>
+<p>Untuk memeriksa apakah kesepakatan benar-benar dijalankan, saya menanyakan kepada Ariya, Owen, dan Randy lewat chat pribadi apakah review 12 November dilakukan, apakah <em>stop rule</em> dipakai, dan apakah keputusannya terasa adil. Ketiganya setuju jawabannya dikutip.</p>
+<div class="evidence-block">
+<p><strong>Ariya (pemegang core OOP):</strong></p>
+<ul>
+<li>Review: “Ya, jadi dilakukan sebentar di sela jadwal kuliah siang itu.” “Aku, kamu (Agas), Owen, sama Randy hadir. Yang dicek progres struktur class utama sama relasi antar-objeknya, dan hasilnya struktur core disepakati dikunci dulu biar nggak melebar sebelum fitur tambahan masuk.”</li>
+<li>Stop rule: “Ya, dipakai.” “Dipakai pas review tanggal 12 November itu juga—pengembangan fitur penyimpanan file I/O yang kompleks dihentikan sementara supaya fokus ke alur logika utama OOP dulu, hasilnya pengerjaan core jadi lebih rapi dan minim bug integrasi.”</li>
+<li>Keadilan: “Ya, adil.” “Yang terasa adil itu pembagian fokusnya: karena beban logika bisnis utama ada di bagianku, fitur file I/O tidak dipaksakan masuk ke tenggat awal yang sama.”</li>
+<li>Yang bisa lebih baik: “Mungkin estimasi waktu untuk integrasi antarkelas bisa dikasih jeda lebih awal satu hari sebelum deadline biar nggak mepet.”</li>
+<li>Core terlindungi? “Iya, terlindungi karena struktur class dasar dikunci dulu sebelum nambah fitur sampingan.” Merasa dipaksa menerima file I/O? “Nggak kok, justru karena ada stop rule itu aku ngerasa nggak dipaksa ngerjain hal di luar kapasitas waktu.” Pembagian owner sesuai kemampuan? “Sesuai, porsinya pas sama bagian yang paling aku kuasai di desain kelas dan objek.”</li>
+</ul>
+<p><strong>Owen (pemegang file I/O, pemilik dissent):</strong></p>
+<ul>
+<li>Review: “Ya, jadi dilakukan tanggal 12 November siang.” “Kita berempat hadir (aku, kamu, Ariya, Randy). Yang dicek kesiapan struktur class dasar dan kelayakan fitur file I/O, hasilnya fitur file I/O ditahan dulu sesuai batas waktu yang disepakati.”</li>
+<li>Stop rule: “Ya, dipakai.” “Dipakai saat evaluasi siang itu untuk menghentikan eksperimen parsing file eksternal yang makan waktu, sehingga tim bisa fokus menyelesaikan alur transaksi di memori terlebih dahulu dan hasilnya demo berjalan stabil tanpa error baca-tulis file.”</li>
+<li>Keadilan: “Ya, cukup adil.” “Adil karena keberatanku tetap dicatat dan tidak langsung ditolak mentah-mentah, tapi diuji dulu lewat batasan waktu yang jelas.”</li>
+<li>Yang bisa lebih baik: “Seharusnya format data dummy di memori dari awal sudah disamakan dengan struktur file I/O, supaya kalau nanti mau dilanjut tinggal sambung.”</li>
+<li>Dissent tercatat dengan benar? “Iya, alasan keberatanku soal risiko bug dan waktu pengerjaan tercatat dengan jelas di notulen.” Masih tidak setuju? “Sekarang udah setuju sih, ngelihat waktu kemarin memang lebih realistis ngejar stabilitas program dulu daripada maksain file I/O.” Merasa diabaikan? “Nggak merasa diabaikan, justru pendapatku jadi dasar kenapa stop rule-nya dibuat.”</li>
+</ul>
+<p><strong>Randy (pemegang test case dan demo):</strong></p>
+<ul>
+<li>Review: “Ya, jadi dilakukan siang sekitar jam 12-an.” “Lengkap berempat (Agas, Ariya, Owen, aku). Yang dicek daftar skenario uji (test case) dan alur demo program, hasilnya disepakati skenario uji fokus ke fungsi inti tanpa skenario file I/O.”</li>
+<li>Stop rule: “Ya, dipakai.” “Dipakai pas review 12 November, bagian pengujian simpan-muat file di-drop dari skenario wajib, hasilnya daftar test case jauh lebih fokus dan semua skenario utama berhasil lolos saat demo.”</li>
+<li>Keadilan: “Ya, adil.” “Adil karena tugasku menyusun test case baru berjalan setelah desain kelas dikunci, jadi aku nggak perlu bolak-balik nulis ulang skenario uji dari nol.”</li>
+<li>Yang bisa lebih baik: “Harusnya dari awal ada daftar input-output standar tertulis supaya penyusunan test case bisa dimulai lebih cepat paralel sama coding.”</li>
+<li>Peran cukup terlihat? “Cukup terlihat, soalnya hasil test case aku dipakai langsung buat nentuin kesiapan sebelum demo.” Merasa jadi bagian pinggiran? “Nggak sih, karena setiap perubahan fitur langsung dikonfirmasi ke daftar uji punyaku.” Beban kerja sesuai kesepakatan? “Sesuai, pas sama porsi yang diobrolin di awal.”</li>
+</ul>
+</div>
+<p>Ketiga jawaban konsisten: review 12 November dilakukan, <em>stop rule</em> dipakai untuk menahan file I/O, dan setiap pihak menilai keputusannya adil dengan alasan yang berbeda sesuai kepentingannya. Dissent Owen berubah menjadi persetujuan setelah melihat hasilnya, bukan karena ditekan. Ketiganya juga memberi usulan perbaikan proses yang konkret: jeda integrasi, format data dummy, dan daftar input-output sejak awal.</p>
+</section>
 </section>
 <section id="penjelasan-prinsip-deliberasi-banyak-pihak" class="level2">
 <h2 class="anchored" data-anchor-id="penjelasan-prinsip-deliberasi-banyak-pihak">Penjelasan prinsip: deliberasi banyak pihak</h2>
@@ -652,9 +684,9 @@ ul.task-list li input[type="checkbox"] {
 <section id="dasar-bukti-dan-batasnya" class="level3">
 <h3 class="anchored" data-anchor-id="dasar-bukti-dan-batasnya">Dasar bukti dan batasnya</h3>
 <ul>
-<li>Halaman ini tidak melampirkan rekaman atau notulen pertemuan.</li>
-<li>Label state TAIDA setiap orang adalah tafsiran saya. Halaman ini tidak mencatat indikator yang ditanyakan langsung kepada mereka.</li>
-<li>Halaman ini belum mencatat apakah review 12 November dan <em>stop rule</em> benar-benar dijalankan.</li>
+<li>Halaman ini tidak melampirkan rekaman atau notulen pertemuan. Owen menyebut keberatannya tercatat “di notulen”; jika notulen itu ada, sebaiknya dilampirkan.</li>
+<li>Label state TAIDA saat pertemuan adalah tafsiran saya. Tindak lanjut 13 Desember memberi konfirmasi langsung dari Ariya, Owen, dan Randy tentang hasil dan rasa keadilan, tetapi tidak tentang state mereka saat pertemuan berlangsung.</li>
+<li>Jawaban tindak lanjut dikutip dari chat; tangkapan layarnya disimpan oleh saya tetapi belum dilampirkan di repo. Jawaban dikumpulkan sebulan setelah pertemuan, sehingga ingatan mereka mungkin sudah dipengaruhi hasil akhir proyek.</li>
 <li><a href="../lk/lk-11.html">Lembar Kerja Bab 11</a> mencantumkan Jose sebagai peran tambahan yang diperankan dalam simulasi; halaman ini tidak menyebut Jose.</li>
 </ul>
 </section>
@@ -691,11 +723,11 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Agreement/action</td>
-<td>Agreement memuat scope, owner, deadline, evidence, stop rule, review, dan specific disagreement.</td>
+<td>Agreement memuat scope, owner, deadline, evidence, stop rule, review, dan specific disagreement. Tindak lanjut mengonfirmasi bahwa review 12 November dilakukan dan stop rule benar-benar dipakai.</td>
 </tr>
 <tr class="even">
 <td>Relationship outcome</td>
-<td>Semua pihak dapat menyatakan posisinya tercatat. Owen tidak memperoleh posisi awalnya, tetapi tidak merasa dihapus dari proses.</td>
+<td>Semua pihak dapat menyatakan posisinya tercatat. Sebulan kemudian, ketiganya menilai keputusan adil, dan Owen menyatakan tidak merasa diabaikan karena pendapatnya menjadi dasar stop rule.</td>
 </tr>
 </tbody>
 </table>
@@ -733,8 +765,8 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">3</td>
-<td>Perubahan posisi tercatat; label state adalah tafsiran tanpa konfirmasi</td>
+<td style="text-align: right;">4</td>
+<td>Scope yang dapat diverifikasi tercapai; hasil dan rasa keadilan dikonfirmasi langsung oleh tiga pihak</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
@@ -748,12 +780,12 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">3</td>
-<td>Scope, owner, tenggat, stop rule, dan dissent lengkap; pelaksanaan review belum tercatat</td>
+<td style="text-align: right;">4</td>
+<td>Review dan stop rule terbukti dijalankan; ketiga pihak menilai keputusan adil, dan dissent Owen tidak diabaikan</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> 16 / 20</p>
+<p><strong>Total:</strong> 18 / 20</p>
 
 
 </section>
