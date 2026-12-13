@@ -1,0 +1,366 @@
+=====================================================================
+PERTANYAAN UJI & KONFIRMASI — TUGAS KIPP
+Agastya Tristan Dhaniswara (Agas) — NIM 18225093
+Disusun: 13 Desember 2026
+=====================================================================
+
+CARA PAKAI
+1. Kirim satu orang per chat; jangan kirim ke grup.
+2. Ganti [nama] dan [peran] sebelum mengirim.
+3. Jangan menyebut pesan ini sebagai pengumuman resmi.
+4. Minta izin sebelum menyimpan jawaban.
+5. Jangan mengarahkan jawaban. Biarkan mereka menjawab dengan kata sendiri.
+6. Setelah dijawab, isi format catatan di bagian bawah.
+7. Simpan tangkapan layar chat. Kalau tidak ada, tulis "tidak".
+8. Kalau jawaban salah tangkap, revisi pesan lalu uji ulang ke orang yang sama.
+
+
+=====================================================================
+MINGGU 4 — UJI PEMAHAMAN PESAN (A04)
+=====================================================================
+
+Yang diuji: apakah penerima menangkap empat unsur makna.
+  M1 — tindakan yang harus dilakukan
+  M2 — cara/antarmuka yang harus dipakai
+  M3 — tenggat waktu
+  M4 — akibat kalau tidak dilakukan
+
+Penguji yang dibutuhkan:
+  1. Naufal — rekan teknis
+  2. Jose — atasan/koordinator (atau orang yang berperan sebagai atasan)
+  3. Satu orang awam — bukan mahasiswa STI
+
+PENTING:
+Ini latihan tugas, bukan pengumuman asli. Jangan sampai ada yang
+benar-benar mencoba login ke server. Sampaikan ini sebelum pesan diuji.
+
+
+---------------------------------------------------------------------
+4A. PESAN UNTUK NAUFAL (REKAN TEKNIS)
+---------------------------------------------------------------------
+
+Pembuka:
+
+"Fal, ini latihan tugas KIPP, bukan pengumuman asli. Jangan mencoba
+login ke server. Aku mau minta tolong baca satu pesan, lalu jawab
+empat pertanyaan tanpa melihat pesannya lagi. Boleh aku simpan
+jawabanmu sebagai bukti tugas?"
+
+Pesan yang diuji:
+
+"Fal, akun praktikan sudah aktif di server lab. Praktikan wajib SSH
+ke server lalu jalankan passwd untuk ganti password default sebelum
+Jumat 23.59 WIB. Akun yang belum ganti akan terkunci dan tidak bisa
+dipakai praktikum Senin. Kalau ada yang lapor gagal SSH, arahkan ke
+aku."
+
+Pertanyaan (ajukan setelah pesan ditutup atau dihapus dari layar):
+
+1. Apa yang harus dilakukan? Sebutkan tindakan utamanya.
+2. Caranya lewat apa? Sebutkan aplikasi/antarmuka dan langkah yang
+   harus dijalankan.
+3. Kapan tenggatnya? Sebutkan hari dan jam.
+4. Apa akibatnya kalau tidak dilakukan? Sebutkan akibat bagi akun
+   dan praktikum.
+5. Bagian mana yang masih membingungkan atau kurang jelas?
+6. Kalau kamu harus menjelaskan pesan ini ke orang lain, apa yang
+   akan kamu katakan?
+
+
+---------------------------------------------------------------------
+4B. PESAN UNTUK JOSE (ATASAN/KOORDINATOR)
+---------------------------------------------------------------------
+
+Pembuka:
+
+"Kak Jose, ini latihan tugas KIPP, bukan pengumuman asli. Jangan
+mencoba login ke server. Aku mau minta tolong baca satu pesan, lalu
+jawab empat pertanyaan tanpa melihat pesannya lagi. Boleh aku simpan
+jawabanmu sebagai bukti tugas?"
+
+Pesan yang diuji:
+
+"Kak Jose, sebagai informasi: semua praktikan Jaringan Komputer wajib
+mengganti password default akun server lab lewat SSH sebelum Jumat
+23.59 WIB. Akun yang belum diganti akan terkunci dan pemiliknya tidak
+bisa ikut praktikum minggu depan."
+
+Pertanyaan (ajukan setelah pesan ditutup atau dihapus dari layar):
+
+1. Apa yang harus dilakukan? Sebutkan tindakan utamanya.
+2. Caranya lewat apa? Sebutkan aplikasi/antarmuka dan langkah yang
+   harus dijalankan.
+3. Kapan tenggatnya? Sebutkan hari dan jam.
+4. Apa akibatnya kalau tidak dilakukan? Sebutkan akibat bagi akun
+   dan praktikum.
+5. Bagian mana yang masih membingungkan atau kurang jelas?
+6. Kalau kamu harus meneruskan pesan ini ke praktikan, apa yang akan
+   kamu sampaikan?
+
+
+---------------------------------------------------------------------
+4C. PESAN UNTUK ORANG AWAM (VERSI PUBLIK)
+---------------------------------------------------------------------
+
+Pembuka:
+
+"Ini latihan tugas KIPP, bukan pengumuman asli. Jangan mencoba login
+ke server. Aku mau minta tolong baca satu pesan, lalu jawab empat
+pertanyaan tanpa melihat pesannya lagi. Boleh aku simpan jawabanmu
+sebagai bukti tugas?"
+
+Pesan yang diuji:
+
+"Praktikan Jarkom: ganti password default akun server lab sebelum
+Jumat, 23.59 WIB. Caranya: buka Terminal/PowerShell, SSH ke server
+lab, lalu ketik passwd. Akun yang belum ganti akan terkunci dan tidak
+bisa ikut praktikum minggu depan. Panduan bergambar ada di grup
+kelas."
+
+Catatan: "link bio" diganti "grup kelas" agar tidak ada tautan palsu
+yang bisa diklik.
+
+Pertanyaan (ajukan setelah pesan ditutup atau dihapus dari layar):
+
+1. Apa yang harus dilakukan? Sebutkan tindakan utamanya dengan
+   kata-katamu sendiri.
+2. Caranya lewat apa? Sebutkan langkahnya secara berurutan.
+3. Kapan tenggatnya? Sebutkan hari dan jam.
+4. Apa akibatnya kalau tidak dilakukan?
+5. Bagian mana yang masih membingungkan atau kurang jelas?
+6. Apakah ada kalimat yang membuatmu mengira ini pengumuman resmi?
+
+
+---------------------------------------------------------------------
+4D. FORMAT CATATAN HASIL UJI MINGGU 4
+---------------------------------------------------------------------
+
+Nama/peran penguji:
+Tanggal:
+Media:
+Versi pesan yang dikirim:
+Jawaban 1 (persis):
+Jawaban 2 (persis):
+Jawaban 3 (persis):
+Jawaban 4 (persis):
+Bagian yang salah tangkap:
+Revisi yang dilakukan:
+Jawaban uji ulang (jika ada):
+Tangkapan layar tersimpan: ya / tidak
+
+Catatan: tulis jawaban apa adanya, termasuk yang salah. Jangan
+memperhalus jawaban penguji.
+
+
+=====================================================================
+MINGGU 5 — KONFIRMASI PROBLEM STATEMENT (A05)
+=====================================================================
+
+Tujuan: memastikan problem statement revisi benar-benar menggambarkan
+masalah Ariya, bukan masalah yang dibingkai untuk tugas praktikum Agas.
+
+Pembuka:
+
+"Ya, ini latihan tugas KIPP, bukan wawancara asli. Aku mau minta
+konfirmasi tertulis atas problem statement yang aku susun dari cerita
+kamu. Boleh aku simpan jawabanmu sebagai bukti tugas?"
+
+Jujur dulu:
+
+"Sebelumnya aku perlu jujur: dulu aku sempat membingkai wawancara ini
+untuk tugas praktikum OOP-ku, jadi mungkin ada bagian yang lebih
+melayani kebutuhanku daripada kebutuhanmu."
+
+Problem statement yang dikonfirmasi:
+
+"Ariya, bendahara kelas STI, sering membayar pengeluaran kecil yang
+mendadak (fotokopi, spidol, konsumsi praktikum) dengan uang kas di
+sela jadwal kuliah dan lupa mencatatnya. Akibatnya, saat rekap akhir
+bulan, saldo fisik tidak cocok dengan catatan. Ariya harus menelusuri
+chat dan nota berjam-jam, dan ia cemas dicurigai menyalahgunakan uang
+kelas. Keadaan yang diinginkan: setiap pengeluaran tercatat saat itu
+juga dengan usaha sekecil mungkin, sehingga rekap bulanan cocok.
+Kendala: transaksi terjadi saat terburu-buru, pencatatan harus bisa
+dilakukan dari ponsel, dan Ariya belum nyaman memakai program yang
+harus dikompilasi."
+
+Pertanyaan:
+
+1. Apakah rumusan ini sudah tepat menggambarkan masalahmu sebagai
+   bendahara? (ya / tidak)
+2. Bagian mana yang sudah tepat?
+3. Bagian mana yang salah atau kurang?
+4. Apa yang perlu diubah? Sebutkan bagian istilah, dampak, kendala,
+   atau hasil yang diinginkan.
+5. Apakah ada bagian yang terasa lebih melayani kebutuhan tugas
+   praktikumku daripada kebutuhanmu?
+6. Apakah kamu setuju aku memakai jawaban ini sebagai bukti tugas?
+
+Format catatan:
+
+Nama/peran:
+Tanggal:
+Media:
+Jawaban 1 (persis):
+Jawaban 2 (persis):
+Jawaban 3 (persis):
+Jawaban 4 (persis):
+Jawaban 5 (persis):
+Revisi problem statement (jika ada):
+Tangkapan layar tersimpan: ya / tidak
+
+
+=====================================================================
+MINGGU 11 — TINDAK LANJUT KESEPAKATAN (A11)
+=====================================================================
+
+Tujuan: mengisi bagian tindak lanjut yang masih kosong, bukan mengulang
+rapat. Kirim ke Ariya, Owen, dan Randy secara terpisah.
+
+Pembuka:
+
+"Hai [nama], aku lagi merapikan bukti tindak lanjut untuk tugas KIPP.
+Boleh jawab beberapa pertanyaan soal keputusan proyek OOP kita? Jawab
+apa adanya, termasuk kalau review-nya tidak jadi. Boleh aku simpan
+jawabanmu sebagai bukti tugas?"
+
+Pertanyaan umum:
+
+1. Apakah review 12 November 2026 pukul 12.00 jadi dilakukan?
+   (ya / tidak / tidak ingat)
+2. Kalau ya: siapa yang hadir, apa yang dicek, dan apa hasilnya?
+3. Kalau tidak: mengapa tidak jadi?
+4. Apakah stop rule file I/O dipakai? (ya / tidak / tidak ingat)
+5. Kalau ya: kapan dipakai, apa yang dihentikan, dan apa hasilnya?
+6. Kalau tidak: mengapa tidak dipakai?
+7. Apakah kamu merasa keputusan scope, owner, dan deadline adil?
+   (ya / tidak)
+8. Bagian mana yang terasa adil atau tidak adil?
+9. Apa yang seharusnya diubah?
+10. Apakah kamu setuju aku mengutip jawaban ini?
+
+Pertanyaan khusus:
+
+Ariya:
+- Apakah core OOP terlindungi?
+- Apakah kamu merasa dipaksa menerima file I/O?
+- Apakah pembagian owner sesuai kemampuanmu?
+
+Owen:
+- Apakah dissent file I/O tercatat dengan benar?
+- Apakah kamu masih tidak setuju dengan keputusan akhir?
+- Apakah kamu merasa diabaikan?
+
+Randy:
+- Apakah peran test case dan demo cukup terlihat?
+- Apakah kamu merasa menjadi bagian pinggiran?
+- Apakah beban kerjamu sesuai kesepakatan?
+
+Format catatan:
+
+Nama/peran:
+Tanggal:
+Media:
+Jawaban 1 (persis):
+Jawaban 2 (persis):
+Jawaban 3 (persis):
+Jawaban 4 (persis):
+Jawaban 5 (persis):
+Jawaban 6 (persis):
+Jawaban 7 (persis):
+Jawaban 8 (persis):
+Jawaban 9 (persis):
+Tangkapan layar tersimpan: ya / tidak
+
+
+=====================================================================
+MINGGU 13 — VERIFIKASI CAROUSEL (A13)
+=====================================================================
+
+Tujuan: memastikan dua klaim di halaman benar-benar ada di gambar
+carousel: definisi stall dan tabel lima tahap. Jangan mengaku gambar
+ada kalau file-nya tidak ada.
+
+Pembuka untuk Ariya/Jose:
+
+"Hai [nama], aku lagi merapikan bukti tugas KIPP. Boleh bantu cek
+artefak carousel yang kita bahas tanggal 19 November 2026? Aku perlu
+memastikan isinya sebelum dilampirkan."
+
+Pertanyaan:
+
+1. Apakah kamu masih menyimpan file/gambar carousel tiga panel yang
+   dipublikasikan 19 November 2026? Bisa kirim file aslinya?
+2. Apakah di panel ada definisi stall? Sebutkan bunyinya.
+3. Apakah di panel ada tabel lima tahap pipeline? Sebutkan isinya.
+4. Apakah urutan checklist di carousel: unit, register, cabang, atau
+   urutan lain?
+5. Apakah ada tangkapan layar metrik 28 tayangan, 6 simpanan, dan
+   3 pertanyaan?
+6. Apakah kamu masih punya chat Ariya/Randy yang mengirim ulang
+   checklist dengan kata sendiri?
+7. Apakah kamu setuju gambar ini dilampirkan di portfolio?
+
+Pemeriksaan mandiri:
+
+- Kalau file gambar tidak ada, tulis: "Gambar carousel tidak tersedia;
+  definisi stall dan tabel lima tahap tidak dapat diverifikasi."
+- Kalau definisi stall atau tabel lima tahap tidak ada di gambar,
+  hapus klaim itu dari halaman atau tandai sebagai belum terbukti.
+- Jangan menambahkan gambar yang bukan dari publikasi asli.
+
+Format catatan:
+
+Nama/peran:
+Tanggal:
+Media:
+File carousel diterima: ya / tidak
+Definisi stall ada: ya / tidak / tidak dapat diperiksa
+Tabel lima tahap ada: ya / tidak / tidak dapat diperiksa
+Urutan checklist:
+Screenshot metrik ada: ya / tidak
+Chat Ariya/Randy ada: ya / tidak
+Catatan:
+
+
+=====================================================================
+REKAP AKHIR
+=====================================================================
+
+Minggu 4:
+  Naufal — tanggal/media/screenshot:
+  Jose — tanggal/media/screenshot:
+  Orang awam — tanggal/media/screenshot:
+
+Minggu 5:
+  Ariya — tanggal/media/screenshot:
+
+Minggu 11:
+  Ariya — tanggal/media/screenshot:
+  Owen — tanggal/media/screenshot:
+  Randy — tanggal/media/screenshot:
+
+Minggu 13:
+  File carousel:
+  Definisi stall:
+  Tabel lima tahap:
+  Metrik:
+  Chat Ariya/Randy:
+
+
+=====================================================================
+CATATAN JUJUR
+=====================================================================
+
+Kalau penguji hanya menjawab "setuju" tanpa menyebut empat unsur makna,
+tulis apa adanya: "Penguji menyatakan setuju, tetapi jawaban rinci
+untuk pertanyaan 1–4 tidak tercatat." Jangan mengubah "setuju" menjadi
+jawaban yang lebih lengkap daripada yang benar-benar dikatakan.
+
+Kalau ada yang tidak menjawab atau tidak ingat, tulis "tidak menjawab"
+atau "tidak ingat". Itu tetap bukti yang jujur dan lebih kuat daripada
+kutipan yang dibuat-buat.
+
+Simpan file ini dan tangkapan layar di folder bukti. Setelah semua
+terkumpul, masukkan ke halaman portfolio sebagai blok evidence dengan
+tanggal, media, dan kutipan persis.

@@ -2,14 +2,14 @@
 title: "Professional Discovery Interview"
 week: 5
 status: "Siap dinilai"
-self_score: "15"
+self_score: "17"
 assessor_score: "—"
 description: "Discovery menuju shared problem statement."
 categories: [Professional, Discovery]
 ---
 
 ::: {.callout-note title="Revisi 13 Desember 2026"}
-Halaman ini ditambah **Penjelasan prinsip**, koreksi problem statement (versi awal memuat solusi), dan kalibrasi klaim. Transkrip, kutipan Ariya, tanggal, dan hasil yang tercatat tidak diubah. Problem statement revisi belum dikonfirmasi ulang kepada Ariya. Bagian revisi disusun dengan bantuan AI (Claude) berdasarkan rubrik dan lembar kerja; isinya menjadi tanggung jawab saya.
+Halaman ini ditambah **Penjelasan prinsip**, koreksi problem statement (versi awal memuat solusi), dan kalibrasi klaim. Transkrip, kutipan Ariya, tanggal, dan hasil yang tercatat tidak diubah. Problem statement revisi telah dikonfirmasi dan dikoreksi Ariya pada 13 Desember 2026; jawabannya dicantumkan persis. Bagian revisi disusun dengan bantuan AI (Claude) berdasarkan rubrik dan lembar kerja; isinya menjadi tanggung jawab saya.
 :::
 
 ## Kompetensi target
@@ -122,18 +122,40 @@ Permintaan atau dugaan awal sering sudah berbentuk solusi, misalnya "butuh bot p
 
 Rincian dampak (selisih Rp35.000, dua jam menelusuri chat) tercatat di [Lembar Kerja Bab 05](../lk/lk-05.qmd).
 
+### Konfirmasi problem statement kepada Ariya (13 Desember 2026)
+
+Problem statement revisi di atas dikirim kepada Ariya lewat chat. Saya juga menyampaikan terus terang bahwa dulu saya sempat membingkai masalahnya untuk kebutuhan tugas praktikum saya sendiri. Ariya mengizinkan jawabannya dipakai sebagai bukti tugas. Jawabannya:
+
+::: {.evidence-block}
+**Apakah sudah tepat?** "Ya, secara garis besar sudah tepat menggambarkan kondisi yang aku alami tiap akhir bulan."
+
+**Bagian yang paling tepat:** "Bagian yang paling tepat itu soal pengeluaran kecil mendadak di sela kuliah (kayak fotokopi atau spidol) yang sering kelupaan dicatat karena lagi buru-buru, terus ujung-ujungnya bikin saldo fisik sama catatan nggak klop pas rekap akhir bulan, ditambah rasa was-was kalau dikira nggak transparan sama uang kas."
+
+**Bagian yang kurang tepat:** "Paling di bagian 'menelusuri chat dan nota berjam-jam'—sebenarnya nggak selalu sampai berjam-jam banget kalau transaksinya dikit, tapi cukup makan waktu dan bikin pusing karena harus ngecek mutasi QRIS/transfer pribadi sama foto struk yang nyebar di galeri HP. Terus di bagian kendala, bukan cuma soal 'belum nyaman pakai program yang harus dikompilasi', tapi lebih ke kalau harus buka laptop dulu baru bisa nyatet, itu pasti bakal ketunda lagi."
+
+**Usulan perbaikan:** "Di bagian dampak, kata 'berjam-jam' bisa diganti jadi 'memakan waktu lama dan menguras fokus karena harus mencocokkan bukti transaksi yang tersebar'. Di bagian kendala, lebih pas kalau ditekankan bahwa pencatatan harus bisa dilakukan langsung dari HP dalam hitungan detik tanpa perlu membuka laptop atau menjalankan aplikasi desktop."
+
+**Tentang pembingkaian untuk tugas praktikum:** "Iya, kelihatan di kalimat terakhir bagian kendala yang nyebut 'belum nyaman memakai program yang harus dikompilasi'. Waktu kita ngobrol dulu kayaknya kalimat itu muncul karena kamu lagi nyambungin ke kebutuhan tugas praktikum OOP kamu yang berbasis terminal/kompilasi, padahal dari sisiku sebagai bendahara yang penting itu praktis di HP, bukan soal kompilasinya."
+:::
+
+Konfirmasi ini menemukan dua hal yang tidak terlihat dari sisi saya. Pertama, dampak "berjam-jam" adalah generalisasi saya dari satu kejadian. Kedua, kendala "program yang harus dikompilasi" masih membawa pembingkaian tugas OOP saya, bahkan di revisi yang seharusnya bebas solusi. Ini menunjukkan mengapa problem statement perlu dikonfirmasi oleh pemilik masalahnya, bukan hanya diperiksa oleh pewawancara.
+
+**Problem statement akhir (sudah dikoreksi Ariya):**
+
+> Ariya, bendahara kelas STI, sering membayar pengeluaran kecil mendadak (fotokopi, spidol, konsumsi praktikum) menggunakan uang kas di sela jadwal kuliah dan lupa mencatatnya. Akibatnya, saat rekap akhir bulan, saldo fisik tidak cocok dengan catatan sehingga Ariya harus mencocokkan mutasi dan foto nota yang tersebar, serta merasa cemas dicurigai menyalahgunakan uang kelas. Keadaan yang diinginkan: setiap pengeluaran tercatat langsung saat transaksi terjadi dalam hitungan detik sehingga rekap bulanan akurat. Kendala: transaksi terjadi saat terburu-buru di sela kuliah dan pencatatan harus dapat dilakukan langsung dari ponsel tanpa bergantung pada laptop.
+
 ### Dasar bukti dan batasnya
 
 - Rekaman dan catatan yang disebut (`replay-w05-discovery-tradeoff.mp4`, `replay-w05-catatan.md`) belum terlampir di repo, sehingga pengamatan nonverbal (jeda, kerutan dahi) belum dapat diperiksa pihak lain.
 - Hasil "tiga minggu tanpa selisih" belum disertai rekap kas yang dilampirkan. Satu orang selama tiga minggu belum cukup untuk menyimpulkan bahwa template "terbukti efektif".
-- Problem statement revisi disusun dari jawaban Ariya yang tercatat, tetapi belum dikonfirmasi ulang kepadanya.
+- Problem statement akhir telah dikonfirmasi dan dikoreksi Ariya lewat chat pada 13 Desember 2026. Tangkapan layarnya disimpan oleh saya tetapi belum dilampirkan di repo.
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Berperan sebagai pewawancara yang menguji asumsinya sendiri dan menghormati wewenang Ariya sebagai bendahara. Kelemahannya, tujuan tugas praktikum saya ikut membingkai discovery tanpa dinyatakan terbuka. |
-| Objective & state | Asumsi bot penagih terbukti salah, dan masalah pencatatan arus keluar ditemukan. Problem statement awal belum memenuhi syarat bebas solusi; lihat revisi di atas. Pergeseran state Ariya (ragu → lega → memilih opsi B) adalah interpretasi saya atas ucapan dan ekspresinya. |
+| Person & character | Berperan sebagai pewawancara yang menguji asumsinya sendiri dan menghormati wewenang Ariya sebagai bendahara. Kelemahannya, tujuan tugas praktikum saya ikut membingkai discovery tanpa dinyatakan terbuka; kepentingan itu baru dinyatakan kepada Ariya saat konfirmasi 13 Desember. |
+| Objective & state | Asumsi bot penagih terbukti salah, dan masalah pencatatan arus keluar ditemukan. Problem statement awal belum bebas solusi; setelah direvisi, Ariya mengonfirmasi dan mengoreksinya sehingga rumusan akhir menjadi milik bersama. Pergeseran state Ariya (ragu → lega → memilih opsi B) adalah interpretasi saya atas ucapan dan ekspresinya. |
 | Repertoire & language | Menggunakan pertanyaan terbuka untuk discovery, parafrasa diagnostik, pembacaan sinyal nonverbal/vokal, pertanyaan eksplisit penguji keraguan ("Apakah ada bagian dari solusi ini yang terasa kurang pas?"), serta framing opsi trade-off yang transparan. |
 | Response & adaptation | Adaptasi cepat saat menangkap jeda dan kerutan kening Ariya. Menghentikan desakan teknis, menurunkan kompleksitas solusi, dan menawarkan kompromi hibrida tanpa mengorbankan kualitas tugas akademik. |
 | Agreement/action | Kesepakatan terwujud: Ariya memegang spreadsheet operasional harian, Agas memodelkan class diagram dan program OOP untuk laporan praktikum, serta komitmen rekap data mingguan bersama. |
@@ -159,10 +181,10 @@ AI digunakan saat tahap persiapan untuk memvalidasi apakah rumusan *Shared Probl
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Wewenang Ariya dihormati; kepentingan tugas saya tidak dinyatakan terbuka |
-| Objective & State | 3 | Asumsi awal diuji dan dikoreksi; problem statement awal belum bebas solusi |
-| Repertoire, Language & AI | 3 | Pertanyaan terbuka, parafrasa, dan pertanyaan keraguan tepat; problem statement lolos meski memuat solusi |
-| Response & Adaptation | 4 | Keraguan Ariya ditangkap dan direspons dengan opsi yang menurunkan bebannya |
-| Agreement, Action & Relationship | 2 | Kesepakatan jelas, tetapi kedua opsi dibingkai oleh kebutuhan praktikum saya; hasil belum berbukti lampiran |
+| Person & Character | 3 | Wewenang Ariya dihormati; kepentingan tugas saya baru dinyatakan terbuka saat konfirmasi, bukan saat wawancara |
+| Objective & State | 4 | Asumsi awal diuji dan dikoreksi; problem statement akhir dikonfirmasi dan dikoreksi sendiri oleh Ariya |
+| Repertoire, Language & AI | 3 | Pertanyaan terbuka, parafrasa, dan pertanyaan keraguan tepat; pembingkaian tugas OOP masih terbawa sampai Ariya mengoreksinya |
+| Response & Adaptation | 4 | Keraguan Ariya ditangkap dan direspons; koreksi Ariya atas problem statement diterima utuh |
+| Agreement, Action & Relationship | 3 | Problem statement kini milik bersama; opsi solusi masih dibingkai oleh kebutuhan praktikum saya, dan rekap kas belum dilampirkan |
 
-**Total:** 15 / 20
+**Total:** 17 / 20

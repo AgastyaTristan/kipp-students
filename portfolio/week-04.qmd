@@ -2,14 +2,14 @@
 title: "Five-Language Translation Portfolio"
 week: 4
 status: "Siap dinilai"
-self_score: "15"
+self_score: "18"
 assessor_score: "—"
 description: "Satu meaning untuk lima person atau character."
 categories: [Fondasi, Language]
 ---
 
 ::: {.callout-note title="Revisi 13 Desember 2026"}
-Halaman ini ditambah pemeriksaan makna inti per versi, **Penjelasan prinsip**, dan versi revisi untuk pesan yang maknanya bergeser. Lima draf asli, sesi uji dengan Randy, dan kutipan umpan balik tidak diubah. Versi revisi belum diuji ke audiens. Bagian revisi disusun dengan bantuan AI (Claude) berdasarkan rubrik dan lembar kerja; isinya menjadi tanggung jawab saya.
+Halaman ini ditambah pemeriksaan makna inti per versi, **Penjelasan prinsip**, dan versi revisi untuk pesan yang maknanya bergeser. Lima draf asli, sesi uji dengan Randy, dan kutipan umpan balik tidak diubah. Versi revisi 2, 3, dan 5 telah diuji ke tiga orang pada 13 Desember 2026; jawabannya dicantumkan persis. Bagian revisi disusun dengan bantuan AI (Claude) berdasarkan rubrik dan lembar kerja; isinya menjadi tanggung jawab saya.
 :::
 
 ## Kompetensi target
@@ -122,7 +122,7 @@ Penyederhanaan tetap ada batasnya. Detail teknis boleh dikurangi untuk audiens a
 
 Klaim awal bahwa kelima versi "mempertahankan satu core meaning yang identik" tidak didukung tabel di atas. Versi 2 dan 3 mengubah tindak tutur. Tiga versi kehilangan atau mengaburkan konsekuensi.
 
-### Versi revisi (13 Desember 2026, belum diuji)
+### Versi revisi (13 Desember 2026)
 
 ::: {.evidence-block}
 **2. Technical peer (Naufal):** "Fal, akun praktikan sudah aktif di server lab. Praktikan wajib SSH ke server lalu jalankan `passwd` untuk ganti password default sebelum Jumat 23.59 WIB. Akun yang belum ganti akan terkunci dan tidak bisa dipakai praktikum Senin. Kalau ada yang lapor gagal SSH, arahkan ke aku."
@@ -134,11 +134,58 @@ Klaim awal bahwa kelima versi "mempertahankan satu core meaning yang identik" ti
 **5. Public:** "📢 Praktikan Jarkom: ganti password default akun server lab sebelum **Jumat, 23.59 WIB**. Caranya: buka Terminal/PowerShell → SSH ke server lab → ketik `passwd`. ⚠️ Akun yang belum ganti akan **terkunci** dan tidak bisa ikut praktikum minggu depan. Panduan bergambar di link bio."
 :::
 
+### Uji pemahaman versi revisi (13 Desember 2026)
+
+Versi revisi 2, 3, dan 5 dikirim lewat chat pribadi kepada tiga orang dengan penjelasan bahwa ini latihan tugas, bukan pengumuman asli. Setiap penguji menjawab empat pertanyaan tanpa melihat pesannya lagi: apa yang harus dilakukan (M1), caranya (M2), tenggatnya (M3), dan akibatnya jika tidak dilakukan (M4). Jawaban dicantumkan persis.
+
+::: {.evidence-block}
+**Naufal Rasya (rekan teknis), versi 2:**
+
+- M1: "Ganti password default akun praktikan di server lab, terus kalau ada praktikan yang gagal SSH, aku disuruh arahin mereka ke kamu."
+- M2: "Lewat SSH ke server lab, habis masuk tinggal jalanin command `passwd` di terminal."
+- M3: "Sebelum hari Jumat jam 23.59 WIB."
+- M4: "Akunnya bakal ke-lock dan nggak bisa dipake buat praktikum hari Senin."
+- Catatan tambahan: "Secara alur teknis udah jelas sih, cuma paling kalau ada yang nanya IP atau hostname server lab-nya berapa, di pesan ini belum dicantumin—walaupun mungkin maksudnya udah ada di info sebelumnya."
+- Naufal menulis ulang pesan untuk praktikan dengan kata-katanya sendiri: "Eh guys, akun server lab udah aktif ya. Jangan lupa SSH ke server terus ketik `passwd` buat ganti password default sebelum Jumat jam 12 malem, soalnya kalau telat akunnya ke-lock dan Senin nggak bisa praktikum. Kalau gagal SSH, langsung kontak Agas aja."
+
+**Kak Jose (koordinator), versi 3:**
+
+- M1: "Praktikan Jarkom wajib ganti password default akun server lab mereka."
+- M2: "Lewat SSH ke server lab, cuma di pesan ke aku tadi nggak disebutin perintah spesifik setelah SSH-nya apa."
+- M3: "Sebelum hari Jumat jam 23.59 WIB."
+- M4: "Akunnya bakal terkunci dan praktikannya nggak bisa ikut praktikum minggu depan."
+- Catatan tambahan: "Untuk konteks laporan ke aku udah cukup jelas, cuma kalau pesan ini mau diterusin ke praktikan, belum ada detail perintah ganti password-nya dan kontak bantuan kalau mereka kendala login."
+
+**Raka (mahasiswa Teknik Sipil, pembaca awam), versi 5:**
+
+- M1: "Disuruh ganti password bawaan akun buat server lab sebelum batas waktunya habis."
+- M2: "Pertama buka aplikasi Terminal atau PowerShell di laptop, terus masuk (SSH) ke server lab, habis itu ketik `passwd`. Kalau bingung katanya ada panduan bergambar di grup kelas."
+- M3: "Hari Jumat jam 23.59 WIB."
+- M4: "Akunnya bakal terkunci jadi minggu depannya nggak bisa ikut praktikum."
+- Catatan tambahan: "Jujur istilah 'SSH ke server lab' sama ketik `passwd` itu agak asing buat aku yang bukan anak IT—kayak alamat server yang dituju apa atau setelah ketik `passwd` itu masukin password barunya gimana. Tapi untungnya ada kalimat panduan bergambar di grup kelas, jadi kebayang harus cek ke situ."
+- Tentang kesan pesan: "Iya, lumayan berasa kayak pengumuman resmi dari asisten praktikum karena ada nyebut 'Praktikan Jarkom', jadwal praktikum minggu depan, sama arahan cek panduan di grup kelas."
+:::
+
+| Penguji | M1 | M2 | M3 | M4 | Temuan |
+|---|---|---|---|---|---|
+| Naufal | ✓ | ✓ | ✓ | ✓ | Tindak tutur tertangkap benar: Naufal meneruskan instruksi ke praktikan dan tahu jalur eskalasi. Alamat server belum disebut. |
+| Jose | ✓ | Sebagian | ✓ | ✓ | Perintah `passwd` memang tidak dicantumkan di versi koordinator; cukup untuk laporan, kurang jika diteruskan ke praktikan |
+| Raka | ✓ | ✓, tetapi istilahnya asing | ✓ | ✓ | Urutan langkah tertangkap, tetapi makna "SSH" dan `passwd` belum dipahami tanpa panduan |
+
+Ketiga penguji menangkap tindakan, tenggat, dan konsekuensi. Pergeseran tindak tutur pada versi awal Naufal dan Jose tidak muncul lagi: Naufal memahami pesannya sebagai instruksi untuk diteruskan, dan Jose memahaminya sebagai informasi tentang kewajiban praktikan.
+
+**Revisi lanjutan dari hasil uji (belum diuji ulang):**
+
+- Versi 2 dan 3: menambahkan pengingat bahwa alamat host/IP server tercantum di modul dan grup. Versi koordinator juga mencantumkan perintah `passwd`, hari praktikum (Senin), dan kontak bantuan, supaya bisa diteruskan tanpa ditanya ulang.
+- Versi 5: frasa langkah dipertegas menjadi "masuk ke server lab (SSH) sesuai alamat di grup kelas, lalu ketik perintah `passwd` untuk mengisi password baru".
+
 ### Dasar bukti dan batasnya
 
 - Ambiguitas M2 ditemukan lewat uji dengan satu orang (Randy). Ini cukup untuk menunjukkan masalah, tetapi belum cukup untuk menyimpulkan bahwa semua praktikan kini paham.
 - Tangkapan layar (`validasi-customer-randy.png`) dan rekaman panggilan yang disebut belum terlampir di repo.
-- Versi revisi 2, 3, dan 5 belum diuji ke Naufal, Jose, atau pembaca sosmed. Kejelasannya masih dugaan saya.
+- Jawaban Naufal, Jose, dan Raka dicantumkan dari chat; tangkapan layarnya disimpan oleh saya tetapi belum dilampirkan di repo.
+- Versi 5 yang dikirim ke Raka sedikit berbeda dari versi di atas: tanpa emoji, dan "Panduan bergambar di link bio" diganti "Panduan bergambar ada di grup kelas" agar tidak ada tautan palsu yang bisa diklik. Teks yang dikirim: "Praktikan Jarkom: ganti password default akun server lab sebelum Jumat, 23.59 WIB. Caranya: buka Terminal/PowerShell, SSH ke server lab, lalu ketik passwd. Akun yang belum ganti akan terkunci dan tidak bisa ikut praktikum minggu depan. Panduan bergambar ada di grup kelas."
+- Revisi lanjutan belum diuji ulang ke penguji yang sama.
 - [Lembar Kerja Bab 04](../lk/lk-04.qmd) meminta satu **konsep teknis**. Di sana saya memakai *database indexing* dengan inti "daftar petunjuk terurut seperti daftar isi". Halaman ini memakai pengumuman operasional. Keduanya melatih prinsip yang sama, tetapi yang paling sesuai instruksi adalah versi di lembar kerja.
 
 ## Analisis komunikasi
@@ -146,7 +193,7 @@ Klaim awal bahwa kelima versi "mempertahankan satu core meaning yang identik" ti
 | Elemen | Evidence dan analisis |
 |---|---|
 | Person & character | Berperan sebagai komunikator teknis yang adaptif. Karakter bergeser sesuai domain: teman akrab yang santai (Owen), kolega teknis yang presisi (Naufal), koordinator akademik yang santun dan formal (Jose), fasilitator yang ramah dan instruktif (Randy/Praktikan), serta narator publik yang antusias (Sosmed). |
-| Objective & state | Makna inti utuh hanya pada versi Friend. Versi Naufal dan Jose mengubah tindak tutur. Konsekuensi (akun terkunci) hilang atau kabur di tiga versi; lihat pemeriksaan di atas. State Randy berubah dari bingung memilih antarmuka menjadi paham langkahnya; ini berlaku untuk satu penguji. |
+| Objective & state | Pada draf awal, makna inti utuh hanya pada versi Friend; versi Naufal dan Jose mengubah tindak tutur, dan konsekuensi hilang atau kabur di tiga versi. Setelah direvisi, ketiga penguji (Naufal, Jose, Raka) menangkap tindakan, tenggat, dan konsekuensi; cara (M2) masih kurang di versi koordinator dan istilahnya asing bagi pembaca awam. State Randy berubah dari bingung memilih antarmuka menjadi paham langkahnya. |
 | Repertoire & language | Repertoire disesuaikan dengan latar pendengar: jargon ringkas bagi Naufal (`provisioning`, `passwd`, CLI), bahasa akuntabilitas bagi Jose (kebijakan keamanan, integritas sistem), analogi instruksional ramah bagi Randy (langkah Terminal/PowerShell), dan visual headline bagi publik. |
 | Response & adaptation | Adaptasi berbasis data umpan balik empiris dari audiens target (Randy), bukan sekadar intuisi pribadi. Celah ambiguitas antarmuka ditutup dengan menyertakan instruksi aplikatif spesifik. |
 | Agreement/action | Randy memahami instruksi secara akurat dan berhasil mempraktikkan penggantian password via SSH secara mandiri pada sesi simulasi. |
@@ -170,10 +217,10 @@ ChatGPT dimanfaatkan untuk mengevaluasi draf awal versi *Public* guna memastikan
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Lima register dibedakan sesuai audiens |
-| Objective & State | 2 | Makna inti utuh hanya di satu versi; dua versi mengubah tindak tutur |
-| Repertoire, Language & AI | 3 | Register tepat; konsekuensi hilang di beberapa versi; peran AI dijelaskan |
-| Response & Adaptation | 4 | Ambiguitas antarmuka ditemukan lewat uji dengan Randy, direvisi, dan diuji ulang |
-| Agreement, Action & Relationship | 3 | Satu penguji paham dan mempraktikkan; belum ada bukti untuk audiens lain |
+| Person & Character | 4 | Register dibedakan sesuai audiens; Naufal menulis ulang pesan dalam register rekan dengan makna yang sama |
+| Objective & State | 4 | Distorsi makna draf awal dikoreksi; tiga penguji menangkap tindakan, tenggat, dan konsekuensi |
+| Repertoire, Language & AI | 3 | Register tepat, tetapi istilah SSH dan `passwd` masih asing bagi pembaca awam, dan versi koordinator tidak memuat perintahnya |
+| Response & Adaptation | 4 | Ambiguitas ditemukan lewat uji dengan Randy dan tiga penguji baru, lalu direvisi berdasarkan jawaban mereka |
+| Agreement, Action & Relationship | 3 | Pemahaman terverifikasi pada empat orang; revisi lanjutan belum diuji ulang |
 
-**Total:** 15 / 20
+**Total:** 18 / 20
